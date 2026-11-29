@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **437 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **438 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -20,7 +20,7 @@ A public, source-linked directory of **437 companies** for people researching re
 - **Spain remote signal:** 213
 - **Europe / EMEA remote signal:** 23
 - **Global / distributed signal:** 15
-- **Hybrid or country-restricted evidence:** 162
+- **Hybrid or country-restricted evidence:** 163
 - **Needs verification:** 24
 
 ## Company directory
@@ -350,6 +350,7 @@ A public, source-linked directory of **437 companies** for people researching re
 | [Rover](companies/rover.md) | Rover operates an online marketplace connecting pet owners with pet sitters, dog walkers and related pet-care services. | Spain remote signal | [Website](https://www.rover.com/) · [Careers](https://jobs.lever.co/rover) |
 | [Runway](companies/runway.md) | Runway develops generative AI models and creative tools for video, images, and world simulation. | Hybrid or country-restricted evidence | [Website](https://runway.com) · [Careers](https://runway.com/careers) |
 | [RVU](companies/rvu.md) | RVU operates consumer comparison and financial-service brands including Uswitch and Mojo Mortgages. | Hybrid or country-restricted evidence | [Website](https://www.rvu.co.uk/) · [Careers](https://careers.rvu.co.uk/) |
+| [Rydoo](companies/rydoo.md) | Rydoo develops spend management software for employee expenses and AI-assisted accounts payable, including invoice processing and approval workflows. | Hybrid or country-restricted evidence | [Website](https://www.rydoo.com/) · [Careers](https://apply.workable.com/rydoo/) |
 | [Safeguard Global](companies/safeguard-global.md) | Safeguard Global provides international workforce services covering recruitment, onboarding, payroll, employment management, and compliance for organizations operating across countries. | Spain remote signal | [Website](https://www.safeguardglobal.com/) · [Careers](https://safeguardglobal.wd3.myworkdayjobs.com/External_Careers) |
 | [SafetyWing](companies/safetywing.md) | SafetyWing offers health and travel insurance products designed for people working internationally and companies with geographically distributed teams. | Global / distributed signal | [Website](https://safetywing.com/) · [Careers](https://safetywing.pinpointhq.com) |
 | [SaleCycle](companies/salecycle.md) | SaleCycle develops conversion optimization and remarketing software for online businesses. | Hybrid or country-restricted evidence | [Website](https://www.salecycle.com/) · [Careers](https://careers.salecycle.com/jobs) |

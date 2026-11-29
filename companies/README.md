@@ -325,6 +325,7 @@
 - [Rover](rover.md) — Pet-care marketplace technology
 - [Runway](runway.md) — Generative AI / creative software
 - [RVU](rvu.md) — Consumer Comparison Services
+- [Rydoo](rydoo.md) — Fintech / Spend management
 - [Safeguard Global](safeguard-global.md) — Global workforce services
 - [SafetyWing](safetywing.md) — Insurance
 - [SaleCycle](salecycle.md) — E-commerce software

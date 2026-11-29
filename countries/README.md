@@ -19,7 +19,7 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Switzerland (CH)](CH.md) — 0 exact; 20 regional hints
 - [Cyprus (CY)](CY.md) — 1 exact; 20 regional hints
 - [Czechia (CZ)](CZ.md) — 1 exact; 20 regional hints
-- [Germany (DE)](DE.md) — 6 exact; 20 regional hints
+- [Germany (DE)](DE.md) — 7 exact; 20 regional hints
 - [Denmark (DK)](DK.md) — 0 exact; 20 regional hints
 - [Estonia (EE)](EE.md) — 1 exact; 20 regional hints
 - [Spain (ES)](ES.md) — 20 exact; 18 regional hints

@@ -12,6 +12,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
 - [Resilience Care](../companies/resilience-care.md) — mixed
+- [Rydoo](../companies/rydoo.md) — mixed
 
 ## Regional hints — not confirmed country eligibility
 

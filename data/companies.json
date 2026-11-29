@@ -8689,5 +8689,42 @@
         "https://careers.workflex.com/jobs/8463130-product-engineer-ai-first"
       ]
     }
+  },
+  {
+    "id": "rydoo",
+    "name": "Rydoo",
+    "description": "Rydoo develops spend management software for employee expenses and AI-assisted accounts payable, including invoice processing and approval workflows.",
+    "category": "Fintech / Spend management",
+    "website": "https://www.rydoo.com/",
+    "careers_url": "https://apply.workable.com/rydoo/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The live SaaS Partner Development Manager - DACH and BENE vacancy explicitly advertises remote work in Germany and requires candidates to be based there, with regional travel for partner meetings, events and team gatherings. This role-specific route does not establish unrestricted European hiring or a company-wide remote policy; the corporate careers page describes a hybrid model and other vacancies are hybrid.",
+    "record_reviewed_at": "2026-11-29",
+    "public_sources_checked_at": "2026-11-29",
+    "sources": [
+      "https://www.rydoo.com/",
+      "https://www.rydoo.com/company/careers/",
+      "https://apply.workable.com/rydoo/",
+      "https://apply.workable.com/rydoo/j/BC5C3DEDCA/"
+    ],
+    "verification_note": "The corporate careers page links to this Workable board. All 31 board listings were collected and the Germany remote role's complete live description was reviewed. Its body requires Germany residence and regional travel, without a weekly office requirement. The separate Product Manager posting's France/Netherlands remote metadata conflicts with its Hybrid work policy benefit; those countries are not confirmed here. Confirm travel frequency and expense coverage, office obligations, contract, work authorization and timezone per vacancy.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DE"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "SaaS Partner Development Manager BC5C3DEDCA is a full-time remote vacancy requiring candidates to be based in Germany; this is not permission to reside anywhere in Europe.",
+        "The role requires English and German at C1 level and willingness to travel across the region for partner meetings, events and team gatherings. Travel frequency, compulsory office attendance and expense coverage are not specified.",
+        "The company describes a hybrid model and has other hybrid roles. France/Netherlands remote metadata for a separate Product Manager vacancy remains unresolved against its hybrid-policy wording and is not included as verified country eligibility.",
+        "Employment contract details, work-right sponsorship and timezone requirements are not confirmed by the reviewed description."
+      ],
+      "checked_at": "2026-11-29",
+      "sources": [
+        "https://www.rydoo.com/company/careers/",
+        "https://apply.workable.com/rydoo/j/BC5C3DEDCA/"
+      ]
+    }
   }
 ]

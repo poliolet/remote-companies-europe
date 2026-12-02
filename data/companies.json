@@ -8726,5 +8726,99 @@
         "https://apply.workable.com/rydoo/j/BC5C3DEDCA/"
       ]
     }
+  },
+  {
+    "id": "cosuno",
+    "name": "Cosuno",
+    "description": "Cosuno develops construction procurement software for tendering, bid comparison and subcontractor collaboration.",
+    "category": "Construction / Procurement software",
+    "website": "https://www.cosuno.com/",
+    "careers_url": "https://www.cosuno.com/web/en/company",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The Revenue Operations Analyst posting explicitly offers fully remote home-office work within Germany, or the Berlin office. This country-specific route is not permission to work anywhere in Europe. The board also includes remote engineering roles and hybrid or onsite roles; company and team events are mentioned.",
+    "record_reviewed_at": "2026-12-02",
+    "public_sources_checked_at": "2026-12-02",
+    "sources": [
+      "https://www.cosuno.com/web/en/company",
+      "https://jobs.ashbyhq.com/cosuno/bae605ee-600c-4fb2-8204-48c9fc312d7a",
+      "https://api.ashbyhq.com/posting-api/job-board/cosuno"
+    ],
+    "verification_note": "Corporate careers and the live Ashby board identify the same employer and requisition. Full role text, country metadata and application questions were reviewed. German and English fluency are required for this role. Confirm work authorization, sponsorship, timezone overlap and event attendance, frequency and expenses. A stale Chief of Staff link absent from the live board was not used as current evidence.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": ["DE"],
+      "work_model": "mixed",
+      "restrictions": [
+        "Revenue Operations Analyst explicitly permits fully remote work within Germany; other countries are not verified.",
+        "This role requires fluent German and English and advertises a permanent contract.",
+        "Other roles can be hybrid or onsite. Company and team events are mentioned; mandatory attendance, frequency and cost coverage are unconfirmed.",
+        "Confirm role-specific work rights, sponsorship and timezone terms."
+      ],
+      "checked_at": "2026-12-02",
+      "sources": ["https://jobs.ashbyhq.com/cosuno/bae605ee-600c-4fb2-8204-48c9fc312d7a"]
+    }
+  },
+  {
+    "id": "tembo",
+    "name": "Tembo",
+    "description": "Tembo provides tools to delegate software engineering work to cloud coding agents and coordinate code review and automation.",
+    "category": "Developer tools / AI engineering",
+    "website": "https://www.tembo.io/",
+    "careers_url": "https://www.tembo.io/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The live Design Engineer posting explicitly accepts candidates anywhere in Europe, with Oslo preferred. It describes a remote-first team, no required commute outside Oslo and paid coworking space. This is role-specific European eligibility, not a verified list of employment countries or a guarantee that every role is remote across Europe.",
+    "record_reviewed_at": "2026-12-02",
+    "public_sources_checked_at": "2026-12-02",
+    "sources": [
+      "https://www.tembo.io/careers",
+      "https://www.tembo.io/careers/design-engineer-europe"
+    ],
+    "verification_note": "The exact role is linked on the current corporate careers page and its complete live description and application questions were reviewed. Offices in Oslo and Cincinnati do not establish mandatory commuting for this role. Country-specific employment arrangements, work rights, sponsorship, timezone overlap and any offsite travel remain to be confirmed.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Design Engineer accepts Europe-based candidates; Oslo is preferred but anywhere in Europe is explicitly allowed.",
+        "No required commute outside Oslo; coworking space or a desk is covered. No exact employment-country list is verified.",
+        "Confirm local contract availability, work authorization, sponsorship, timezone overlap and any required gatherings or travel."
+      ],
+      "checked_at": "2026-12-02",
+      "sources": ["https://www.tembo.io/careers/design-engineer-europe"]
+    }
+  },
+  {
+    "id": "timeleft",
+    "name": "Timeleft",
+    "description": "Timeleft operates a social platform that matches people for in-person dinners and other small-group gatherings.",
+    "category": "Consumer / Social experiences",
+    "website": "https://timeleft.com/",
+    "careers_url": "https://timeleft.com/careers/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The official Senior Data Scientist vacancy is labelled Remote - Europe. Its application explicitly requires a full-time permanent employment contract in the country of residence and excludes B2B, freelance and contractor arrangements for that requisition. The company supports remote or hybrid work where roles allow, with some roles requiring office collaboration; this is not a universal work-from-anywhere policy.",
+    "record_reviewed_at": "2026-12-02",
+    "public_sources_checked_at": "2026-12-02",
+    "sources": [
+      "https://timeleft.com/careers/",
+      "https://timeleft.com/careers/4962029101/",
+      "https://job-boards.eu.greenhouse.io/timeleft/jobs/4962029101"
+    ],
+    "verification_note": "The corporate careers page, its exact role page and the live Greenhouse board identify the same requisition. Full description and application questions were reviewed. Work country, existing authorization and sponsorship needs are asked, but no exact eligible-country list or sponsorship promise is established. The separate freelance requisition does not change the permanent role's contract restriction. Confirm attendance, travel, expenses and timezone per role.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "mixed",
+      "restrictions": [
+        "Senior Data Scientist requisition 4962029101 is Remote - Europe; no exact country list is verified.",
+        "This requisition requires permanent full-time employment in the country of residence, not B2B, freelance or contractor engagement; a separately advertised freelance role has different terms.",
+        "Application asks work country, current work authorization and sponsorship needs; asking does not establish sponsorship availability.",
+        "The company also has hybrid or office-dependent roles. Confirm role-specific attendance, travel frequency, expenses and timezone expectations."
+      ],
+      "checked_at": "2026-12-02",
+      "sources": [
+        "https://timeleft.com/careers/",
+        "https://job-boards.eu.greenhouse.io/timeleft/jobs/4962029101"
+      ]
+    }
   }
 ]

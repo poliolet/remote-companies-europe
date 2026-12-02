@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **438 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **441 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,9 +18,9 @@ A public, source-linked directory of **438 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 213
-- **Europe / EMEA remote signal:** 23
+- **Europe / EMEA remote signal:** 25
 - **Global / distributed signal:** 15
-- **Hybrid or country-restricted evidence:** 163
+- **Hybrid or country-restricted evidence:** 164
 - **Needs verification:** 24
 
 ## Company directory
@@ -124,6 +124,7 @@ A public, source-linked directory of **438 companies** for people researching re
 | [Consensys](companies/consensys.md) | Consensys develops blockchain software, infrastructure, and tools supporting decentralized finance and access to blockchain applications. | Spain remote signal | [Website](https://consensys.com/) · [Careers](https://jobs.ashbyhq.com/consensys) |
 | [Constructor](companies/constructor.md) | Constructor develops AI-powered ecommerce search and product discovery software that personalizes how shoppers find products in online stores. | Spain remote signal | [Website](https://constructor.com/) · [Careers](https://jobs.ashbyhq.com/constructor) |
 | [Contentsquare](companies/contentsquare.md) | Contentsquare provides digital experience analytics that help businesses understand customer journeys and identify opportunities to improve websites and applications. | Spain remote signal | [Website](https://contentsquare.com/) · [Careers](https://jobs.lever.co/contentsquare/) |
+| [Cosuno](companies/cosuno.md) | Cosuno develops construction procurement software for tendering, bid comparison and subcontractor collaboration. | Hybrid or country-restricted evidence | [Website](https://www.cosuno.com/) · [Careers](https://www.cosuno.com/web/en/company) |
 | [Coverflex](companies/coverflex.md) | Coverflex provides a platform for companies to administer employee benefits, flexible compensation, meal allowances, and insurance options. | Europe / EMEA remote signal | [Website](https://www.coverflex.com/es) · [Careers](https://careers.coverflex.com/) |
 | [Cross River](companies/cross-river.md) | Cross River provides banking and financial technology infrastructure for payments, cards, lending and digital assets. | Hybrid or country-restricted evidence | [Website](https://www.crossriver.com/) · [Careers](https://www.crossriver.com/careers) |
 | [CrossPoint](companies/crosspoint.md) | CrossPoint provides Microsoft technology solutions and consulting services that help businesses improve their operations and support their teams. | Spain remote signal | [Website](https://www.crosspoint365.com/) · [Careers](https://www.crosspoint365.com/trabaja-con-nosotros/) |
@@ -406,10 +407,12 @@ A public, source-linked directory of **438 companies** for people researching re
 | [Teamwork.com](companies/teamwork-com.md) | Teamwork.com provides professional services automation software that combines project delivery, resource planning and financial visibility for client-service businesses. | Hybrid or country-restricted evidence | [Website](https://www.teamwork.com/) · [Careers](https://www.teamwork.com/careers/) |
 | [TECDATA Engineering](companies/tecdata-engineering.md) | TECDATA Engineering provides technology consulting and engineering services for banking, telecommunications and insurance clients. | Spain remote signal | [Website](https://tecdata.es/) · [Careers](https://job.tecdata.es/) |
 | [Techsoulogy](companies/techsoulogy.md) | Techsoulogy operates advertising technology brands offering publisher monetization, contextual targeting, video advertising, and audience acquisition services. | Hybrid or country-restricted evidence | [Website](https://www.techsoulogy.com/) · [Careers](https://www.techsoulogy.com/jobs) |
+| [Tembo](companies/tembo.md) | Tembo provides tools to delegate software engineering work to cloud coding agents and coordinate code review and automation. | Europe / EMEA remote signal | [Website](https://www.tembo.io/) · [Careers](https://www.tembo.io/careers) |
 | [Tempo](companies/tempo.md) | Tempo develops portfolio management software that connects business strategy and work across tools including Jira, Azure DevOps, and Linear. | Spain remote signal | [Website](https://www.tempo.io/) · [Careers](https://jobs.ashbyhq.com/tempo-io) |
 | [Tether](companies/tether.md) | Tether develops digital asset infrastructure, including stablecoins, and supports technology projects aimed at decentralized financial and digital services. | Spain remote signal | [Website](https://tether.io/) · [Careers](https://careers.tether.io/) |
 | [The Access Group](companies/the-access-group.md) | The Access Group develops business management software including charity websites and fundraising tools. | Hybrid or country-restricted evidence | [Website](https://www.theaccessgroup.com/) · [Careers](https://careers.theaccessgroup.com/) |
 | [Thoughtworks](companies/thoughtworks.md) | Thoughtworks provides technology consulting, software development and digital transformation services. | Spain remote signal | [Website](https://www.thoughtworks.com/) · [Careers](https://www.thoughtworks.com/en-es/careers) |
+| [Timeleft](companies/timeleft.md) | Timeleft operates a social platform that matches people for in-person dinners and other small-group gatherings. | Europe / EMEA remote signal | [Website](https://timeleft.com/) · [Careers](https://timeleft.com/careers/) |
 | [Tinybird](companies/tinybird.md) | Tinybird provides managed ClickHouse infrastructure and developer tools for ingesting data, running analytical queries, and delivering real time data APIs. | Spain remote signal | [Website](https://www.tinybird.co/) · [Careers](https://www.tinybird.co/job-offers) |
 | [Tiugo Technologies](companies/tiugo-technologies.md) | ButterCMS provides a headless content-management platform within Tiugo Technologies’ portfolio of developer tools. | Hybrid or country-restricted evidence | [Website](https://buttercms.com/) · [Careers](https://tiugotech.recruitee.com/) |
 | [Todoist](companies/todoist.md) | Todoist develops task management software that helps individuals and teams organize their work, track responsibilities, and plan everyday activities. | Spain remote signal | [Website](https://www.todoist.com/) · [Careers](https://doist.com/careers) |

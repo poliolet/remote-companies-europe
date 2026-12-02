@@ -9,6 +9,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Actian](../companies/actian.md) — remote_with_travel
 - [Alpega](../companies/alpega.md) — remote_with_travel
 - [Checkr](../companies/checkr.md) — fully_remote
+- [Cosuno](../companies/cosuno.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
 - [Resilience Care](../companies/resilience-care.md) — mixed
@@ -34,6 +35,8 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [refurbed](../companies/refurbed.md) — remote_with_travel
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel
 - [Sembi](../companies/sembi.md) — mixed
+- [Tembo](../companies/tembo.md) — fully_remote
+- [Timeleft](../companies/timeleft.md) — mixed
 - [TuneIn](../companies/tunein.md) — fully_remote
 - [Wayflyer](../companies/wayflyer.md) — remote_with_travel
 - [WorkFlex](../companies/workflex.md) — fully_remote

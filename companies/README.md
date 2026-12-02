@@ -99,6 +99,7 @@
 - [Consensys](consensys.md) — Blockchain software
 - [Constructor](constructor.md) — Commerce software
 - [Contentsquare](contentsquare.md) — Digital analytics
+- [Cosuno](cosuno.md) — Construction / Procurement software
 - [Coverflex](coverflex.md) — Employee benefits technology
 - [Cross River](cross-river.md) — Financial infrastructure
 - [CrossPoint](crosspoint.md) — IT consulting
@@ -381,10 +382,12 @@
 - [Teamwork.com](teamwork-com.md) — Professional services automation software
 - [TECDATA Engineering](tecdata-engineering.md) — IT consulting
 - [Techsoulogy](techsoulogy.md) — Advertising technology
+- [Tembo](tembo.md) — Developer tools / AI engineering
 - [Tempo](tempo.md) — Project management software
 - [Tether](tether.md) — Digital assets
 - [The Access Group](the-access-group.md) — Business software
 - [Thoughtworks](thoughtworks.md) — Software consultancy
+- [Timeleft](timeleft.md) — Consumer / Social experiences
 - [Tinybird](tinybird.md) — Data infrastructure
 - [Tiugo Technologies](tiugo-technologies.md) — Developer content platforms
 - [Todoist](todoist.md) — Productivity software

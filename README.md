@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **441 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **442 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,7 +18,7 @@ A public, source-linked directory of **441 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 213
-- **Europe / EMEA remote signal:** 25
+- **Europe / EMEA remote signal:** 26
 - **Global / distributed signal:** 15
 - **Hybrid or country-restricted evidence:** 164
 - **Needs verification:** 24
@@ -190,6 +190,7 @@ A public, source-linked directory of **441 companies** for people researching re
 | [GitBook](companies/gitbook.md) | GitBook provides documentation and knowledge management software that connects product information, answers user questions, and identifies gaps in published knowledge. | Spain remote signal | [Website](https://www.gitbook.com/) · [Careers](https://jobs.ashbyhq.com/GitBook) |
 | [GitHub](companies/github.md) | GitHub operates a software development platform where developers and organizations collaborate on code, manage repositories, and use AI-assisted development tools. | Hybrid or country-restricted evidence | [Website](https://github.com/) · [Careers](https://github.com/about/careers) |
 | [GitLab](companies/gitlab.md) | GitLab develops a DevSecOps platform covering source control, CI/CD, security scanning and AI-assisted software development. | Spain remote signal | [Website](https://about.gitlab.com/) · [Careers](https://job-boards.greenhouse.io/gitlab) |
+| [GoMining](companies/gomining.md) | GoMining operates a Bitcoin ecosystem combining digital mining products, a crypto wallet, payment cards and related financial services. | Europe / EMEA remote signal | [Website](https://gomining.com/) · [Careers](https://gomining.com/careers) |
 | [Gr4vy](companies/gr4vy.md) | Gr4vy provides payment orchestration software that connects payment service providers through one integration and helps enterprises manage transaction processing. | Spain remote signal | [Website](https://gr4vy.com/) · [Careers](https://gr4vy.com/human-resources/) |
 | [Grafana](companies/grafana.md) | Grafana develops open source visualization tools and a managed observability platform for exploring metrics, logs, traces, and application profiles. | Spain remote signal | [Website](https://grafana.com/) · [Careers](https://job-boards.greenhouse.io/grafanalabs) |
 | [Grid Dynamics](companies/grid-dynamics.md) | Grid Dynamics provides digital engineering, data, AI and enterprise software consulting. | Hybrid or country-restricted evidence | [Website](https://www.griddynamics.com/) · [Careers](https://www.griddynamics.com/careers) |

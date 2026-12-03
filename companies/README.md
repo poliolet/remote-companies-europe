@@ -165,6 +165,7 @@
 - [GitBook](gitbook.md) — Documentation software
 - [GitHub](github.md) — Developer tools
 - [GitLab](gitlab.md) — Developer tools
+- [GoMining](gomining.md) — Fintech / Digital assets
 - [Gr4vy](gr4vy.md) — Payments technology
 - [Grafana](grafana.md) — Observability
 - [Grid Dynamics](grid-dynamics.md) — Software consulting

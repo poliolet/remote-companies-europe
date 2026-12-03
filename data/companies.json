@@ -8820,5 +8820,40 @@
         "https://job-boards.eu.greenhouse.io/timeleft/jobs/4962029101"
       ]
     }
+  },
+  {
+    "id": "gomining",
+    "name": "GoMining",
+    "description": "GoMining operates a Bitcoin ecosystem combining digital mining products, a crypto wallet, payment cards and related financial services.",
+    "category": "Fintech / Digital assets",
+    "website": "https://gomining.com/",
+    "careers_url": "https://gomining.com/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The official current board lists Affiliate Manager (Remote) EU and Media Buyer (Remote) EU. The checked Affiliate Manager description explicitly offers fully remote work with flexible hours and full-time status. This is an EU-labelled role-level signal, not a verified list of employment countries or unrestricted European hiring. International retreats and affiliate events are mentioned; other roles offer remote or hybrid arrangements.",
+    "record_reviewed_at": "2026-12-03",
+    "public_sources_checked_at": "2026-12-03",
+    "sources": [
+      "https://gomining.com/",
+      "https://gomining.com/careers",
+      "https://gomining.com/careers/affiliate-manager-remote-eu",
+      "https://gomining.com/careers/media-buyer-remote-eu"
+    ],
+    "verification_note": "The employer's own careers board links both EU-labelled vacancies. The complete Affiliate Manager description and live application form were reviewed; the form does not establish country eligibility or work-right sponsorship. The separate Europe business-development role concerns a sales territory and substantial travel, not an employment-country list. A hidden Worldwide page label was not used to infer worldwide hiring. Confirm local employing entity, employee versus contractor terms, work rights, timezone and mandatory event attendance and expenses per role.",
+    "eligibility": {
+      "scope": "eu_eea",
+      "countries": [],
+      "work_model": "mixed",
+      "restrictions": [
+        "Affiliate Manager (Remote) EU explicitly offers fully remote work and is advertised full-time. EU is the vacancy label; no individual country or blanket EU/EEA employment permission is verified.",
+        "The role requires English for work communication. Flexible hours do not establish an unrestricted timezone policy.",
+        "Affiliate events and international retreats are mentioned. Mandatory attendance, frequency and expense coverage are unconfirmed for this role.",
+        "Other vacancies have remote or hybrid formats. Confirm the local employing entity, work authorization, sponsorship and employee versus contractor terms for each vacancy."
+      ],
+      "checked_at": "2026-12-03",
+      "sources": [
+        "https://gomining.com/careers",
+        "https://gomining.com/careers/affiliate-manager-remote-eu"
+      ]
+    }
   }
 ]

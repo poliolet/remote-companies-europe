@@ -18,6 +18,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Better Stack](../companies/better-stack.md) — mixed
 - [Colonist](../companies/colonist.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
+- [GoMining](../companies/gomining.md) — mixed
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
 - [Ledgy](../companies/ledgy.md) — mixed

@@ -7,13 +7,18 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Actian](../companies/actian.md) — remote_with_travel
+- [Almetra](../companies/almetra.md) — mixed
 - [Alpega](../companies/alpega.md) — remote_with_travel
 - [Checkr](../companies/checkr.md) — fully_remote
 - [Cosuno](../companies/cosuno.md) — mixed
+- [Freshflow](../companies/freshflow.md) — mixed
+- [Kaiko Systems](../companies/kaiko-systems.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
+- [Paul's Job](../companies/pauls-job.md) — mixed
 - [Pennylane](../companies/pennylane.md) — mixed
 - [Resilience Care](../companies/resilience-care.md) — mixed
 - [Rydoo](../companies/rydoo.md) — mixed
+- [voize](../companies/voize.md) — mixed
 
 ## Regional hints — not confirmed country eligibility
 

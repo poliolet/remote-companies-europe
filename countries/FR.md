@@ -16,6 +16,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Resilience Care](../companies/resilience-care.md) — mixed
 - [Sifflet](../companies/sifflet.md) — fully_remote
 - [Sinch](../companies/sinch.md) — mixed
+- [voize](../companies/voize.md) — mixed
 - [Zeliq](../companies/zeliq.md) — mixed
 
 ## Regional hints — not confirmed country eligibility

@@ -18,6 +18,7 @@
 - [Algolia](algolia.md) — Search and discovery software
 - [Alignerr](alignerr.md) — Freelance AI training platform
 - [Alinia AI](alinia-ai.md) — AI governance
+- [Almetra](almetra.md) — Industrial AI
 - [Alpaca](alpaca.md) — Financial technology
 - [Alpega](alpega.md) — Logistics technology
 - [AlphaSights](alphasights.md) — Knowledge services
@@ -150,12 +151,14 @@
 - [Fingerprint](fingerprint.md) — Fraud prevention
 - [Finom](finom.md) — Business financial services
 - [FireHire](firehire.md) — Technical talent platform
+- [Flank](flank.md) — Legal AI
 - [Flexcompute](flexcompute.md) — Engineering software
 - [Flywire](flywire.md) — Payments technology
 - [Fold](fold.md) — Personal finance technology
 - [Form3](form3.md) — Financial technology
 - [Fourthwall](fourthwall.md) — Creator commerce
 - [FreeAgent](freeagent.md) — Accounting software
+- [Freshflow](freshflow.md) — Retail / Supply chain AI
 - [Fundamental](fundamental.md) — Enterprise AI
 - [Fundraise Up](fundraise-up.md) — Nonprofit fundraising software
 - [FYUL](fyul.md) — On-demand commerce
@@ -200,6 +203,7 @@
 - [Jobtome](jobtome.md) — Recruitment technology
 - [JOIN](join.md) — Recruitment software
 - [Joko](joko.md) — Shopping technology
+- [Kaiko Systems](kaiko-systems.md) — Maritime software
 - [Keepler Data Tech](keepler-data-tech.md) — Data and ai consulting
 - [Kestra](kestra.md) — Workflow orchestration
 - [Keyrock](keyrock.md) — Digital asset trading
@@ -236,6 +240,7 @@
 - [Meltwater](meltwater.md) — Media intelligence software
 - [Mentimeter](mentimeter.md) — Presentation software
 - [Mercadona Tech](mercadona-tech.md) — Retail technology
+- [Mercanis](mercanis.md) — Procurement / AI
 - [Mews](mews.md) — Hospitality software
 - [Microsoft](microsoft.md) — Enterprise and consumer technology
 - [Mimica](mimica.md) — Business automation
@@ -261,6 +266,7 @@
 - [Naologic](naologic.md) — Enterprise Software
 - [Nearform](nearform.md) — Software consultancy
 - [Nebius](nebius.md) — AI infrastructure
+- [NENNA.AI](nenna-ai.md) — Enterprise AI / Governance
 - [Netguru](netguru.md) — Software consulting
 - [Netskope](netskope.md) — Cybersecurity
 - [New Relic](new-relic.md) — Observability
@@ -294,6 +300,7 @@
 - [Pantheon](pantheon.md) — Web infrastructure and WebOps
 - [Parabol](parabol.md) — Meeting and team collaboration software
 - [Parloa](parloa.md) — Customer support software
+- [Paul's Job](pauls-job.md) — Recruiting / AI
 - [PcComponentes](pccomponentes.md) — Electronics retail
 - [Pencil](pencil.md) — Generative AI and advertising software
 - [Pennylane](pennylane.md) — Accounting software

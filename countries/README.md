@@ -19,13 +19,13 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Switzerland (CH)](CH.md) — 0 exact; 22 regional hints
 - [Cyprus (CY)](CY.md) — 1 exact; 23 regional hints
 - [Czechia (CZ)](CZ.md) — 1 exact; 23 regional hints
-- [Germany (DE)](DE.md) — 8 exact; 23 regional hints
+- [Germany (DE)](DE.md) — 13 exact; 23 regional hints
 - [Denmark (DK)](DK.md) — 0 exact; 23 regional hints
 - [Estonia (EE)](EE.md) — 1 exact; 23 regional hints
-- [Spain (ES)](ES.md) — 20 exact; 21 regional hints
+- [Spain (ES)](ES.md) — 21 exact; 21 regional hints
 - [Finland (FI)](FI.md) — 0 exact; 23 regional hints
-- [France (FR)](FR.md) — 11 exact; 23 regional hints
-- [United Kingdom (GB)](GB.md) — 13 exact; 21 regional hints
+- [France (FR)](FR.md) — 12 exact; 23 regional hints
+- [United Kingdom (GB)](GB.md) — 14 exact; 21 regional hints
 - [Georgia (GE)](GE.md) — 1 exact; 22 regional hints
 - [Greece (GR)](GR.md) — 1 exact; 23 regional hints
 - [Croatia (HR)](HR.md) — 1 exact; 23 regional hints

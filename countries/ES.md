@@ -14,6 +14,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Hostinger](../companies/hostinger.md) — mixed
 - [Lingokids](../companies/lingokids.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
+- [Mercanis](../companies/mercanis.md) — mixed
 - [Mews](../companies/mews.md) — remote_with_travel
 - [Moniepoint](../companies/moniepoint.md) — fully_remote
 - [NielsenIQ (NIQ)](../companies/nielseniq.md) — mixed

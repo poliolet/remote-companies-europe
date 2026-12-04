@@ -137,6 +137,7 @@ Unknown is not ineligible. No country eligibility has been confirmed; legacy sig
 - [Fingerprint](../companies/fingerprint.md) — unknown
 - [Finom](../companies/finom.md) — unknown
 - [FireHire](../companies/firehire.md) — unknown
+- [Flank](../companies/flank.md) — mixed
 - [Flexcompute](../companies/flexcompute.md) — unknown
 - [Flywire](../companies/flywire.md) — unknown
 - [Fold](../companies/fold.md) — unknown
@@ -233,6 +234,7 @@ Unknown is not ineligible. No country eligibility has been confirmed; legacy sig
 - [Naologic](../companies/naologic.md) — unknown
 - [Nearform](../companies/nearform.md) — unknown
 - [Nebius](../companies/nebius.md) — unknown
+- [NENNA.AI](../companies/nenna-ai.md) — remote_with_travel
 - [Netguru](../companies/netguru.md) — unknown
 - [Netskope](../companies/netskope.md) — unknown
 - [New Relic](../companies/new-relic.md) — unknown
@@ -364,7 +366,6 @@ Unknown is not ineligible. No country eligibility has been confirmed; legacy sig
 - [VistaPrint](../companies/vistaprint.md) — unknown
 - [Vodafone AI and Sovereign Cloud](../companies/vodafone-ai-and-sovereign-cloud.md) — unknown
 - [Voicemod](../companies/voicemod.md) — unknown
-- [voize](../companies/voize.md) — unknown
 - [Vonage](../companies/vonage.md) — unknown
 - [WalletConnect](../companies/walletconnect.md) — unknown
 - [Wave Mobile Money](../companies/wave-mobile-money.md) — unknown

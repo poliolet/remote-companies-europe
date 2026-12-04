@@ -19,6 +19,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Sinch](../companies/sinch.md) — mixed
 - [Tremendous](../companies/tremendous.md) — remote_with_travel
 - [Veriff](../companies/veriff.md) — fully_remote
+- [voize](../companies/voize.md) — mixed
 
 ## Regional hints — not confirmed country eligibility
 

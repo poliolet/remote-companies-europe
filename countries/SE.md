@@ -6,6 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
+- [Bitrefill](../companies/bitrefill.md) — remote_with_travel
 - [Mews](../companies/mews.md) — remote_with_travel
 
 ## Regional hints — not confirmed country eligibility

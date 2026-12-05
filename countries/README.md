@@ -50,7 +50,7 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Romania (RO)](RO.md) — 2 exact; 22 regional hints
 - [Serbia (RS)](RS.md) — 1 exact; 22 regional hints
 - [Russia (RU)](RU.md) — 0 exact; 22 regional hints
-- [Sweden (SE)](SE.md) — 1 exact; 23 regional hints
+- [Sweden (SE)](SE.md) — 2 exact; 23 regional hints
 - [Slovenia (SI)](SI.md) — 0 exact; 23 regional hints
 - [Slovakia (SK)](SK.md) — 0 exact; 23 regional hints
 - [San Marino (SM)](SM.md) — 0 exact; 22 regional hints

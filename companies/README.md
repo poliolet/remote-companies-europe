@@ -51,6 +51,7 @@
 - [BeReal](bereal.md) — Social media
 - [Better Stack](better-stack.md) — Developer tools / Observability
 - [Beyond](beyond.md) — Travel technology
+- [Bitrefill](bitrefill.md) — Fintech / Crypto commerce
 - [Bitso](bitso.md) — Cryptocurrency and payments
 - [Bizneo HR](bizneo-hr.md) — HR software
 - [BJAK](bjak.md) — Insurance technology

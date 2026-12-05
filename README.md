@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **449 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **450 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -20,7 +20,7 @@ A public, source-linked directory of **449 companies** for people researching re
 - **Spain remote signal:** 214
 - **Europe / EMEA remote signal:** 26
 - **Global / distributed signal:** 15
-- **Hybrid or country-restricted evidence:** 170
+- **Hybrid or country-restricted evidence:** 171
 - **Needs verification:** 24
 
 ## Company directory
@@ -76,6 +76,7 @@ A public, source-linked directory of **449 companies** for people researching re
 | [BeReal](companies/bereal.md) | BeReal operates a social network for sharing authentic, unfiltered photos and everyday moments. | Hybrid or country-restricted evidence | [Website](https://bereal.com/) · [Careers](https://jobs.ashbyhq.com/bereal) |
 | [Better Stack](companies/better-stack.md) | Observability and incident-management software combining logs, traces, infrastructure monitoring, status pages and AI-assisted operations. | Europe / EMEA remote signal | [Website](https://betterstack.com/) · [Careers](https://betterstack.com/careers) |
 | [Beyond](companies/beyond.md) | Beyond provides revenue management and dynamic pricing software for short-term rental property managers and owners. | Hybrid or country-restricted evidence | [Website](https://www.beyondpricing.com/) · [Careers](https://www.beyondpricing.com/about/careers) |
+| [Bitrefill](companies/bitrefill.md) | Crypto-commerce platform for buying digital gift cards, eSIMs and mobile top-ups, with payment-card and commerce API products. | Hybrid or country-restricted evidence | [Website](https://www.bitrefill.com/) · [Careers](https://careers.bitrefill.com/) |
 | [Bitso](companies/bitso.md) | Bitso provides cryptocurrency trading and payment infrastructure for individuals and businesses. | Hybrid or country-restricted evidence | [Website](https://bitso.com/) · [Careers](https://bitso.bamboohr.com/careers) |
 | [Bizneo HR](companies/bizneo-hr.md) | Bizneo HR develops human resources software covering recruitment, time tracking, employee records, talent management, and workforce development. | Spain remote signal | [Website](https://www.bizneo.com/) · [Careers](https://www.linkedin.com/jobs/bizneo-hr-jobs-worldwide) |
 | [BJAK](companies/bjak.md) | BJAK operates an online insurance comparison and renewal service for car and motorcycle owners in Malaysia. | Spain remote signal | [Website](https://bjak.my/en) · [Careers](https://jobs.ashbyhq.com/bjakcareer) |

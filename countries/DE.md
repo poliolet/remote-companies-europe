@@ -16,6 +16,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Paul's Job](../companies/pauls-job.md) — mixed
 - [Pennylane](../companies/pennylane.md) — mixed
+- [Pliant](../companies/pliant.md) — mixed
 - [Resilience Care](../companies/resilience-care.md) — mixed
 - [Rydoo](../companies/rydoo.md) — mixed
 - [voize](../companies/voize.md) — mixed

@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **450 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **451 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,7 +18,7 @@ A public, source-linked directory of **450 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 214
-- **Europe / EMEA remote signal:** 26
+- **Europe / EMEA remote signal:** 27
 - **Global / distributed signal:** 15
 - **Hybrid or country-restricted evidence:** 171
 - **Needs verification:** 24
@@ -335,6 +335,7 @@ A public, source-linked directory of **450 companies** for people researching re
 | [Pitchup](companies/pitchup.md) | Pitchup operates an online booking marketplace for campsites, glamping accommodation, and recreational vehicle parks across destinations in multiple countries. | Needs verification | [Website](https://www.pitchup.com/) · [Careers](https://pitchup.applytojob.com/apply) |
 | [Plain Concepts](companies/plain-concepts.md) | Plain Concepts is a Spanish software engineering consultancy that builds custom software, data platforms and AI solutions for client companies. | Spain remote signal | [Website](https://www.plainconcepts.com/) · [Careers](https://apply.workable.com/plainconcepts/) |
 | [Pleo](companies/pleo.md) | Pleo provides company payment cards and expense management software that help businesses oversee employee purchases and monitor spending. | Spain remote signal | [Website](https://www.pleo.io/es) · [Careers](https://jobs.ashbyhq.com/pleo) |
+| [Pliant](companies/pliant.md) | B2B payments infrastructure combining commercial card issuing, payment accounts, foreign exchange and spend management through a modular platform and APIs. | Europe / EMEA remote signal | [Website](https://www.getpliant.com/) · [Careers](https://jobs.ashbyhq.com/pliant) |
 | [Poolside AI](companies/poolside-ai.md) | Poolside AI develops foundation models and agentic coding tools, including open weight models designed for software development tasks. | Spain remote signal | [Website](https://poolside.ai/) · [Careers](https://jobs.ashbyhq.com/poolside) |
 | [PostHog](companies/posthog.md) | PostHog provides product analytics, session replay, error tracking, experimentation, and data tools that help software teams understand and improve their products. | Spain remote signal | [Website](https://posthog.com/) · [Careers](https://posthog.com/careers) |
 | [Postman](companies/postman.md) | Postman provides API development tools for designing, building, testing, monitoring, and governing APIs, with collaboration and AI agent capabilities. | Spain remote signal | [Website](https://www.postman.com/) · [Careers](https://www.postman.com/company/careers/) |

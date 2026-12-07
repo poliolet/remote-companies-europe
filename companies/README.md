@@ -310,6 +310,7 @@
 - [Pitchup](pitchup.md) — Travel marketplace
 - [Plain Concepts](plain-concepts.md) — Data and ai consulting
 - [Pleo](pleo.md) — Financial software
+- [Pliant](pliant.md) — Fintech / business payments
 - [Poolside AI](poolside-ai.md) — AI models and developer tools
 - [PostHog](posthog.md) — Product analytics
 - [Postman](postman.md) — Developer tools

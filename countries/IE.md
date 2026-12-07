@@ -28,6 +28,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [MonetizeMore](../companies/monetizemore.md) — fully_remote
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
+- [Pliant](../companies/pliant.md) — mixed
 - [refurbed](../companies/refurbed.md) — remote_with_travel
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel
 - [Sembi](../companies/sembi.md) — mixed

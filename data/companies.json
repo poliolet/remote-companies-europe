@@ -9201,5 +9201,45 @@
         "https://careers.bitrefill.com/pages/join-bitrefill"
       ]
     }
+  },
+  {
+    "id": "pliant",
+    "name": "Pliant",
+    "description": "B2B payments infrastructure combining commercial card issuing, payment accounts, foreign exchange and spend management through a modular platform and APIs.",
+    "category": "Fintech / business payments",
+    "website": "https://www.getpliant.com/",
+    "careers_url": "https://jobs.ashbyhq.com/pliant",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Role-specific remote evidence: the official Payment Program Manager posting lists Germany (Remote), full-time employment and remote flexibility. Engineering Manager - Platform Core is titled EU/UK remote and lists Remote (European Union). Other roles are hybrid; this is not a company-wide remote policy or unrestricted European hiring permission.",
+    "record_reviewed_at": "2026-12-07",
+    "public_sources_checked_at": "2026-12-07",
+    "sources": [
+      "https://www.getpliant.com/en/careers",
+      "https://jobs.ashbyhq.com/pliant",
+      "https://jobs.ashbyhq.com/pliant/f1e62eb1-ae47-4151-8b38-9197b6447609",
+      "https://jobs.ashbyhq.com/pliant/15a92045-f8c8-4627-b159-ce468a5f33f5",
+      "https://api.ashbyhq.com/posting-api/job-board/pliant"
+    ],
+    "verification_note": "Corporate careers links endorse this Ashby board. Its live public API returned 29 listed roles at review. The Platform Core title says EU/UK remote, its primary location says European Union, and API postal address says Germany; these fields do not establish an exhaustive employment-country list. Only Germany is recorded as an exact country, supported independently by the Germany-remote payments role. Employee nationalities, customer markets and card-issuing coverage are not hiring eligibility. Vacancy status can change.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [
+        "DE"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Germany is explicitly listed for the checked remote payments role; other roles may be hybrid or have different country requirements.",
+        "EU/UK remote engineering title and EU primary location are regional signals, not permission to work in every European country; API postal metadata says Germany.",
+        "Spain eligibility and the complete country-of-employment list are not independently confirmed.",
+        "Office attendance, team-event frequency, mandatory travel and cost coverage are not specified in the checked remote descriptions; confirm per role.",
+        "Work authorization, sponsorship, contracting entity and required timezone overlap remain unconfirmed."
+      ],
+      "checked_at": "2026-12-07",
+      "sources": [
+        "https://jobs.ashbyhq.com/pliant/f1e62eb1-ae47-4151-8b38-9197b6447609",
+        "https://jobs.ashbyhq.com/pliant/15a92045-f8c8-4627-b159-ce468a5f33f5",
+        "https://api.ashbyhq.com/posting-api/job-board/pliant"
+      ]
+    }
   }
 ]

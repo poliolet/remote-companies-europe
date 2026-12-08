@@ -7,53 +7,53 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 
 [Country code reference](countrycodes.md) · [Unknown eligibility](unknown.md)
 
-- [Andorra (AD)](AD.md) — 0 exact; 23 regional hints
-- [Albania (AL)](AL.md) — 0 exact; 23 regional hints
-- [Armenia (AM)](AM.md) — 0 exact; 23 regional hints
-- [Austria (AT)](AT.md) — 0 exact; 24 regional hints
-- [Azerbaijan (AZ)](AZ.md) — 0 exact; 23 regional hints
-- [Bosnia and Herzegovina (BA)](BA.md) — 0 exact; 23 regional hints
-- [Belgium (BE)](BE.md) — 0 exact; 24 regional hints
-- [Bulgaria (BG)](BG.md) — 2 exact; 24 regional hints
-- [Belarus (BY)](BY.md) — 0 exact; 23 regional hints
-- [Switzerland (CH)](CH.md) — 0 exact; 23 regional hints
-- [Cyprus (CY)](CY.md) — 1 exact; 24 regional hints
-- [Czechia (CZ)](CZ.md) — 1 exact; 24 regional hints
-- [Germany (DE)](DE.md) — 14 exact; 23 regional hints
-- [Denmark (DK)](DK.md) — 0 exact; 24 regional hints
-- [Estonia (EE)](EE.md) — 1 exact; 24 regional hints
-- [Spain (ES)](ES.md) — 21 exact; 22 regional hints
-- [Finland (FI)](FI.md) — 0 exact; 24 regional hints
-- [France (FR)](FR.md) — 12 exact; 24 regional hints
-- [United Kingdom (GB)](GB.md) — 14 exact; 22 regional hints
-- [Georgia (GE)](GE.md) — 1 exact; 23 regional hints
-- [Greece (GR)](GR.md) — 1 exact; 24 regional hints
-- [Croatia (HR)](HR.md) — 1 exact; 24 regional hints
-- [Hungary (HU)](HU.md) — 1 exact; 24 regional hints
-- [Ireland (IE)](IE.md) — 3 exact; 24 regional hints
-- [Iceland (IS)](IS.md) — 0 exact; 24 regional hints
-- [Italy (IT)](IT.md) — 5 exact; 23 regional hints
-- [Kazakhstan (KZ)](KZ.md) — 0 exact; 23 regional hints
-- [Liechtenstein (LI)](LI.md) — 0 exact; 24 regional hints
-- [Lithuania (LT)](LT.md) — 1 exact; 24 regional hints
-- [Luxembourg (LU)](LU.md) — 0 exact; 24 regional hints
-- [Latvia (LV)](LV.md) — 0 exact; 24 regional hints
-- [Monaco (MC)](MC.md) — 0 exact; 23 regional hints
-- [Moldova (MD)](MD.md) — 0 exact; 23 regional hints
-- [Montenegro (ME)](ME.md) — 1 exact; 23 regional hints
-- [North Macedonia (MK)](MK.md) — 0 exact; 23 regional hints
-- [Malta (MT)](MT.md) — 0 exact; 24 regional hints
-- [Netherlands (NL)](NL.md) — 1 exact; 24 regional hints
-- [Norway (NO)](NO.md) — 0 exact; 24 regional hints
-- [Poland (PL)](PL.md) — 5 exact; 22 regional hints
-- [Portugal (PT)](PT.md) — 8 exact; 23 regional hints
-- [Romania (RO)](RO.md) — 2 exact; 23 regional hints
-- [Serbia (RS)](RS.md) — 1 exact; 23 regional hints
-- [Russia (RU)](RU.md) — 0 exact; 23 regional hints
-- [Sweden (SE)](SE.md) — 2 exact; 24 regional hints
-- [Slovenia (SI)](SI.md) — 0 exact; 24 regional hints
-- [Slovakia (SK)](SK.md) — 0 exact; 24 regional hints
-- [San Marino (SM)](SM.md) — 0 exact; 23 regional hints
-- [Türkiye (TR)](TR.md) — 0 exact; 23 regional hints
-- [Ukraine (UA)](UA.md) — 0 exact; 23 regional hints
-- [Holy See (VA)](VA.md) — 0 exact; 23 regional hints
+- [Andorra (AD)](AD.md) — 0 exact; 24 regional hints
+- [Albania (AL)](AL.md) — 0 exact; 24 regional hints
+- [Armenia (AM)](AM.md) — 0 exact; 24 regional hints
+- [Austria (AT)](AT.md) — 0 exact; 25 regional hints
+- [Azerbaijan (AZ)](AZ.md) — 0 exact; 24 regional hints
+- [Bosnia and Herzegovina (BA)](BA.md) — 0 exact; 24 regional hints
+- [Belgium (BE)](BE.md) — 0 exact; 25 regional hints
+- [Bulgaria (BG)](BG.md) — 2 exact; 25 regional hints
+- [Belarus (BY)](BY.md) — 0 exact; 24 regional hints
+- [Switzerland (CH)](CH.md) — 0 exact; 24 regional hints
+- [Cyprus (CY)](CY.md) — 1 exact; 25 regional hints
+- [Czechia (CZ)](CZ.md) — 1 exact; 25 regional hints
+- [Germany (DE)](DE.md) — 14 exact; 24 regional hints
+- [Denmark (DK)](DK.md) — 0 exact; 25 regional hints
+- [Estonia (EE)](EE.md) — 1 exact; 25 regional hints
+- [Spain (ES)](ES.md) — 22 exact; 23 regional hints
+- [Finland (FI)](FI.md) — 0 exact; 25 regional hints
+- [France (FR)](FR.md) — 12 exact; 25 regional hints
+- [United Kingdom (GB)](GB.md) — 14 exact; 23 regional hints
+- [Georgia (GE)](GE.md) — 1 exact; 24 regional hints
+- [Greece (GR)](GR.md) — 1 exact; 25 regional hints
+- [Croatia (HR)](HR.md) — 1 exact; 25 regional hints
+- [Hungary (HU)](HU.md) — 1 exact; 25 regional hints
+- [Ireland (IE)](IE.md) — 3 exact; 25 regional hints
+- [Iceland (IS)](IS.md) — 0 exact; 25 regional hints
+- [Italy (IT)](IT.md) — 5 exact; 24 regional hints
+- [Kazakhstan (KZ)](KZ.md) — 0 exact; 24 regional hints
+- [Liechtenstein (LI)](LI.md) — 0 exact; 25 regional hints
+- [Lithuania (LT)](LT.md) — 1 exact; 25 regional hints
+- [Luxembourg (LU)](LU.md) — 0 exact; 25 regional hints
+- [Latvia (LV)](LV.md) — 0 exact; 25 regional hints
+- [Monaco (MC)](MC.md) — 0 exact; 24 regional hints
+- [Moldova (MD)](MD.md) — 0 exact; 24 regional hints
+- [Montenegro (ME)](ME.md) — 1 exact; 24 regional hints
+- [North Macedonia (MK)](MK.md) — 0 exact; 24 regional hints
+- [Malta (MT)](MT.md) — 0 exact; 25 regional hints
+- [Netherlands (NL)](NL.md) — 1 exact; 25 regional hints
+- [Norway (NO)](NO.md) — 0 exact; 25 regional hints
+- [Poland (PL)](PL.md) — 5 exact; 23 regional hints
+- [Portugal (PT)](PT.md) — 9 exact; 24 regional hints
+- [Romania (RO)](RO.md) — 2 exact; 24 regional hints
+- [Serbia (RS)](RS.md) — 1 exact; 24 regional hints
+- [Russia (RU)](RU.md) — 0 exact; 24 regional hints
+- [Sweden (SE)](SE.md) — 2 exact; 25 regional hints
+- [Slovenia (SI)](SI.md) — 0 exact; 25 regional hints
+- [Slovakia (SK)](SK.md) — 0 exact; 25 regional hints
+- [San Marino (SM)](SM.md) — 0 exact; 24 regional hints
+- [Türkiye (TR)](TR.md) — 0 exact; 24 regional hints
+- [Ukraine (UA)](UA.md) — 0 exact; 24 regional hints
+- [Holy See (VA)](VA.md) — 0 exact; 24 regional hints

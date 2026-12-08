@@ -9241,5 +9241,80 @@
         "https://api.ashbyhq.com/posting-api/job-board/pliant"
       ]
     }
+  },
+  {
+    "id": "tigerdata",
+    "name": "TigerData",
+    "description": "PostgreSQL database platform and TimescaleDB developer tools for time-series, analytical and real-time application workloads.",
+    "category": "Data infrastructure / databases",
+    "website": "https://www.tigerdata.com/",
+    "careers_url": "https://www.tigerdata.com/careers",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "Remote-first employer with fully remote opportunities. The checked Database Support Engineer postings explicitly require current residence in Spain or Portugal respectively. These are country-specific roles, not unrestricted EMEA or worldwide employment permission.",
+    "record_reviewed_at": "2026-12-08",
+    "public_sources_checked_at": "2026-12-08",
+    "sources": [
+      "https://www.tigerdata.com/careers",
+      "https://www.tigerdata.com/careers/ad4d08bc-1f76-4901-918a-2eb19e619acd",
+      "https://www.tigerdata.com/careers/49d30236-c354-4cd9-9114-e225e277994c"
+    ],
+    "verification_note": "Official careers and both complete country-specific descriptions were checked. The employer identifies itself as formerly Timescale. Generic global remote benefits do not override the individual residence requirements. Current vacancy status and country-specific benefits can change.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES",
+        "PT"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Spain and Portugal are supported by separate postings requiring candidates already based in the respective country; no other country is confirmed here.",
+        "The checked support roles specify Monday-Friday local-hour shifts and on-call rotation approximately every five weeks.",
+        "Corporate benefits include global offsites and meetups; required frequency, attendance obligations and cost coverage are not specified.",
+        "Work authorization, sponsorship and contracting entity must be confirmed for the individual role; global remote marketing is not unrestricted cross-border hiring permission."
+      ],
+      "checked_at": "2026-12-08",
+      "sources": [
+        "https://www.tigerdata.com/careers",
+        "https://www.tigerdata.com/careers/ad4d08bc-1f76-4901-918a-2eb19e619acd",
+        "https://www.tigerdata.com/careers/49d30236-c354-4cd9-9114-e225e277994c"
+      ]
+    }
+  },
+  {
+    "id": "wundergraph",
+    "name": "WunderGraph",
+    "description": "Open-source GraphQL federation and API collaboration platform, including the Cosmo router, gateway and governance tools.",
+    "category": "Developer tools / API infrastructure",
+    "website": "https://wundergraph.com/",
+    "careers_url": "https://wundergraph.com/jobs",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Fully remote employer without an office or headquarters under its published working policy. Its live Senior/Staff Golang Engineer posting explicitly targets EMEA, requires CET working hours and travel to meet the team at least twice a year or attend working meetings. Regional eligibility is not an exhaustive country-of-employment list.",
+    "record_reviewed_at": "2026-12-08",
+    "public_sources_checked_at": "2026-12-08",
+    "sources": [
+      "https://wundergraph.com/jobs",
+      "https://wundergraph.com/jobs/b6f74cd5-4bd7-4c06-b865-3f61a9f3de8a",
+      "https://jobs.ashbyhq.com/WunderGraph",
+      "https://api.ashbyhq.com/posting-api/job-board/WunderGraph"
+    ],
+    "verification_note": "Corporate role page endorses the exact Ashby application; live API returned three listed roles matching the corporate board. The checked EMEA role has Germany/Frankfurt postal metadata, while corporate structured applicant geography says Remote rather than a country. No exhaustive exact country permissions or Spain eligibility are inferred. Its body says hiring is usually through Deel as employer of record, except Germany and Florida with direct hiring; final arrangement must be confirmed per role.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "The checked engineering role targets EMEA and requires ability to work within the CET time zone; this does not confirm every European employment country.",
+        "Willingness and ability to travel for team meetings at least twice yearly or join working meetings is required; duration and expense coverage are not specified.",
+        "Company policy also describes hackathons, working weeks, annual retreat, conferences and gatherings throughout the year; remote does not mean travel-free.",
+        "Germany/Frankfurt API postal metadata and generic Remote structured applicant geography do not establish an exhaustive residence-country list; Spain is unconfirmed.",
+        "Employer-of-record hiring through Deel is described as usual, with Germany/Florida direct-hiring exceptions; confirm residence eligibility, work rights, sponsorship and actual contract terms."
+      ],
+      "checked_at": "2026-12-08",
+      "sources": [
+        "https://wundergraph.com/jobs",
+        "https://wundergraph.com/jobs/b6f74cd5-4bd7-4c06-b865-3f61a9f3de8a",
+        "https://api.ashbyhq.com/posting-api/job-board/WunderGraph"
+      ]
+    }
   }
 ]

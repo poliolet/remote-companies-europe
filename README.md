@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **451 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **453 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -17,8 +17,8 @@ A public, source-linked directory of **451 companies** for people researching re
 
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
-- **Spain remote signal:** 214
-- **Europe / EMEA remote signal:** 27
+- **Spain remote signal:** 215
+- **Europe / EMEA remote signal:** 28
 - **Global / distributed signal:** 15
 - **Hybrid or country-restricted evidence:** 171
 - **Needs verification:** 24
@@ -422,6 +422,7 @@ A public, source-linked directory of **451 companies** for people researching re
 | [Tether](companies/tether.md) | Tether develops digital asset infrastructure, including stablecoins, and supports technology projects aimed at decentralized financial and digital services. | Spain remote signal | [Website](https://tether.io/) · [Careers](https://careers.tether.io/) |
 | [The Access Group](companies/the-access-group.md) | The Access Group develops business management software including charity websites and fundraising tools. | Hybrid or country-restricted evidence | [Website](https://www.theaccessgroup.com/) · [Careers](https://careers.theaccessgroup.com/) |
 | [Thoughtworks](companies/thoughtworks.md) | Thoughtworks provides technology consulting, software development and digital transformation services. | Spain remote signal | [Website](https://www.thoughtworks.com/) · [Careers](https://www.thoughtworks.com/en-es/careers) |
+| [TigerData](companies/tigerdata.md) | PostgreSQL database platform and TimescaleDB developer tools for time-series, analytical and real-time application workloads. | Spain remote signal | [Website](https://www.tigerdata.com/) · [Careers](https://www.tigerdata.com/careers) |
 | [Timeleft](companies/timeleft.md) | Timeleft operates a social platform that matches people for in-person dinners and other small-group gatherings. | Europe / EMEA remote signal | [Website](https://timeleft.com/) · [Careers](https://timeleft.com/careers/) |
 | [Tinybird](companies/tinybird.md) | Tinybird provides managed ClickHouse infrastructure and developer tools for ingesting data, running analytical queries, and delivering real time data APIs. | Spain remote signal | [Website](https://www.tinybird.co/) · [Careers](https://www.tinybird.co/job-offers) |
 | [Tiugo Technologies](companies/tiugo-technologies.md) | ButterCMS provides a headless content-management platform within Tiugo Technologies’ portfolio of developer tools. | Hybrid or country-restricted evidence | [Website](https://buttercms.com/) · [Careers](https://tiugotech.recruitee.com/) |
@@ -465,6 +466,7 @@ A public, source-linked directory of **451 companies** for people researching re
 | [Wikimedia Foundation](companies/wikimedia-foundation.md) | The Wikimedia Foundation operates Wikipedia and other free knowledge projects, maintaining technical infrastructure and supporting the communities that create their content. | Spain remote signal | [Website](https://wikimediafoundation.org/) · [Careers](https://wikimediafoundation.org/jobs/) |
 | [Workato](companies/workato.md) | Workato provides an enterprise platform that integrates applications and data while orchestrating workflows, AI agents, and automated business processes. | Spain remote signal | [Website](https://www.workato.com/) · [Careers](https://www.workato.com/careers) |
 | [WorkFlex](companies/workflex.md) | Compliance software for business travel, workations and international assignments, covering tax, social security, immigration and duty of care. | Global / distributed signal | [Website](https://www.workflex.com/) · [Careers](https://careers.workflex.com/) |
+| [WunderGraph](companies/wundergraph.md) | Open-source GraphQL federation and API collaboration platform, including the Cosmo router, gateway and governance tools. | Europe / EMEA remote signal | [Website](https://wundergraph.com/) · [Careers](https://wundergraph.com/jobs) |
 | [Wunderkind](companies/wunderkind.md) | Wunderkind provides identity resolution and AI-driven marketing software that helps businesses personalize customer engagement and convert anonymous website traffic. | Needs verification | [Website](https://www.wunderkind.co/) · [Careers](https://www.wunderkind.co/careers) |
 | [Xebia](companies/xebia.md) | Xebia provides digital engineering, AI, cloud and data consulting services, including security work. | Hybrid or country-restricted evidence | [Website](https://xebia.com/) · [Careers](https://xebia.com/careers/) |
 | [XING](companies/xing.md) | XING provides a professional networking and recruiting platform focused on German-speaking markets. | Hybrid or country-restricted evidence | [Website](https://www.xing.com/) · [Careers](https://corporate.xing.com/en/career) |

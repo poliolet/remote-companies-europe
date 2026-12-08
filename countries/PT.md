@@ -11,6 +11,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Hostinger](../companies/hostinger.md) — mixed
 - [OLX Group](../companies/olx-group.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
+- [TigerData](../companies/tigerdata.md) — remote_with_travel
 - [Tyk](../companies/tyk.md) — remote_with_travel
 - [Unit4](../companies/unit4.md) — mixed
 - [WeTravel](../companies/wetravel.md) — remote_with_travel
@@ -41,4 +42,5 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [TuneIn](../companies/tunein.md) — fully_remote
 - [Wayflyer](../companies/wayflyer.md) — remote_with_travel
 - [WorkFlex](../companies/workflex.md) — fully_remote
+- [WunderGraph](../companies/wundergraph.md) — remote_with_travel
 - [XING](../companies/xing.md) — mixed

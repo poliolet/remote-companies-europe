@@ -397,6 +397,7 @@
 - [Tether](tether.md) — Digital assets
 - [The Access Group](the-access-group.md) — Business software
 - [Thoughtworks](thoughtworks.md) — Software consultancy
+- [TigerData](tigerdata.md) — Data infrastructure / databases
 - [Timeleft](timeleft.md) — Consumer / Social experiences
 - [Tinybird](tinybird.md) — Data infrastructure
 - [Tiugo Technologies](tiugo-technologies.md) — Developer content platforms
@@ -440,6 +441,7 @@
 - [Wikimedia Foundation](wikimedia-foundation.md) — Nonprofit knowledge infrastructure
 - [Workato](workato.md) — Business automation
 - [WorkFlex](workflex.md) — HR technology / Global mobility compliance
+- [WunderGraph](wundergraph.md) — Developer tools / API infrastructure
 - [Wunderkind](wunderkind.md) — Marketing software
 - [Xebia](xebia.md) — IT consulting
 - [XING](xing.md) — Professional networking and recruitment

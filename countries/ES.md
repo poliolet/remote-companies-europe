@@ -24,6 +24,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [SDG Group](../companies/sdg-group.md) — mixed
 - [Seqera](../companies/seqera.md) — fully_remote
 - [TECDATA Engineering](../companies/tecdata-engineering.md) — fully_remote
+- [TigerData](../companies/tigerdata.md) — remote_with_travel
 - [Tremendous](../companies/tremendous.md) — remote_with_travel
 - [Veriff](../companies/veriff.md) — fully_remote
 - [WeTravel](../companies/wetravel.md) — remote_with_travel
@@ -53,4 +54,5 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [TuneIn](../companies/tunein.md) — fully_remote
 - [Wayflyer](../companies/wayflyer.md) — remote_with_travel
 - [WorkFlex](../companies/workflex.md) — fully_remote
+- [WunderGraph](../companies/wundergraph.md) — remote_with_travel
 - [XING](../companies/xing.md) — mixed

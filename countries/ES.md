@@ -20,6 +20,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [NielsenIQ (NIQ)](../companies/nielseniq.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
+- [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Rover](../companies/rover.md) — mixed
 - [SDG Group](../companies/sdg-group.md) — mixed
 - [Seqera](../companies/seqera.md) — fully_remote
@@ -36,6 +37,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [B12](../companies/b12.md) — fully_remote
 - [Better Stack](../companies/better-stack.md) — mixed
 - [Colonist](../companies/colonist.md) — remote_with_travel
+- [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
 - [GoMining](../companies/gomining.md) — mixed
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
@@ -46,6 +48,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
 - [Pliant](../companies/pliant.md) — mixed
+- [Railway](../companies/railway.md) — remote_with_travel
 - [refurbed](../companies/refurbed.md) — remote_with_travel
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel
 - [Sembi](../companies/sembi.md) — mixed

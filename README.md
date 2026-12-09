@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **453 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **457 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -17,10 +17,10 @@ A public, source-linked directory of **453 companies** for people researching re
 
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
-- **Spain remote signal:** 215
-- **Europe / EMEA remote signal:** 28
-- **Global / distributed signal:** 15
-- **Hybrid or country-restricted evidence:** 171
+- **Spain remote signal:** 216
+- **Europe / EMEA remote signal:** 29
+- **Global / distributed signal:** 16
+- **Hybrid or country-restricted evidence:** 172
 - **Needs verification:** 24
 
 ## Company directory
@@ -37,6 +37,7 @@ A public, source-linked directory of **453 companies** for people researching re
 | [adnymics](companies/adnymics.md) | adnymics provides personalized parcel inserts and automated direct-mail marketing. | Hybrid or country-restricted evidence | [Website](https://adnymics.com/) · [Careers](https://adnymics.com/karriere/) |
 | [Adthena](companies/adthena.md) | Adthena provides search-advertising intelligence and competitive analysis software. | Spain remote signal | [Website](https://www.adthena.com/) · [Careers](https://www.adthena.com/company/careers/) |
 | [Affirm](companies/affirm.md) | Affirm provides consumer financing that lets shoppers split purchases into installments through participating merchants and its payment platform. | Spain remote signal | [Website](https://www.affirm.com/) · [Careers](https://job-boards.greenhouse.io/affirm) |
+| [Aikido Security](companies/aikido-security.md) | Aikido Security develops software that identifies, validates and helps remediate security vulnerabilities in applications and cloud environments. | Hybrid or country-restricted evidence | [Website](https://www.aikido.dev/) · [Careers](https://aikidosecurity.recruitee.com/) |
 | [Airalo](companies/airalo.md) | Airalo sells digital eSIM plans that let travelers obtain mobile data connectivity across countries and regions. | Spain remote signal | [Website](https://www.airalo.com/) · [Careers](https://jobs.lever.co/airalo) |
 | [Akamai](companies/akamai.md) | Akamai provides content delivery and cloud security services that help organizations protect websites, applications, and internet traffic. | Spain remote signal | [Website](https://www.akamai.com/) · [Careers](https://jobs.akamai.com/en/sites/CX_1/jobs) |
 | [Alan](companies/alan.md) | Alan provides health insurance and digital healthcare services, including preventive care, telemedicine, and employee wellbeing support. | Spain remote signal | [Website](https://alan.com/es-es) · [Careers](https://jobs.ashbyhq.com/alan) |
@@ -128,6 +129,7 @@ A public, source-linked directory of **453 companies** for people researching re
 | [Contentsquare](companies/contentsquare.md) | Contentsquare provides digital experience analytics that help businesses understand customer journeys and identify opportunities to improve websites and applications. | Spain remote signal | [Website](https://contentsquare.com/) · [Careers](https://jobs.lever.co/contentsquare/) |
 | [Cosuno](companies/cosuno.md) | Cosuno develops construction procurement software for tendering, bid comparison and subcontractor collaboration. | Hybrid or country-restricted evidence | [Website](https://www.cosuno.com/) · [Careers](https://www.cosuno.com/web/en/company) |
 | [Coverflex](companies/coverflex.md) | Coverflex provides a platform for companies to administer employee benefits, flexible compensation, meal allowances, and insurance options. | Europe / EMEA remote signal | [Website](https://www.coverflex.com/es) · [Careers](https://careers.coverflex.com/) |
+| [Crisp](companies/crisp.md) | Crisp develops customer-service software that combines live chat, email and other customer communications in a shared support workspace. | Europe / EMEA remote signal | [Website](https://crisp.chat/) · [Careers](https://crisp.chat/en/careers/) |
 | [Cross River](companies/cross-river.md) | Cross River provides banking and financial technology infrastructure for payments, cards, lending and digital assets. | Hybrid or country-restricted evidence | [Website](https://www.crossriver.com/) · [Careers](https://www.crossriver.com/careers) |
 | [CrossPoint](companies/crosspoint.md) | CrossPoint provides Microsoft technology solutions and consulting services that help businesses improve their operations and support their teams. | Spain remote signal | [Website](https://www.crosspoint365.com/) · [Careers](https://www.crosspoint365.com/trabaja-con-nosotros/) |
 | [Customer.io](companies/customer-io.md) | Customer.io provides customer engagement software for building personalized messaging journeys across email, mobile push notifications, SMS, and applications. | Europe / EMEA remote signal | [Website](https://customer.io/) · [Careers](https://customer.io/careers) |
@@ -344,9 +346,11 @@ A public, source-linked directory of **453 companies** for people researching re
 | [Profile Software Services](companies/profile-software-services.md) | Profile Software Services provides custom software development, technology architecture, cloud computing, mobile applications, and design services for business clients. | Spain remote signal | [Website](https://profile.es/) · [Careers](https://profile.es/oportunidades-empleo-it/) |
 | [Progress](companies/progress.md) | Progress develops enterprise software; Chef is its infrastructure automation and configuration-management product business. | Spain remote signal | [Website](https://www.progress.com/) · [Careers](https://www.progress.com/company/careers/open-positions) |
 | [Prosper AI](companies/prosper-ai.md) | Prosper AI develops AI agents that automate healthcare administration, including patient scheduling, insurance verification, referral intake, and billing communications. | Needs verification | [Website](https://www.getprosper.ai/) · [Careers](https://jobs.ashbyhq.com/prosper-ai) |
+| [Qdrant](companies/qdrant.md) | Qdrant develops an open-source vector search engine and managed cloud services for semantic search, retrieval-augmented generation and other AI applications. | Spain remote signal | [Website](https://qdrant.tech/) · [Careers](https://jobs.ashbyhq.com/qdrant.tech) |
 | [Qonto](companies/qonto.md) | Qonto provides business accounts, payments and financial management tools for small and medium-sized businesses. | Spain remote signal | [Website](https://qonto.com/) · [Careers](https://jobs.ashbyhq.com/qonto) |
 | [Qualifyze](companies/qualifyze.md) | Qualifyze provides supplier risk management software, audit coordination, and GxP audit reports for pharmaceutical supply chains. | Needs verification | [Website](https://www.qualifyze.com/) · [Careers](https://qualifyzegmbh.recruitee.com/job-list) |
 | [Radiant](companies/radiant.md) | Radiant supplies AI cloud infrastructure and GPU computing services, continuing the Ori business. | Hybrid or country-restricted evidence | [Website](https://radiant.co/) · [Careers](https://radiant.co/careers) |
+| [Railway](companies/railway.md) | Railway provides a cloud platform for deploying and operating applications, databases and infrastructure services. | Global / distributed signal | [Website](https://railway.com/) · [Careers](https://railway.com/careers) |
 | [Rapptr Labs](companies/rapptr-labs.md) | Rapptr Labs designs and develops mobile applications and web products for client businesses. | Spain remote signal | [Website](https://www.RapptrLabs.com/) · [Careers](https://careers.rapptrlabs.com) |
 | [Reddit](companies/reddit.md) | Reddit operates an online platform where people form communities to discuss interests, share content, and exchange information. | Hybrid or country-restricted evidence | [Website](https://reddit.com) · [Careers](https://redditinc.com/careers) |
 | [refurbed](companies/refurbed.md) | refurbed operates an online marketplace for professionally refurbished electronics and other products, helping extend product lifetimes and reduce waste. | Europe / EMEA remote signal | [Website](https://www.refurbed.com/) · [Careers](https://www.refurbed.de/en-de/jobs/) |

@@ -16,6 +16,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [B12](../companies/b12.md) — fully_remote
 - [Better Stack](../companies/better-stack.md) — mixed
 - [Colonist](../companies/colonist.md) — remote_with_travel
+- [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
 - [GoMining](../companies/gomining.md) — mixed
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
@@ -28,6 +29,8 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
 - [Pliant](../companies/pliant.md) — mixed
+- [Qdrant](../companies/qdrant.md) — remote_with_travel
+- [Railway](../companies/railway.md) — remote_with_travel
 - [refurbed](../companies/refurbed.md) — remote_with_travel
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel
 - [Sembi](../companies/sembi.md) — mixed

@@ -12,6 +12,7 @@
 - [adnymics](adnymics.md) — Marketing technology
 - [Adthena](adthena.md) — Advertising technology
 - [Affirm](affirm.md) — Financial technology
+- [Aikido Security](aikido-security.md) — Cybersecurity
 - [Airalo](airalo.md) — Telecommunications
 - [Akamai](akamai.md) — Cloud infrastructure
 - [Alan](alan.md) — Health insurance
@@ -103,6 +104,7 @@
 - [Contentsquare](contentsquare.md) — Digital analytics
 - [Cosuno](cosuno.md) — Construction / Procurement software
 - [Coverflex](coverflex.md) — Employee benefits technology
+- [Crisp](crisp.md) — Customer service software
 - [Cross River](cross-river.md) — Financial infrastructure
 - [CrossPoint](crosspoint.md) — IT consulting
 - [Customer.io](customer-io.md) — Marketing software
@@ -319,9 +321,11 @@
 - [Profile Software Services](profile-software-services.md) — Software consulting
 - [Progress](progress.md) — Enterprise software and DevOps
 - [Prosper AI](prosper-ai.md) — Healthcare ai
+- [Qdrant](qdrant.md) — AI infrastructure
 - [Qonto](qonto.md) — Financial technology
 - [Qualifyze](qualifyze.md) — Pharmaceutical compliance software
 - [Radiant](radiant.md) — AI cloud infrastructure
+- [Railway](railway.md) — Cloud infrastructure
 - [Rapptr Labs](rapptr-labs.md) — Digital product agency
 - [Reddit](reddit.md) — Social platform / online communities
 - [refurbed](refurbed.md) — Recommerce marketplace

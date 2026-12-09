@@ -9316,5 +9316,93 @@
         "https://api.ashbyhq.com/posting-api/job-board/WunderGraph"
       ]
     }
+  },
+  {
+    "id": "aikido-security",
+    "name": "Aikido Security",
+    "description": "Aikido Security develops software that identifies, validates and helps remediate security vulnerabilities in applications and cloud environments.",
+    "category": "Cybersecurity",
+    "website": "https://www.aikido.dev/",
+    "careers_url": "https://aikidosecurity.recruitee.com/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Official Customer Success Engineer postings for Poland and Romania have Remote, non-hybrid workplace metadata and explicitly describe work in the respective country. Both require rotating weekend support. These are country-specific full-time permanent role signals, not unrestricted European hiring or a company-wide remote policy; other roles are office-based.",
+    "record_reviewed_at": "2026-12-09",
+    "public_sources_checked_at": "2026-12-09",
+    "sources": ["https://www.aikido.dev/company/careers", "https://aikidosecurity.recruitee.com/api/offers/", "https://aikidosecurity.recruitee.com/o/customer-success-engineer-poland", "https://aikidosecurity.recruitee.com/o/customer-success-engineer-romania"],
+    "verification_note": "Corporate careers endorses the exact ATS and both roles. Country-specific role titles, body and location records support PL/RO; a city alone was not used as permission to work anywhere. Spain, other countries, residence/work-right requirements, sponsorship, timezone and attendance/travel terms remain unconfirmed. No exhaustive assessment of every role is implied.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": ["PL", "RO"],
+      "work_model": "mixed",
+      "restrictions": ["Country-specific Poland and Romania customer-success roles only; not all roles are remote.", "Rotating weekend support required for both checked roles.", "Exact residence, work authorization, sponsorship, timezone and office/travel obligations require role-level confirmation; Spain not verified."],
+      "checked_at": "2026-12-09",
+      "sources": ["https://aikidosecurity.recruitee.com/api/offers/", "https://aikidosecurity.recruitee.com/o/customer-success-engineer-poland", "https://aikidosecurity.recruitee.com/o/customer-success-engineer-romania"]
+    }
+  },
+  {
+    "id": "crisp",
+    "name": "Crisp",
+    "description": "Crisp develops customer-service software that combines live chat, email and other customer communications in a shared support workspace.",
+    "category": "Customer service software",
+    "website": "https://crisp.chat/",
+    "careers_url": "https://crisp.chat/en/careers/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The corporate-endorsed Front-end Developer posting explicitly offers Remote (Europe-based) or Nantes, and describes 100% remote work with flexible hours and an optional Nantes office for France-based staff. Team events and meetups apply; the careers hub also advertises yearly retreats. The broader globally distributed policy is not treated as unrestricted country-by-country employment permission.",
+    "record_reviewed_at": "2026-12-09",
+    "public_sources_checked_at": "2026-12-09",
+    "sources": ["https://crisp.chat/en/careers/", "https://crispim.notion.site/Join-Crisp-23748b6e48af8071b4aff71dbb332ccd", "https://crispim.notion.site/Front-end-Developer-Nuxt-js-Vue-js-31148b6e48af80d7bda7d19c338c5ae5"],
+    "verification_note": "Corporate careers links to this public hiring hub, which links to the checked full posting. Europe is a regional signal, not a confirmed exhaustive country list; Spain is not independently verified. Employment entity, contract, work authorization, core hours and event attendance/cost terms remain unconfirmed.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": ["Checked front-end role requires a Europe-based worker; optional Nantes office is not compulsory weekly hybrid.", "Regular team events/meetups and yearly company retreats advertised; mandatory attendance, duration and cost coverage unconfirmed.", "No exhaustive employment-country list or Spain confirmation; contract, work rights, sponsorship and meeting-hour requirements need confirmation."],
+      "checked_at": "2026-12-09",
+      "sources": ["https://crispim.notion.site/Front-end-Developer-Nuxt-js-Vue-js-31148b6e48af80d7bda7d19c338c5ae5", "https://crispim.notion.site/Join-Crisp-23748b6e48af8071b4aff71dbb332ccd"]
+    }
+  },
+  {
+    "id": "qdrant",
+    "name": "Qdrant",
+    "description": "Qdrant develops an open-source vector search engine and managed cloud services for semantic search, retrieval-augmented generation and other AI applications.",
+    "category": "AI infrastructure",
+    "website": "https://qdrant.tech/",
+    "careers_url": "https://jobs.ashbyhq.com/qdrant.tech",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The full-time Senior Software Engineer, Platform (EMEA) posting is explicitly Remote and lists France, Germany, Netherlands and Spain as secondary hiring locations. The official board describes a fully remote, async-first team, weekday core meetings and an annual company retreat. The checked platform role includes on-call, incident response and root-cause analysis. EMEA does not establish permission in every European country.",
+    "record_reviewed_at": "2026-12-09",
+    "public_sources_checked_at": "2026-12-09",
+    "sources": ["https://qdrant.tech/", "https://qdrant.to/jobs", "https://jobs.ashbyhq.com/qdrant.tech", "https://api.ashbyhq.com/posting-api/job-board/qdrant.tech", "https://jobs.ashbyhq.com/qdrant.tech/840f2ddc-9293-4402-a441-b38f77c1d85a"],
+    "verification_note": "Corporate homepage links through qdrant.to/jobs to the exact Ashby board. All eight API listings match the live board count. Country codes come from explicit named role locations, not the primary postal metadata's European Union/Berlin combination. Other roles have different geography. Local contract/entity, sponsorship, precise meeting times and retreat attendance/cost coverage require confirmation.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": ["FR", "DE", "NL", "ES"],
+      "work_model": "remote_with_travel",
+      "restrictions": ["Named FR/DE/NL/ES locations support the checked EMEA platform role only; not every country or role.", "Platform role requires on-call and incident response.", "Weekday core meetings and annual company retreat advertised; exact hours, mandatory attendance and travel-cost terms unconfirmed.", "Employment entity, local contract, work authorization and sponsorship remain role-specific and unconfirmed."],
+      "checked_at": "2026-12-09",
+      "sources": ["https://jobs.ashbyhq.com/qdrant.tech", "https://api.ashbyhq.com/posting-api/job-board/qdrant.tech", "https://jobs.ashbyhq.com/qdrant.tech/840f2ddc-9293-4402-a441-b38f77c1d85a"]
+    }
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "description": "Railway provides a cloud platform for deploying and operating applications, databases and infrastructure services.",
+    "category": "Cloud infrastructure",
+    "website": "https://railway.com/",
+    "careers_url": "https://railway.com/careers",
+    "remote_signal": "global_remote_signal",
+    "remote_note": "Official careers says the company hires globally and offers work from anywhere; the full-time Senior Infra Engineer: Platform posting is labelled Remote (anywhere). The company advertises twice-yearly retreats and Monday/Friday company-board meetings. The checked infrastructure role requires on-call one to two weeks per quarter. Global policy is a regional research hint, not a verified list of legal employment countries.",
+    "record_reviewed_at": "2026-12-09",
+    "public_sources_checked_at": "2026-12-09",
+    "sources": ["https://railway.com/careers", "https://railway.com/careers/infra-platform"],
+    "verification_note": "Company identity, remote policy and full representative role were checked on the corporate site. No exhaustive country list or independent Spain confirmation was supplied. Contract/entity, work rights, sponsorship, exact timezone overlap and retreat attendance/cost terms require confirmation; globally distributed work does not mean always-on availability.",
+    "eligibility": {
+      "scope": "worldwide",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": ["Worldwide work-from-anywhere hiring policy and Remote (anywhere) role are not an exhaustive country-employment guarantee; Spain unconfirmed.", "Senior Infra Engineer: Platform includes on-call one to two weeks per quarter.", "Monday/Friday company-board meetings and twice-yearly retreats; exact timezone, compulsory attendance, duration and travel-cost coverage unconfirmed.", "Local hiring entity, contract, work authorization and sponsorship must be confirmed for each role/country."],
+      "checked_at": "2026-12-09",
+      "sources": ["https://railway.com/careers", "https://railway.com/careers/infra-platform"]
+    }
   }
 ]

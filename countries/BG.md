@@ -6,6 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
+- [Tide](../companies/tide.md) — mixed
 - [WeTravel](../companies/wetravel.md) — remote_with_travel
 - [Xometry](../companies/xometry.md) — fully_remote
 

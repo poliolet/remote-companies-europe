@@ -14,7 +14,7 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Azerbaijan (AZ)](AZ.md) — 0 exact; 27 regional hints
 - [Bosnia and Herzegovina (BA)](BA.md) — 0 exact; 27 regional hints
 - [Belgium (BE)](BE.md) — 0 exact; 28 regional hints
-- [Bulgaria (BG)](BG.md) — 2 exact; 28 regional hints
+- [Bulgaria (BG)](BG.md) — 3 exact; 28 regional hints
 - [Belarus (BY)](BY.md) — 0 exact; 27 regional hints
 - [Switzerland (CH)](CH.md) — 0 exact; 27 regional hints
 - [Cyprus (CY)](CY.md) — 1 exact; 28 regional hints

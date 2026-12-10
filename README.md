@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **457 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **458 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -20,7 +20,7 @@ A public, source-linked directory of **457 companies** for people researching re
 - **Spain remote signal:** 216
 - **Europe / EMEA remote signal:** 29
 - **Global / distributed signal:** 16
-- **Hybrid or country-restricted evidence:** 172
+- **Hybrid or country-restricted evidence:** 173
 - **Needs verification:** 24
 
 ## Company directory
@@ -426,6 +426,7 @@ A public, source-linked directory of **457 companies** for people researching re
 | [Tether](companies/tether.md) | Tether develops digital asset infrastructure, including stablecoins, and supports technology projects aimed at decentralized financial and digital services. | Spain remote signal | [Website](https://tether.io/) · [Careers](https://careers.tether.io/) |
 | [The Access Group](companies/the-access-group.md) | The Access Group develops business management software including charity websites and fundraising tools. | Hybrid or country-restricted evidence | [Website](https://www.theaccessgroup.com/) · [Careers](https://careers.theaccessgroup.com/) |
 | [Thoughtworks](companies/thoughtworks.md) | Thoughtworks provides technology consulting, software development and digital transformation services. | Spain remote signal | [Website](https://www.thoughtworks.com/) · [Careers](https://www.thoughtworks.com/en-es/careers) |
+| [Tide](companies/tide.md) | Tide provides business accounts and connected financial and administrative tools for small businesses, including invoicing, payments and accounting services. | Hybrid or country-restricted evidence | [Website](https://www.tide.co/) · [Careers](https://www.tide.co/careers/) |
 | [TigerData](companies/tigerdata.md) | PostgreSQL database platform and TimescaleDB developer tools for time-series, analytical and real-time application workloads. | Spain remote signal | [Website](https://www.tigerdata.com/) · [Careers](https://www.tigerdata.com/careers) |
 | [Timeleft](companies/timeleft.md) | Timeleft operates a social platform that matches people for in-person dinners and other small-group gatherings. | Europe / EMEA remote signal | [Website](https://timeleft.com/) · [Careers](https://timeleft.com/careers/) |
 | [Tinybird](companies/tinybird.md) | Tinybird provides managed ClickHouse infrastructure and developer tools for ingesting data, running analytical queries, and delivering real time data APIs. | Spain remote signal | [Website](https://www.tinybird.co/) · [Careers](https://www.tinybird.co/job-offers) |

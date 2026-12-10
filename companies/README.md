@@ -401,6 +401,7 @@
 - [Tether](tether.md) — Digital assets
 - [The Access Group](the-access-group.md) — Business software
 - [Thoughtworks](thoughtworks.md) — Software consultancy
+- [Tide](tide.md) — Business finance software
 - [TigerData](tigerdata.md) — Data infrastructure / databases
 - [Timeleft](timeleft.md) — Consumer / Social experiences
 - [Tinybird](tinybird.md) — Data infrastructure

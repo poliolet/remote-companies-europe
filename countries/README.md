@@ -25,12 +25,12 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Spain (ES)](ES.md) — 23 exact; 25 regional hints
 - [Finland (FI)](FI.md) — 0 exact; 28 regional hints
 - [France (FR)](FR.md) — 13 exact; 27 regional hints
-- [United Kingdom (GB)](GB.md) — 14 exact; 26 regional hints
+- [United Kingdom (GB)](GB.md) — 15 exact; 26 regional hints
 - [Georgia (GE)](GE.md) — 1 exact; 27 regional hints
 - [Greece (GR)](GR.md) — 1 exact; 28 regional hints
 - [Croatia (HR)](HR.md) — 1 exact; 28 regional hints
 - [Hungary (HU)](HU.md) — 1 exact; 28 regional hints
-- [Ireland (IE)](IE.md) — 3 exact; 28 regional hints
+- [Ireland (IE)](IE.md) — 4 exact; 28 regional hints
 - [Iceland (IS)](IS.md) — 0 exact; 28 regional hints
 - [Italy (IT)](IT.md) — 5 exact; 27 regional hints
 - [Kazakhstan (KZ)](KZ.md) — 0 exact; 27 regional hints
@@ -43,7 +43,7 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Montenegro (ME)](ME.md) — 1 exact; 27 regional hints
 - [North Macedonia (MK)](MK.md) — 0 exact; 27 regional hints
 - [Malta (MT)](MT.md) — 0 exact; 28 regional hints
-- [Netherlands (NL)](NL.md) — 2 exact; 27 regional hints
+- [Netherlands (NL)](NL.md) — 3 exact; 27 regional hints
 - [Norway (NO)](NO.md) — 0 exact; 28 regional hints
 - [Poland (PL)](PL.md) — 6 exact; 26 regional hints
 - [Portugal (PT)](PT.md) — 9 exact; 27 regional hints

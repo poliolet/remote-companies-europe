@@ -270,6 +270,7 @@
 - [Nearform](nearform.md) — Software consultancy
 - [Nebius](nebius.md) — AI infrastructure
 - [NENNA.AI](nenna-ai.md) — Enterprise AI / Governance
+- [Nerdio](nerdio.md) — Cloud management and automation
 - [Netguru](netguru.md) — Software consulting
 - [Netskope](netskope.md) — Cybersecurity
 - [New Relic](new-relic.md) — Observability

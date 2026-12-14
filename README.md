@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **458 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **459 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -20,7 +20,7 @@ A public, source-linked directory of **458 companies** for people researching re
 - **Spain remote signal:** 216
 - **Europe / EMEA remote signal:** 29
 - **Global / distributed signal:** 16
-- **Hybrid or country-restricted evidence:** 173
+- **Hybrid or country-restricted evidence:** 174
 - **Needs verification:** 24
 
 ## Company directory
@@ -295,6 +295,7 @@ A public, source-linked directory of **458 companies** for people researching re
 | [Nearform](companies/nearform.md) | Nearform provides software engineering, design and digital-product development services. | Hybrid or country-restricted evidence | [Website](https://nearform.com/) · [Careers](https://nearform.com/careers/) |
 | [Nebius](companies/nebius.md) | Nebius provides cloud infrastructure designed for developing and scaling AI workloads, with services spanning computing hardware and software interfaces. | Spain remote signal | [Website](https://nebius.com/) · [Careers](https://careers.nebius.com) |
 | [NENNA.AI](companies/nenna-ai.md) | Enterprise AI software for controlled use of language models, assistants and organizational knowledge. | Hybrid or country-restricted evidence | [Website](https://www.nenna.ai/) · [Careers](https://www.nenna.ai/en/karriere) |
+| [Nerdio](companies/nerdio.md) | Nerdio develops automation and management software for Azure Virtual Desktop, Windows 365, Microsoft Intune and other Microsoft cloud services, serving enterprises and managed service providers. | Hybrid or country-restricted evidence | [Website](https://getnerdio.com/) · [Careers](https://getnerdio.com/company/nerdio-careers/) |
 | [Netguru](companies/netguru.md) | Netguru provides software engineering, product design and digital consulting services. | Spain remote signal | [Website](https://apply.workable.com/) · [Careers](https://apply.workable.com/netguru/) |
 | [Netskope](companies/netskope.md) | Netskope provides cloud security and networking software that helps organizations protect data, applications, and AI usage across enterprise environments. | Global / distributed signal | [Website](https://www.netskope.com/) · [Careers](https://www.netskope.com/company/careers) |
 | [New Relic](companies/new-relic.md) | New Relic provides observability software that correlates application and infrastructure telemetry to help engineering teams diagnose performance and reliability problems. | Spain remote signal | [Website](https://newrelic.com/) · [Careers](https://job-boards.greenhouse.io/newrelic) |

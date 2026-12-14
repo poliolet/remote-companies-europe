@@ -9426,5 +9426,47 @@
       "checked_at": "2026-12-10",
       "sources": ["https://www.tide.co/careers/", "https://job-boards.greenhouse.io/tide/jobs/8034380003", "https://boards-api.greenhouse.io/v1/boards/tide/jobs/8034380003"]
     }
+  },
+  {
+    "id": "nerdio",
+    "name": "Nerdio",
+    "description": "Nerdio develops automation and management software for Azure Virtual Desktop, Windows 365, Microsoft Intune and other Microsoft cloud services, serving enterprises and managed service providers.",
+    "category": "Cloud management and automation",
+    "website": "https://getnerdio.com/",
+    "careers_url": "https://getnerdio.com/company/nerdio-careers/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Nerdio describes itself as remote-first with a globally distributed team. Checked live postings explicitly list Remote - Netherlands for a Corporate Account Executive and Remote (United Kingdom) / Remote (Ireland) for a Corporate Sales Engineer. The sales roles include field events, partner meetings or customer-site demonstrations; remote does not mean travel-free. Company careers also encourages in-person connections and company events, without specifying compulsory attendance, frequency or cost coverage. Country eligibility remains role-specific rather than unrestricted worldwide hiring.",
+    "record_reviewed_at": "2026-12-14",
+    "public_sources_checked_at": "2026-12-14",
+    "sources": [
+      "https://getnerdio.com/",
+      "https://getnerdio.com/company/nerdio-careers/",
+      "https://ats.rippling.com/nerdio-careers/jobs",
+      "https://ats.rippling.com/nerdio-careers/jobs/c9478e68-3a61-4c64-912e-a1e54f1832b9",
+      "https://ats.rippling.com/nerdio-careers/jobs/7cf13d30-4b29-4251-9c18-cec99dd9e331",
+      "https://web.archive.org/web/20261009033014/https://getnerdio.com/company/nerdio-careers/"
+    ],
+    "verification_note": "Current corporate content and complete live role bodies were reviewed. Direct corporate browsing encountered a verification wall; corporate ownership of the exact Rippling board was independently confirmed from its embedded board identifier in the corporate careers snapshot archived 9 October 2026, not presented as a live link inspection. Current ATS role headers and bodies support the three named countries. Other board locations were not promoted into verified remote eligibility. This is a targeted role review, not an exhaustive audit of every vacancy. Residence, work authorization, sponsorship, contract entity, timezone and travel terms require role-level confirmation; international benefits vary by country.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB",
+        "IE",
+        "NL"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "NL evidence concerns the checked Corporate Account Executive; GB and IE evidence concerns the checked Corporate Sales Engineer. No unrestricted Europe or worldwide hiring claim.",
+        "Sales work includes field events, partner engagement or customer-site demonstrations; travel frequency and cost coverage are not specified.",
+        "Corporate careers encourages meetups and company events; mandatory attendance, frequency and costs remain unconfirmed.",
+        "Other roles may have different countries and arrangements. Residence, work rights, sponsorship, contract/entity and timezone must be confirmed for each role."
+      ],
+      "checked_at": "2026-12-14",
+      "sources": [
+        "https://getnerdio.com/company/nerdio-careers/",
+        "https://ats.rippling.com/nerdio-careers/jobs/c9478e68-3a61-4c64-912e-a1e54f1832b9",
+        "https://ats.rippling.com/nerdio-careers/jobs/7cf13d30-4b29-4251-9c18-cec99dd9e331"
+      ]
+    }
   }
 ]

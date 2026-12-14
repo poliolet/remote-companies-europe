@@ -6,6 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
+- [Nerdio](../companies/nerdio.md) — remote_with_travel
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 

@@ -8,6 +8,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 - [Alignerr](../companies/alignerr.md) — fully_remote
 - [Mews](../companies/mews.md) — remote_with_travel
+- [Nerdio](../companies/nerdio.md) — remote_with_travel
 - [Pennylane](../companies/pennylane.md) — mixed
 
 ## Regional hints — not confirmed country eligibility

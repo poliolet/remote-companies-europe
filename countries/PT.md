@@ -8,6 +8,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 - [Beyond](../companies/beyond.md) — fully_remote
 - [Checkr](../companies/checkr.md) — fully_remote
+- [ClickHouse](../companies/clickhouse.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
 - [OLX Group](../companies/olx-group.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed

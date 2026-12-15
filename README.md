@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **459 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **461 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -17,10 +17,10 @@ A public, source-linked directory of **459 companies** for people researching re
 
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
-- **Spain remote signal:** 216
+- **Spain remote signal:** 217
 - **Europe / EMEA remote signal:** 29
 - **Global / distributed signal:** 16
-- **Hybrid or country-restricted evidence:** 174
+- **Hybrid or country-restricted evidence:** 175
 - **Needs verification:** 24
 
 ## Company directory
@@ -114,6 +114,7 @@ A public, source-linked directory of **459 companies** for people researching re
 | [Citibox](companies/citibox.md) | Citibox operates residential smart parcel mailboxes and an app that helps residents receive and return online purchases without waiting for a courier. | Spain remote signal | [Website](https://citibox.com/) · [Careers](https://citibox.com/en/job-offers) |
 | [Civo](companies/civo.md) | Civo provides cloud infrastructure and artificial intelligence platforms for organizations running public cloud, private cloud, and AI workloads. | Spain remote signal | [Website](https://www.civo.com) · [Careers](https://careers.civo.com/jobs) |
 | [Clarity AI](companies/clarity-ai.md) | Clarity AI provides data and analytical software for assessing sustainability, risk, impact, and other extra financial factors in business decisions. | Spain remote signal | [Website](https://clarity.ai/) · [Careers](https://apply.workable.com/clarity-ai/) |
+| [ClickHouse](companies/clickhouse.md) | ClickHouse develops an open-source column-oriented database and a managed cloud platform for real-time analytics and data-intensive applications. | Spain remote signal | [Website](https://clickhouse.com/) · [Careers](https://clickhouse.com/company/careers) |
 | [Clipboard](companies/clipboard.md) | Clipboard operates a marketplace connecting healthcare workplaces and professionals with shifts. | Hybrid or country-restricted evidence | [Website](https://www.clipboard.com/) · [Careers](https://jobs.ashbyhq.com/clipboard) |
 | [Cloudflare](companies/cloudflare.md) | Cloudflare provides a global network for application delivery, cybersecurity, connectivity, and developer computing services for websites and businesses. | Spain remote signal | [Website](https://www.cloudflare.com/) · [Careers](https://www.cloudflare.com/careers/jobs/) |
 | [CloudTalk](companies/cloudtalk.md) | CloudTalk provides cloud call center software that enables business calling and integrates telephone workflows with other business applications. | Spain remote signal | [Website](https://www.cloudtalk.io/) · [Careers](https://www.cloudtalk.io/careers/) |
@@ -254,6 +255,7 @@ A public, source-linked directory of **459 companies** for people researching re
 | [Lingokids](companies/lingokids.md) | Lingokids develops digital entertainment and learning experiences for young children and their families. | Spain remote signal | [Website](https://lingokids.com/) · [Careers](https://jobs.lingokids.com/jobs) |
 | [LocalStack](companies/localstack.md) | LocalStack provides local cloud sandbox environments where developers and AI agents can build, test, and validate applications before cloud deployment. | Spain remote signal | [Website](https://www.localstack.cloud/) · [Careers](https://jobs.ashbyhq.com/localstack) |
 | [Locastic](companies/locastic.md) | Locastic designs and develops digital products and custom software for client businesses. | Hybrid or country-restricted evidence | [Website](https://locastic.com/) · [Careers](https://locastic.com/careers) |
+| [Lodgify](companies/lodgify.md) | Lodgify provides vacation-rental management software, including booking websites and tools for independent hosts and property managers to operate their rental businesses. | Hybrid or country-restricted evidence | [Website](https://www.lodgify.com/) · [Careers](https://www.lodgify.com/careers/) |
 | [LORIOT](companies/loriot.md) | LORIOT provides network management software and infrastructure that help organizations build, operate, and scale LoRaWAN and mioty IoT networks. | Needs verification | [Website](https://loriot.io/) · [Careers](https://loriot.io/career.html) |
 | [Ludus](companies/ludus.md) | Ludus develops virtual reality simulations that companies use to train employees in occupational safety and risk prevention. | Spain remote signal | [Website](https://www.ludusglobal.com/) · [Careers](https://mnfrd.co/3SItabt) |
 | [MailerLite](companies/mailerlite.md) | MailerLite provides email marketing and related digital marketing tools that help businesses grow audiences and communicate with subscribers. | Spain remote signal | [Website](https://www.mailerlite.com/) · [Careers](https://www.mailerlite.com/jobs) |

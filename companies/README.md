@@ -89,6 +89,7 @@
 - [Citibox](citibox.md) — Logistics technology
 - [Civo](civo.md) — Cloud infrastructure
 - [Clarity AI](clarity-ai.md) — Financial data and analytics
+- [ClickHouse](clickhouse.md) — Databases and analytics infrastructure
 - [Clipboard](clipboard.md) — Healthcare staffing technology
 - [Cloudflare](cloudflare.md) — Cloud infrastructure
 - [CloudTalk](cloudtalk.md) — Business communications
@@ -229,6 +230,7 @@
 - [Lingokids](lingokids.md) — Education and entertainment technology
 - [LocalStack](localstack.md) — Developer tools
 - [Locastic](locastic.md) — Software consulting
+- [Lodgify](lodgify.md) — Vacation-rental software
 - [LORIOT](loriot.md) — Internet of things
 - [Ludus](ludus.md) — Virtual reality training
 - [MailerLite](mailerlite.md) — Marketing software

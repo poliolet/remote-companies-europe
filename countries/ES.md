@@ -9,6 +9,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Actian](../companies/actian.md) — remote_with_travel
 - [Bark.com](../companies/bark.md) — fully_remote
 - [Checkr](../companies/checkr.md) — fully_remote
+- [ClickHouse](../companies/clickhouse.md) — mixed
 - [Cross River](../companies/cross-river.md) — mixed
 - [HappyRobot](../companies/happyrobot.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed

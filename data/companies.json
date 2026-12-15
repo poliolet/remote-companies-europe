@@ -9468,5 +9468,89 @@
         "https://ats.rippling.com/nerdio-careers/jobs/7cf13d30-4b29-4251-9c18-cec99dd9e331"
       ]
     }
+  },
+  {
+    "id": "clickhouse",
+    "name": "ClickHouse",
+    "description": "ClickHouse develops an open-source column-oriented database and a managed cloud platform for real-time analytics and data-intensive applications.",
+    "category": "Databases and analytics infrastructure",
+    "website": "https://clickhouse.com/",
+    "careers_url": "https://clickhouse.com/company/careers",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "ClickHouse describes a remote-first, globally distributed team. The checked full-time Product Manager, Growth posting explicitly lists remote work in the United Kingdom, Germany, Italy, Portugal, Spain, Sweden and the Netherlands. This is role-specific country evidence, not permission to work from any country. Other advertised roles include hybrid arrangements. Corporate careers and the checked posting describe company offsites; frequency, mandatory attendance and travel-cost coverage are not specified.",
+    "record_reviewed_at": "2026-12-15",
+    "public_sources_checked_at": "2026-12-15",
+    "sources": [
+      "https://clickhouse.com/",
+      "https://clickhouse.com/company/careers",
+      "https://jobs.ashbyhq.com/clickhouse",
+      "https://jobs.ashbyhq.com/clickhouse/d624eea0-6241-49a5-95d9-c084451ea191"
+    ],
+    "verification_note": "Official careers endorses the ClickHouse Ashby board. The complete checked posting and current official posting API agree on the seven named countries and remote workplace type. Country codes reflect named role locations, not postal-city inference or an exhaustive company hiring map. Residence, work authorization, sponsorship, contract entity, timezone and attendance terms need role-level confirmation; benefits vary by country. Targeted review, not an audit of every vacancy.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DE",
+        "ES",
+        "GB",
+        "IT",
+        "NL",
+        "PT",
+        "SE"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "The checked Product Manager, Growth role is full-time and Remote in DE, ES, GB, IT, NL, PT and SE; other roles may be hybrid or have different country lists.",
+        "Remote-first does not establish unrestricted worldwide employment permission.",
+        "Company offsites are described; frequency, compulsory attendance and cost coverage are unconfirmed.",
+        "Confirm residence, work rights, sponsorship, employment entity, timezone and travel requirements for the individual role."
+      ],
+      "checked_at": "2026-12-15",
+      "sources": [
+        "https://clickhouse.com/company/careers",
+        "https://jobs.ashbyhq.com/clickhouse/d624eea0-6241-49a5-95d9-c084451ea191"
+      ]
+    }
+  },
+  {
+    "id": "lodgify",
+    "name": "Lodgify",
+    "description": "Lodgify provides vacation-rental management software, including booking websites and tools for independent hosts and property managers to operate their rental businesses.",
+    "category": "Vacation-rental software",
+    "website": "https://www.lodgify.com/",
+    "careers_url": "https://www.lodgify.com/careers/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Lodgify offers a mix of remote, hybrid and onsite roles. The checked Bilingual Sales Development Representative posting explicitly offers fully remote work in the United Kingdom on a full-time UK contract. It requires fluent English plus French, Spanish or Italian. This does not establish unrestricted EMEA or Spain remote eligibility. A separately checked marketing posting advertises EMEA/Remote but also says based at Barcelona HQ and requires periodic US travel while based in Spain; that unresolved arrangement is not used to confirm additional countries. That posting also describes an annual Barcelona company offsite; applicability and mandatory attendance for the UK role require confirmation.",
+    "record_reviewed_at": "2026-12-15",
+    "public_sources_checked_at": "2026-12-15",
+    "sources": [
+      "https://www.lodgify.com/",
+      "https://www.lodgify.com/careers/",
+      "https://jobs.lever.co/lodgify",
+      "https://jobs.lever.co/lodgify/694ee32b-611c-4082-9487-62f155b31c88",
+      "https://jobs.lever.co/lodgify/fd4433f3-64e5-4e13-8854-5b1271f8a357",
+      "https://web.archive.org/web/20261207015401/https://www.lodgify.com/careers/"
+    ],
+    "verification_note": "Current complete UK posting and official Lever API agree on GB, remote workplace and UK contract. Direct corporate access met a verification wall; current corporate text was recovered by extraction. Corporate ownership of the exact Lever board was independently confirmed in the careers-page snapshot archived 7 December 2026 via its lodgify account slug and official Lever API integration. The snapshot is ownership provenance only, not evidence that a vacancy remains active. City-plus-Remote roles, a future-sales talent pool and contradictory EMEA marketing wording are not promoted into country permission. Residence, work authorization, sponsorship, timezone, offsite attendance and travel costs remain role-specific and unconfirmed.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "GB evidence concerns the checked fully remote Bilingual Sales Development Representative with a full-time UK contract; other roles may be onsite or hybrid.",
+        "Fluent English and another language (French, Spanish or Italian) required for the checked role; applications must be in English.",
+        "Separate EMEA/Remote marketing posting also requires Barcelona-HQ/Spain base and US travel; no additional country eligibility inferred from that conflict.",
+        "Annual Barcelona offsite described in the marketing posting; UK-role applicability, mandatory attendance and travel-cost coverage require confirmation.",
+        "No unrestricted Europe hiring claim. Confirm residence, work rights, sponsorship, entity, timezone and travel for each role."
+      ],
+      "checked_at": "2026-12-15",
+      "sources": [
+        "https://jobs.lever.co/lodgify/694ee32b-611c-4082-9487-62f155b31c88",
+        "https://jobs.lever.co/lodgify/fd4433f3-64e5-4e13-8854-5b1271f8a357",
+        "https://www.lodgify.com/careers/"
+      ]
+    }
   }
 ]

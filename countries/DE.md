@@ -10,6 +10,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Almetra](../companies/almetra.md) — mixed
 - [Alpega](../companies/alpega.md) — remote_with_travel
 - [Checkr](../companies/checkr.md) — fully_remote
+- [ClickHouse](../companies/clickhouse.md) — mixed
 - [Cosuno](../companies/cosuno.md) — mixed
 - [Freshflow](../companies/freshflow.md) — mixed
 - [Kaiko Systems](../companies/kaiko-systems.md) — mixed

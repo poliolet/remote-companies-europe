@@ -8,7 +8,9 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 - [Actian](../companies/actian.md) — remote_with_travel
 - [Beyond](../companies/beyond.md) — fully_remote
+- [ClickHouse](../companies/clickhouse.md) — mixed
 - [Hologram](../companies/hologram.md) — fully_remote
+- [Lodgify](../companies/lodgify.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
 - [Mews](../companies/mews.md) — remote_with_travel
 - [Nerdio](../companies/nerdio.md) — remote_with_travel

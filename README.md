@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **461 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **463 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,8 +18,8 @@ A public, source-linked directory of **461 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 217
-- **Europe / EMEA remote signal:** 29
-- **Global / distributed signal:** 16
+- **Europe / EMEA remote signal:** 30
+- **Global / distributed signal:** 17
 - **Hybrid or country-restricted evidence:** 175
 - **Needs verification:** 24
 
@@ -420,6 +420,7 @@ A public, source-linked directory of **461 companies** for people researching re
 | [T-Systems Iberia](companies/t-systems-iberia.md) | T-Systems Iberia provides integrated information technology services, including cloud solutions, enterprise applications, consulting, and digital infrastructure for organizations. | Needs verification | [Website](https://www.t-systems.com/es/es/) · [Careers](https://careers.smartrecruiters.com/T-SystemsIberia) |
 | [TableCheck](companies/tablecheck.md) | TableCheck develops restaurant reservation management and guest experience software. | Spain remote signal | [Website](https://www.tablecheck.com/) · [Careers](https://careers.tablecheck.com/) |
 | [Tailscale](companies/tailscale.md) | Tailscale provides encrypted networking software that connects users, devices and services across private networks. | Hybrid or country-restricted evidence | [Website](https://tailscale.com) · [Careers](https://tailscale.com/careers) |
+| [Tarlogic](companies/tarlogic.md) | Tarlogic provides cybersecurity services including penetration testing, security research, red teaming, cyber intelligence and managed threat detection. | Europe / EMEA remote signal | [Website](https://www.tarlogic.com/) · [Careers](https://jobs.tarlogic.com/) |
 | [Teamwire](companies/teamwire.md) | Teamwire develops business messaging and collaboration software designed to support secure communication between employees across devices and organizational teams. | Spain remote signal | [Website](https://teamwire.eu/) · [Careers](https://teamwire.eu/en/careers) |
 | [Teamwork.com](companies/teamwork-com.md) | Teamwork.com provides professional services automation software that combines project delivery, resource planning and financial visibility for client-service businesses. | Hybrid or country-restricted evidence | [Website](https://www.teamwork.com/) · [Careers](https://www.teamwork.com/careers/) |
 | [TECDATA Engineering](companies/tecdata-engineering.md) | TECDATA Engineering provides technology consulting and engineering services for banking, telecommunications and insurance clients. | Spain remote signal | [Website](https://tecdata.es/) · [Careers](https://job.tecdata.es/) |
@@ -449,6 +450,7 @@ A public, source-linked directory of **461 companies** for people researching re
 | [Tyk](companies/tyk.md) | Tyk develops an API management platform with gateways, access controls, governance, observability and developer portals for APIs and AI services. | Hybrid or country-restricted evidence | [Website](https://tyk.io/) · [Careers](https://tyk.io/tyk-current-vacancies/) |
 | [Typeform](companies/typeform.md) | Typeform provides online form-building software with AI and automation features for collecting information, qualifying leads, and triggering business workflows. | Spain remote signal | [Website](https://www.typeform.com/) · [Careers](https://job-boards.greenhouse.io/typeform) |
 | [Uberall](companies/uberall.md) | Uberall provides location marketing and online presence software for multi-location brands. | Hybrid or country-restricted evidence | [Website](https://uberall.com/en-us/company/careers) · [Careers](https://uberall.com/en-us/company/careers) |
+| [Union](companies/union-studio.md) | Union is a design and innovation studio that helps organizations research, design and build digital products and services. | Global / distributed signal | [Website](https://union.studio/) · [Careers](https://union.studio/join-us) |
 | [Unit4](companies/unit4.md) | Unit4 develops cloud enterprise software for finance, human resources, procurement and project management, including ERP and financial planning tools for service-focused organizations. | Hybrid or country-restricted evidence | [Website](https://www.unit4.com/) · [Careers](https://careers.unit4.com/jobs) |
 | [UpScrolled](companies/upscrolled.md) | UpScrolled operates a social media platform focused on sharing content and connecting people through public conversations and community interaction. | Needs verification | [Website](https://upscrolled.com/) · [Careers](https://upscrolled.bamboohr.com/careers) |
 | [Upstatement](companies/upstatement.md) | Upstatement designs and builds digital products, websites and brand experiences. | Hybrid or country-restricted evidence | [Website](https://www.upstatement.com/) · [Careers](https://upstatement.com/jobs) |

@@ -9552,5 +9552,74 @@
         "https://www.lodgify.com/careers/"
       ]
     }
+  },
+  {
+    "id": "tarlogic",
+    "name": "Tarlogic",
+    "description": "Tarlogic provides cybersecurity services including penetration testing, security research, red teaming, cyber intelligence and managed threat detection.",
+    "category": "Cybersecurity services",
+    "website": "https://www.tarlogic.com/",
+    "careers_url": "https://jobs.tarlogic.com/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Tarlogic's corporate careers page describes permanent teleworking and cybersecurity careers in Europe. The current Senior Reverse Engineer and Cybersecurity Project Manager descriptions explicitly offer 100% remote work, permanent contracts and access to offices in Santiago and Madrid. The project-management role additionally requires occasional international travel. The postings use a Madrid workplace and Spanish job-location metadata, but do not specify an applicant-country list or country-wide residence permission; no exact employment countries are confirmed here. This is not permission to work anywhere in Europe.",
+    "record_reviewed_at": "2026-12-16",
+    "public_sources_checked_at": "2026-12-16",
+    "sources": [
+      "https://www.tarlogic.com/",
+      "https://www.tarlogic.com/cybersecurity-jobs-careers/",
+      "https://jobs.tarlogic.com/",
+      "https://jobs.tarlogic.com/jobs/8874776-senior-reverse-engineer",
+      "https://jobs.tarlogic.com/jobs/8815774-cybersecurity-project-manager"
+    ],
+    "verification_note": "Official corporate careers links to the exact Teamtailor board. Both checked complete live descriptions and TELECOMMUTE metadata agree on remote work; the engineering role is present on the current board and its application form is accessible. The form asks location without defining an employment-country list. Spain in the workplace address is not promoted into confirmed applicant eligibility. Corporate Europe wording is retained as a regional research hint only. Confirm residence, work rights, employment entity, timezone, equipment arrangements and any onsite or travel obligations; travel frequency and cost coverage are unspecified. Targeted review, not an audit of every vacancy.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Europe is a corporate careers research hint, not unrestricted cross-border hiring or a verified country list.",
+        "Checked roles offer permanent contracts and 100% remote work with access to Santiago and Madrid offices; Spanish workplace metadata alone does not confirm country-wide residence permission.",
+        "The Cybersecurity Project Manager role requires occasional international travel; this is not stated as a requirement for every role.",
+        "Confirm residence, work authorization, employment entity, timezone, mandatory attendance and travel-cost coverage for the individual role."
+      ],
+      "checked_at": "2026-12-16",
+      "sources": [
+        "https://www.tarlogic.com/cybersecurity-jobs-careers/",
+        "https://jobs.tarlogic.com/jobs/8874776-senior-reverse-engineer",
+        "https://jobs.tarlogic.com/jobs/8815774-cybersecurity-project-manager"
+      ]
+    }
+  },
+  {
+    "id": "union-studio",
+    "name": "Union",
+    "description": "Union is a design and innovation studio that helps organizations research, design and build digital products and services.",
+    "category": "Digital product design and engineering",
+    "website": "https://union.studio/",
+    "careers_url": "https://union.studio/join-us",
+    "remote_signal": "global_remote_signal",
+    "remote_note": "Union's official Join us page describes a remote-first team with the flexibility to work from wherever you are. It lists Seattle and Novi Sad offices, but does not state mandatory office attendance. The design and technology sections are evergreen invitations to share work rather than dated, individually defined vacancies. The broad remote policy is a worldwide research hint, not a guarantee of legal employment in every country or a confirmed current opening.",
+    "record_reviewed_at": "2026-12-16",
+    "public_sources_checked_at": "2026-12-16",
+    "sources": [
+      "https://union.studio/",
+      "https://union.studio/join-us"
+    ],
+    "verification_note": "The live corporate homepage links directly to the reviewed careers page, confirming the studio identity rather than a similarly named employer. Inclusion is policy-based: the undated page was checked on the research date, which is not a vacancy publication date. No exact countries, contract types, work-right terms, timezone overlap, sponsorship, meeting cadence or travel-cost coverage are established. Confirm current intake and all location and attendance conditions before relying on the policy.",
+    "eligibility": {
+      "scope": "worldwide",
+      "countries": [],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Policy-only evidence: remote-first and work-from-wherever wording; no exact employment-country list is verified.",
+        "Design and technology invitations are evergreen, not confirmed dated vacancies or guaranteed immediate hiring.",
+        "Seattle and Novi Sad offices are listed; mandatory attendance, travel frequency and cost coverage are not specified.",
+        "Confirm current intake, residence, legal work rights, employment or contract arrangements, timezone and attendance for each opportunity."
+      ],
+      "checked_at": "2026-12-16",
+      "sources": [
+        "https://union.studio/join-us"
+      ]
+    }
   }
 ]

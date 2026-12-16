@@ -395,6 +395,7 @@
 - [T-Systems Iberia](t-systems-iberia.md) — IT services
 - [TableCheck](tablecheck.md) — Hospitality software
 - [Tailscale](tailscale.md) — Networking and security
+- [Tarlogic](tarlogic.md) — Cybersecurity services
 - [Teamwire](teamwire.md) — Business communications
 - [Teamwork.com](teamwork-com.md) — Professional services automation software
 - [TECDATA Engineering](tecdata-engineering.md) — IT consulting
@@ -424,6 +425,7 @@
 - [Tyk](tyk.md) — API management and developer infrastructure
 - [Typeform](typeform.md) — Form software
 - [Uberall](uberall.md) — Location marketing software
+- [Union](union-studio.md) — Digital product design and engineering
 - [Unit4](unit4.md) — Enterprise resource planning software
 - [UpScrolled](upscrolled.md) — Social media
 - [Upstatement](upstatement.md) — Digital design and engineering

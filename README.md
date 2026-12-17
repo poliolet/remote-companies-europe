@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **463 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **465 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -17,8 +17,8 @@ A public, source-linked directory of **463 companies** for people researching re
 
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
-- **Spain remote signal:** 217
-- **Europe / EMEA remote signal:** 30
+- **Spain remote signal:** 218
+- **Europe / EMEA remote signal:** 31
 - **Global / distributed signal:** 17
 - **Hybrid or country-restricted evidence:** 175
 - **Needs verification:** 24
@@ -402,6 +402,8 @@ A public, source-linked directory of **463 companies** for people researching re
 | [SolarWinds](companies/solarwinds.md) | SolarWinds develops IT operations, monitoring, observability and infrastructure-management software. | Hybrid or country-restricted evidence | [Website](https://jobs.solarwinds.com/) · [Careers](https://jobs.solarwinds.com/jobs/) |
 | [Sourcegraph](companies/sourcegraph.md) | Sourcegraph develops code intelligence software that gives developers and AI agents searchable context across large and complex software codebases. | Hybrid or country-restricted evidence | [Website](https://sourcegraph.com/) · [Careers](https://job-boards.greenhouse.io/sourcegraph91) |
 | [Sovendus](companies/sovendus.md) | Sovendus operates a brand partnership platform that connects retailers with shoppers to support customer acquisition and generate additional sales. | Spain remote signal | [Website](https://web.sovendus.com/) · [Careers](https://web.sovendus.com/de/career/job-offers) |
+| [Space Dinosaurs](companies/space-dinosaurs.md) | Space Dinosaurs is an ecommerce engineering and digital strategy firm building and optimizing online retail experiences with performance, design and AI-assisted development services. | Spain remote signal | [Website](https://www.spacedinosaurs.com/) · [Careers](https://ats.rippling.com/spacedinosaurs/jobs) |
+| [Spacelift](companies/spacelift.md) | Spacelift provides an infrastructure orchestration platform for provisioning, governing and operating infrastructure-as-code and application-delivery workflows. | Europe / EMEA remote signal | [Website](https://spacelift.io/) · [Careers](https://careers.spacelift.io/) |
 | [SplitMetrics](companies/splitmetrics.md) | SplitMetrics provides mobile marketing software and services for Apple Ads optimization, app-store experimentation, market intelligence and user acquisition. | Spain remote signal | [Website](https://splitmetrics.com/) · [Careers](https://jobs.ashbyhq.com/splitmetrics) |
 | [Spotify](companies/spotify.md) | Spotify operates a digital audio streaming service offering access to music, podcasts, and audiobooks through its applications and web player. | Needs verification | [Website](https://open.spotify.com/) · [Careers](https://www.lifeatspotify.com/jobs) |
 | [Square](companies/square.md) | Square develops payment processing, commerce software and financial tools for businesses within Block. | Hybrid or country-restricted evidence | [Website](https://squareup.com/) · [Careers](https://boards-api.greenhouse.io/v1/boards/block/jobs/5116657008) |

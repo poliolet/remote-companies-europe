@@ -25,6 +25,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Rover](../companies/rover.md) — mixed
 - [SDG Group](../companies/sdg-group.md) — mixed
 - [Seqera](../companies/seqera.md) — fully_remote
+- [Space Dinosaurs](../companies/space-dinosaurs.md) — fully_remote
 - [TECDATA Engineering](../companies/tecdata-engineering.md) — fully_remote
 - [TigerData](../companies/tigerdata.md) — remote_with_travel
 - [Tremendous](../companies/tremendous.md) — remote_with_travel
@@ -53,6 +54,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [refurbed](../companies/refurbed.md) — remote_with_travel
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel
 - [Sembi](../companies/sembi.md) — mixed
+- [Spacelift](../companies/spacelift.md) — mixed
 - [Tarlogic](../companies/tarlogic.md) — remote_with_travel
 - [Tembo](../companies/tembo.md) — fully_remote
 - [Timeleft](../companies/timeleft.md) — mixed

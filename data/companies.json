@@ -9621,5 +9621,79 @@
         "https://union.studio/join-us"
       ]
     }
+  },
+  {
+    "id": "spacelift",
+    "name": "Spacelift",
+    "description": "Spacelift provides an infrastructure orchestration platform for provisioning, governing and operating infrastructure-as-code and application-delivery workflows.",
+    "category": "Infrastructure orchestration and developer tools",
+    "website": "https://spacelift.io/",
+    "careers_url": "https://careers.spacelift.io/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Spacelift's corporate careers page links to a current Engineering Manager, Kubernetes vacancy titled Remote, European Union. The complete description requires a Europe base and offers a B2B contract. Its live application form explicitly requires legal residence and work eligibility within the EU, the ability to invoice from a sole-trader company without intermediaries, and no visa sponsorship. The board describes an all-remote culture and annual offsites, but also contains a separate Boston hybrid role. The EU route is role-specific, not unrestricted European or worldwide employment.",
+    "record_reviewed_at": "2026-12-17",
+    "public_sources_checked_at": "2026-12-17",
+    "sources": [
+      "https://spacelift.io/careers",
+      "https://careers.spacelift.io/",
+      "https://careers.spacelift.io/jobs/8543388-engineering-manager-kubernetes-remote-european-union",
+      "https://careers.spacelift.io/jobs/8543388-engineering-manager-kubernetes-remote-european-union/applications/new"
+    ],
+    "verification_note": "Corporate-to-board ownership, current vacancy membership, full description and accessible application questions were checked live. The role's JSON-LD uses Poland as applicant country and Warsaw as workplace, while its title and mandatory application question explicitly say EU. This discrepancy is retained; no exact country is confirmed and the regional hint must not be read as a guarantee for every EU country. The schema's EU/EEA grouping is only a browsing hint: this source specifies EU, not non-EU EEA states. Confirm the contracting country, tax and work-right arrangements, timezone, offsite attendance and travel-cost coverage.",
+    "eligibility": {
+      "scope": "eu_eea",
+      "countries": [],
+      "work_model": "mixed",
+      "restrictions": [
+        "Checked Kubernetes engineering-management role: EU legal residence and work eligibility; B2B invoicing from a sole-trader company without intermediaries or visa sponsorship.",
+        "EU-only regional evidence, not permission for non-EU EEA countries or unrestricted Europe; no exhaustive country list is verified.",
+        "Poland applicant-country JSON-LD differs from the explicit EU title and application question; confirm country-specific contracting before relying on this route.",
+        "Checked EU role is fully remote; a separate US role is hybrid. Annual offsites and team gatherings are described, but mandatory attendance, travel costs and timezone obligations are unspecified."
+      ],
+      "checked_at": "2026-12-17",
+      "sources": [
+        "https://careers.spacelift.io/",
+        "https://careers.spacelift.io/jobs/8543388-engineering-manager-kubernetes-remote-european-union",
+        "https://careers.spacelift.io/jobs/8543388-engineering-manager-kubernetes-remote-european-union/applications/new"
+      ]
+    }
+  },
+  {
+    "id": "space-dinosaurs",
+    "name": "Space Dinosaurs",
+    "description": "Space Dinosaurs is an ecommerce engineering and digital strategy firm building and optimizing online retail experiences with performance, design and AI-assisted development services.",
+    "category": "Ecommerce engineering and digital services",
+    "website": "https://www.spacedinosaurs.com/",
+    "careers_url": "https://ats.rippling.com/spacedinosaurs/jobs",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The official corporate careers page links to the current Rippling board. The Senior C#/.NET Engineer posting explicitly lists Remote (Spain), alongside Mexico and India, and its complete body offers 100% remote work in a distributed, async-first team. The live role data classifies it as Contractor / 1099, not permanent salaried employment. This defined contract route supports Spain-specific inclusion; generic work-from-anywhere benefits do not establish eligibility in every country.",
+    "record_reviewed_at": "2026-12-17",
+    "public_sources_checked_at": "2026-12-17",
+    "sources": [
+      "https://www.spacedinosaurs.com/",
+      "https://www.spacedinosaurs.com/careers",
+      "https://ats.rippling.com/spacedinosaurs/jobs",
+      "https://ats.rippling.com/spacedinosaurs/jobs/b4dcf630-09d7-4f2f-a4cb-2fd117d4fdec",
+      "https://ats.rippling.com/spacedinosaurs/jobs/0d20645d-759d-4b45-b043-fb97421d6d79"
+    ],
+    "verification_note": "Corporate ownership, live board membership, complete .NET description and embedded role/application data were inspected. The .NET role names Spain without a contradictory geographic clause; application questions ask city but contain no additional location or attendance restriction. A separate Director posting lists Spain in its locations but says Canada or LATAM in the body: that unresolved conflict is not used as Spain leadership-hiring evidence and does not override the distinct .NET contract route. Confirm Spanish contractor arrangements, work rights, client commitments, US-team overlap, onsite obligations and cost coverage; none is fully specified. Targeted review of two roles, not an audit of every vacancy.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Spain-specific evidence concerns the Senior C#/.NET Engineer contractor role, classified Contractor / 1099 in live ATS data; not a guarantee of salaried employment.",
+        "The .NET posting also lists Mexico and India; no additional European country is confirmed and generic work-from-anywhere wording is not unrestricted worldwide hiring.",
+        "The separate Director role has conflicting Spain location metadata versus Canada/LATAM body wording and is not confirmed as Spain-eligible.",
+        "US-based collaboration is mentioned. Exact working hours, work-right and contracting requirements, mandatory gatherings, client travel and cost coverage remain unconfirmed."
+      ],
+      "checked_at": "2026-12-17",
+      "sources": [
+        "https://www.spacedinosaurs.com/careers",
+        "https://ats.rippling.com/spacedinosaurs/jobs/b4dcf630-09d7-4f2f-a4cb-2fd117d4fdec"
+      ]
+    }
   }
 ]

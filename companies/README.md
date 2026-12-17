@@ -377,6 +377,8 @@
 - [SolarWinds](solarwinds.md) — IT management software
 - [Sourcegraph](sourcegraph.md) — Developer tools
 - [Sovendus](sovendus.md) — Marketing technology
+- [Space Dinosaurs](space-dinosaurs.md) — Ecommerce engineering and digital services
+- [Spacelift](spacelift.md) — Infrastructure orchestration and developer tools
 - [SplitMetrics](splitmetrics.md) — Mobile marketing technology
 - [Spotify](spotify.md) — Audio streaming
 - [Square](square.md) — Commerce technology

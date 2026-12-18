@@ -21,6 +21,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [NielsenIQ (NIQ)](../companies/nielseniq.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
+- [Prima](../companies/prima.md) — mixed
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Rover](../companies/rover.md) — mixed
 - [SDG Group](../companies/sdg-group.md) — mixed

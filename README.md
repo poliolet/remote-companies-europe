@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **465 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **466 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -17,7 +17,7 @@ A public, source-linked directory of **465 companies** for people researching re
 
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
-- **Spain remote signal:** 218
+- **Spain remote signal:** 219
 - **Europe / EMEA remote signal:** 31
 - **Global / distributed signal:** 17
 - **Hybrid or country-restricted evidence:** 175
@@ -344,6 +344,7 @@ A public, source-linked directory of **465 companies** for people researching re
 | [Poolside AI](companies/poolside-ai.md) | Poolside AI develops foundation models and agentic coding tools, including open weight models designed for software development tasks. | Spain remote signal | [Website](https://poolside.ai/) · [Careers](https://jobs.ashbyhq.com/poolside) |
 | [PostHog](companies/posthog.md) | PostHog provides product analytics, session replay, error tracking, experimentation, and data tools that help software teams understand and improve their products. | Spain remote signal | [Website](https://posthog.com/) · [Careers](https://posthog.com/careers) |
 | [Postman](companies/postman.md) | Postman provides API development tools for designing, building, testing, monitoring, and governing APIs, with collaboration and AI agent capabilities. | Spain remote signal | [Website](https://www.postman.com/) · [Careers](https://www.postman.com/company/careers/) |
+| [Prima](companies/prima.md) | Prima is a technology-led insurance business building digital platforms for motor insurance distribution, pricing and claims across Italy, the United Kingdom and Spain. | Spain remote signal | [Website](https://www.helloprima.com/) · [Careers](https://www.helloprima.com/careers/jobs) |
 | [Privera](companies/privera.md) | Privera provides banks and asset managers with software for distributing private market investments and managing onboarding, subscriptions, operations, and reporting. | Spain remote signal | [Website](https://privera.tech/) · [Careers](https://www.linkedin.com/company/priveratech/) |
 | [Procore](companies/procore.md) | DroneDeploy provides visual site intelligence and reality-capture software and is now part of construction software company Procore. | Hybrid or country-restricted evidence | [Website](https://www.dronedeploy.com/about/careers/) · [Careers](https://careers.procore.com/jobs/search) |
 | [Profile Software Services](companies/profile-software-services.md) | Profile Software Services provides custom software development, technology architecture, cloud computing, mobile applications, and design services for business clients. | Spain remote signal | [Website](https://profile.es/) · [Careers](https://profile.es/oportunidades-empleo-it/) |

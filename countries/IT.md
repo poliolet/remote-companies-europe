@@ -11,6 +11,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [ClickHouse](../companies/clickhouse.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
+- [Prima](../companies/prima.md) — mixed
 - [WeTravel](../companies/wetravel.md) — remote_with_travel
 
 ## Regional hints — not confirmed country eligibility

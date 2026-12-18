@@ -18,6 +18,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Novartis](../companies/novartis.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
+- [Prima](../companies/prima.md) — mixed
 - [Scopely](../companies/scopely.md) — mixed
 - [Sinch](../companies/sinch.md) — mixed
 - [Tremendous](../companies/tremendous.md) — remote_with_travel

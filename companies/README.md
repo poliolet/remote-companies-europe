@@ -319,6 +319,7 @@
 - [Poolside AI](poolside-ai.md) — AI models and developer tools
 - [PostHog](posthog.md) — Product analytics
 - [Postman](postman.md) — Developer tools
+- [Prima](prima.md) — Insurance technology
 - [Privera](privera.md) — Financial software
 - [Procore](procore.md) — Construction and geospatial software
 - [Profile Software Services](profile-software-services.md) — Software consulting

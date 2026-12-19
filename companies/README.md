@@ -175,6 +175,7 @@
 - [GoMining](gomining.md) — Fintech / Digital assets
 - [Gr4vy](gr4vy.md) — Payments technology
 - [Grafana](grafana.md) — Observability
+- [Graswald AI](graswald-ai.md) — AI content production
 - [Grid Dynamics](grid-dynamics.md) — Software consulting
 - [Gruntwork](gruntwork.md) — Developer tools / cloud infrastructure
 - [haddock](haddock.md) — Restaurant software
@@ -305,6 +306,7 @@
 - [PandaDoc](pandadoc.md) — Document software
 - [Pantheon](pantheon.md) — Web infrastructure and WebOps
 - [Parabol](parabol.md) — Meeting and team collaboration software
+- [Parasail](parasail.md) — AI infrastructure
 - [Parloa](parloa.md) — Customer support software
 - [Paul's Job](pauls-job.md) — Recruiting / AI
 - [PcComponentes](pccomponentes.md) — Electronics retail
@@ -394,6 +396,7 @@
 - [Sword Health](sword-health.md) — Digital health
 - [Symplicity](symplicity.md) — Education and career software
 - [Synthesia](synthesia.md) — AI video software
+- [Sysdig](sysdig.md) — Cloud security and observability
 - [Séntisis](sentisis.md) — Language analytics
 - [T-Systems Iberia](t-systems-iberia.md) — IT services
 - [TableCheck](tablecheck.md) — Hospitality software

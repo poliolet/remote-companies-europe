@@ -23,6 +23,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
 - [GoMining](../companies/gomining.md) — mixed
+- [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [Ledgy](../companies/ledgy.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
@@ -30,6 +31,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [mlean](../companies/mlean.md) — mixed
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
+- [Parasail](../companies/parasail.md) — mixed
 - [Pliant](../companies/pliant.md) — mixed
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel

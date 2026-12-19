@@ -9,6 +9,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Actian](../companies/actian.md) — remote_with_travel
 - [Beyond](../companies/beyond.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed
+- [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hologram](../companies/hologram.md) — fully_remote
 - [Lodgify](../companies/lodgify.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
@@ -42,6 +43,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [MonetizeMore](../companies/monetizemore.md) — fully_remote
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
+- [Parasail](../companies/parasail.md) — mixed
 - [Pliant](../companies/pliant.md) — mixed
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel

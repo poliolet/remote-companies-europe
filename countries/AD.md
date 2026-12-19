@@ -17,6 +17,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Colonist](../companies/colonist.md) — remote_with_travel
 - [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
+- [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
 - [Ledgy](../companies/ledgy.md) — mixed
@@ -26,6 +27,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [MonetizeMore](../companies/monetizemore.md) — fully_remote
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
+- [Parasail](../companies/parasail.md) — mixed
 - [Pliant](../companies/pliant.md) — mixed
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel

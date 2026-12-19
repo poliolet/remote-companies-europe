@@ -9738,5 +9738,115 @@
         "https://www.helloprima.com/careers/jobs/software-engineer-0d3e7ef3-d34b-4e6e-8383-1cbb98470a75"
       ]
     }
+  },
+  {
+    "id": "graswald-ai",
+    "name": "Graswald AI",
+    "description": "Graswald AI develops an AI production platform for fashion brands to create product images, on-model photography, video and campaign content.",
+    "category": "AI content production",
+    "website": "https://www.graswald.ai/",
+    "careers_url": "https://jobs.ashbyhq.com/graswald",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The official Head of Product posting explicitly lists Remote (EU/UK), describes remote-first work anchored to CET hours, and includes occasional customer travel and an annual European offsite. The corporate homepage links this Ashby board, and the live posting API confirms the exact listed full-time remote requisition. This supports an EU/UK recruiting signal, not unrestricted employment throughout Europe or worldwide.",
+    "record_reviewed_at": "2026-12-19",
+    "public_sources_checked_at": "2026-12-19",
+    "sources": [
+      "https://www.graswald.ai/",
+      "https://jobs.ashbyhq.com/graswald",
+      "https://jobs.ashbyhq.com/graswald/99a55dbf-9fba-46ef-be35-bc40b94c24ab"
+    ],
+    "verification_note": "The complete role description and live API were cross-checked against the employer-linked board. The regional scope is specifically EU plus United Kingdom, not all European countries; the directory's broader Europe hint must be read with this restriction. GB is explicit in the location label; Germany postal metadata is not additional residence permission. No exhaustive EU employment-country list, contract entity, sponsorship policy or travel-cost coverage is specified. The annual offsite and customer travel are not office-free work.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [
+        "GB"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "The checked role is Remote (EU/UK): EU plus United Kingdom only, not unrestricted Europe or worldwide hiring. Individual EU employment-country availability is unconfirmed.",
+        "Work is anchored to CET hours; occasional customer travel and an annual offsite in Europe are specified.",
+        "Travel duration, mandatory attendance details and cost coverage require confirmation.",
+        "The United Kingdom is explicitly named; Germany postal metadata does not independently confirm Germany hiring. Residence, work rights, sponsorship and employing entity remain unconfirmed."
+      ],
+      "checked_at": "2026-12-19",
+      "sources": [
+        "https://jobs.ashbyhq.com/graswald/99a55dbf-9fba-46ef-be35-bc40b94c24ab"
+      ]
+    }
+  },
+  {
+    "id": "parasail",
+    "name": "Parasail",
+    "description": "Parasail provides an inference cloud for open-weight AI models, combining GPU capacity and serving infrastructure behind a unified API.",
+    "category": "AI infrastructure",
+    "website": "https://www.parasail.io/",
+    "careers_url": "https://jobs.ashbyhq.com/parasail",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Parasail's corporate-linked Ashby board lists a full-time Senior Site Reliability Engineer and a European engineering Site Lead with the location Europe; Remote. The live API confirms Europe as the primary location and Remote as a secondary location for both exact requisitions; their complete descriptions concern a European engineering presence without a stated weekly-office requirement. Other vacancies are US-based or hybrid. The regional signal does not confirm any particular employment country.",
+    "record_reviewed_at": "2026-12-19",
+    "public_sources_checked_at": "2026-12-19",
+    "sources": [
+      "https://www.parasail.io/",
+      "https://jobs.ashbyhq.com/parasail",
+      "https://jobs.ashbyhq.com/parasail/b9b83829-7ede-431b-bc41-3329228cf2f4",
+      "https://jobs.ashbyhq.com/parasail/fc2f02d5-8218-469b-a06a-103d596ab16a"
+    ],
+    "verification_note": "Corporate-to-Ashby ownership, current board membership, full descriptions and exact requisition IDs were verified live. Remote is a secondary location label; workplaceType and isRemote are unset for these two roles, so this is not a verified company-wide fully-remote policy. The Site Lead description mentions building a European presence and values office-building experience without specifying an office cadence. Confirm actual workplace arrangements, country of employment, work rights, contract/entity, cross-timezone schedule, incident-response expectations and any travel or gathering costs before relying on eligibility.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "mixed",
+      "restrictions": [
+        "Europe; Remote is role-specific: the checked SRE and European Site Lead requisitions. No individual European employment country is confirmed.",
+        "Remote is the ATS secondary location label; workplaceType and isRemote are unset for these roles. Confirm the practical remote arrangement and any office attendance.",
+        "Other advertised roles are US-based or hybrid; no company-wide fully-remote policy is asserted.",
+        "SRE work includes production incident response; the Site Lead coordinates teams across time zones. Exact hours, rotations, travel and gathering terms are unspecified.",
+        "Residence, work authorization, sponsorship, contract/entity and travel-cost coverage require confirmation."
+      ],
+      "checked_at": "2026-12-19",
+      "sources": [
+        "https://jobs.ashbyhq.com/parasail/b9b83829-7ede-431b-bc41-3329228cf2f4",
+        "https://jobs.ashbyhq.com/parasail/fc2f02d5-8218-469b-a06a-103d596ab16a"
+      ]
+    }
+  },
+  {
+    "id": "sysdig",
+    "name": "Sysdig",
+    "description": "Sysdig develops cloud-native security and observability software, including runtime threat detection and cloud infrastructure protection.",
+    "category": "Cloud security and observability",
+    "website": "https://sysdig.com/",
+    "careers_url": "https://sysdig.com/careers/open-positions",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "Sysdig's official careers integration uses its Lever board. Live full-time postings explicitly label a Technical Engineering Lead role Flexible, Spain and a Director of Infrastructure role Flexible - Italy as Remote; the API confirms ES and IT respectively. Their complete descriptions retain the Remote tag without a weekly-office clause. This is country- and role-specific evidence: the corporate policy prioritizes in-office collaboration and offers remote flexibility based on business needs, while other vacancies are hybrid.",
+    "record_reviewed_at": "2026-12-19",
+    "public_sources_checked_at": "2026-12-19",
+    "sources": [
+      "https://sysdig.com/careers",
+      "https://sysdig.com/careers/open-positions",
+      "https://jobs.lever.co/sysdig/c446af96-9da6-4a09-b2a2-7317e4878338",
+      "https://jobs.lever.co/sysdig/f9aed1a1-01d3-418f-bc00-0f30b4b423eb"
+    ],
+    "verification_note": "The production corporate page embeds the exact Sysdig Lever API endpoint. Current membership, complete selected descriptions, country codes and remote workplace fields were cross-checked by requisition ID. The Italian role specifies its national collective bargaining agreement; no unrestricted cross-border hiring is implied. General office-first/business-needs language remains relevant despite the selected remote labels. Confirm role-specific residence, work rights, sponsorship, working hours, office or team gatherings, travel cadence and cost coverage. Targeted review, not an audit of every vacancy or every country.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES",
+        "IT"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Spain Technical Engineering Lead and Italy Director of Infrastructure postings are explicitly Remote with matching ES/IT API country codes; not all roles or countries qualify.",
+        "Corporate careers policy prioritizes in-office collaboration and conditions remote flexibility on business needs; other vacancies are hybrid. Confirm the selected role's attendance arrangement.",
+        "The Italian role names the applicable national collective bargaining agreement; no cross-border employment permission or universal contract route is implied.",
+        "Residence, work rights, sponsorship, exact timezone, office or team gatherings, travel frequency and cost coverage remain unconfirmed."
+      ],
+      "checked_at": "2026-12-19",
+      "sources": [
+        "https://sysdig.com/careers",
+        "https://jobs.lever.co/sysdig/c446af96-9da6-4a09-b2a2-7317e4878338",
+        "https://jobs.lever.co/sysdig/f9aed1a1-01d3-418f-bc00-0f30b4b423eb"
+      ]
+    }
   }
 ]

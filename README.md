@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **466 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **469 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -17,8 +17,8 @@ A public, source-linked directory of **466 companies** for people researching re
 
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
-- **Spain remote signal:** 219
-- **Europe / EMEA remote signal:** 31
+- **Spain remote signal:** 220
+- **Europe / EMEA remote signal:** 33
 - **Global / distributed signal:** 17
 - **Hybrid or country-restricted evidence:** 175
 - **Needs verification:** 24
@@ -200,6 +200,7 @@ A public, source-linked directory of **466 companies** for people researching re
 | [GoMining](companies/gomining.md) | GoMining operates a Bitcoin ecosystem combining digital mining products, a crypto wallet, payment cards and related financial services. | Europe / EMEA remote signal | [Website](https://gomining.com/) · [Careers](https://gomining.com/careers) |
 | [Gr4vy](companies/gr4vy.md) | Gr4vy provides payment orchestration software that connects payment service providers through one integration and helps enterprises manage transaction processing. | Spain remote signal | [Website](https://gr4vy.com/) · [Careers](https://gr4vy.com/human-resources/) |
 | [Grafana](companies/grafana.md) | Grafana develops open source visualization tools and a managed observability platform for exploring metrics, logs, traces, and application profiles. | Spain remote signal | [Website](https://grafana.com/) · [Careers](https://job-boards.greenhouse.io/grafanalabs) |
+| [Graswald AI](companies/graswald-ai.md) | Graswald AI develops an AI production platform for fashion brands to create product images, on-model photography, video and campaign content. | Europe / EMEA remote signal | [Website](https://www.graswald.ai/) · [Careers](https://jobs.ashbyhq.com/graswald) |
 | [Grid Dynamics](companies/grid-dynamics.md) | Grid Dynamics provides digital engineering, data, AI and enterprise software consulting. | Hybrid or country-restricted evidence | [Website](https://www.griddynamics.com/) · [Careers](https://www.griddynamics.com/careers) |
 | [Gruntwork](companies/gruntwork.md) | Gruntwork develops infrastructure tooling and reusable cloud infrastructure components for engineering teams. | Hybrid or country-restricted evidence | [Website](https://www.gruntwork.io) · [Careers](https://jobs.ashbyhq.com/Gruntwork) |
 | [haddock](companies/haddock.md) | haddock provides restaurant management software that helps hospitality businesses track operating data, monitor margins, and manage profitability. | Needs verification | [Website](https://haddock.app/) · [Careers](https://jobs.haddock.app/jobs) |
@@ -330,6 +331,7 @@ A public, source-linked directory of **466 companies** for people researching re
 | [PandaDoc](companies/pandadoc.md) | PandaDoc provides document management software for creating proposals, automating agreements, collecting electronic signatures, and managing related payment workflows. | Needs verification | [Website](https://www.pandadoc.com/) · [Careers](https://job-boards.greenhouse.io/pandadoc) |
 | [Pantheon](companies/pantheon.md) | Pantheon provides managed hosting and WebOps tools for teams developing and operating websites. | Hybrid or country-restricted evidence | [Website](https://pantheon.io) · [Careers](https://pantheon.io/about/careers) |
 | [Parabol](companies/parabol.md) | Parabol builds open-source meeting software that helps remote and agile teams run structured discussions and improve collaboration. | Spain remote signal | [Website](https://www.parabol.co/) · [Careers](https://www.parabol.co/join/) |
+| [Parasail](companies/parasail.md) | Parasail provides an inference cloud for open-weight AI models, combining GPU capacity and serving infrastructure behind a unified API. | Europe / EMEA remote signal | [Website](https://www.parasail.io/) · [Careers](https://jobs.ashbyhq.com/parasail) |
 | [Parloa](companies/parloa.md) | Parloa provides software for enterprises to build, test, deploy, and manage AI agents across voice and chat customer service channels. | Hybrid or country-restricted evidence | [Website](https://www.parloa.com/) · [Careers](https://job-boards.eu.greenhouse.io/parloa) |
 | [Paul's Job](companies/pauls-job.md) | AI-assisted recruiting software for candidate conversations, qualification and recruitment workflows. | Hybrid or country-restricted evidence | [Website](https://www.paulsjob.ai/) · [Careers](https://the-og-paul.chatbot.app.paulsjob.ai/chat/embed/start) |
 | [PcComponentes](companies/pccomponentes.md) | PcComponentes sells computers, components, and consumer electronics through its online store and physical shops, alongside related technical services. | Hybrid or country-restricted evidence | [Website](https://www.pccomponentes.com/) · [Careers](https://jobs.pccomponentes.com/jobs) |
@@ -419,6 +421,7 @@ A public, source-linked directory of **466 companies** for people researching re
 | [Sword Health](companies/sword-health.md) | Sword Health provides digital physical therapy and pain-care programs that pair clinicians with AI-supported software. | Europe / EMEA remote signal | [Website](https://swordhealth.com/) · [Careers](https://job-boards.greenhouse.io/swordhealth) |
 | [Symplicity](companies/symplicity.md) | Symplicity develops software connecting educational institutions, students and employers. | Hybrid or country-restricted evidence | [Website](https://www.symplicity.com/) · [Careers](https://jobs.lever.co/symplicity) |
 | [Synthesia](companies/synthesia.md) | Synthesia provides an AI video creation platform that businesses use for communication, training, and multilingual learning content. | Europe / EMEA remote signal | [Website](https://www.synthesia.io/) · [Careers](https://jobs.ashbyhq.com/synthesia) |
+| [Sysdig](companies/sysdig.md) | Sysdig develops cloud-native security and observability software, including runtime threat detection and cloud infrastructure protection. | Spain remote signal | [Website](https://sysdig.com/) · [Careers](https://sysdig.com/careers/open-positions) |
 | [Séntisis](companies/sentisis.md) | Séntisis develops language analytics software that categorizes customer conversations and feedback. | Spain remote signal | [Website](https://sentisis.com/) · [Careers](https://sentisis.com/puesto-vacante) |
 | [T-Systems Iberia](companies/t-systems-iberia.md) | T-Systems Iberia provides integrated information technology services, including cloud solutions, enterprise applications, consulting, and digital infrastructure for organizations. | Needs verification | [Website](https://www.t-systems.com/es/es/) · [Careers](https://careers.smartrecruiters.com/T-SystemsIberia) |
 | [TableCheck](companies/tablecheck.md) | TableCheck develops restaurant reservation management and guest experience software. | Spain remote signal | [Website](https://www.tablecheck.com/) · [Careers](https://careers.tablecheck.com/) |

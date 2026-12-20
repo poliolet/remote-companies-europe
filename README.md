@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **469 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **470 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -19,7 +19,7 @@ A public, source-linked directory of **469 companies** for people researching re
 
 - **Spain remote signal:** 220
 - **Europe / EMEA remote signal:** 33
-- **Global / distributed signal:** 17
+- **Global / distributed signal:** 18
 - **Hybrid or country-restricted evidence:** 175
 - **Needs verification:** 24
 
@@ -181,6 +181,7 @@ A public, source-linked directory of **469 companies** for people researching re
 | [Finom](companies/finom.md) | Finom provides business accounts, payment tools, invoicing, and accounting integrations that help entrepreneurs and smaller companies manage their finances. | Hybrid or country-restricted evidence | [Website](https://finom.co/) · [Careers](https://careers.finom.co) |
 | [FireHire](companies/firehire.md) | FireHire matches freelance software developers with remote client projects through an AI-assisted talent platform. | Spain remote signal | [Website](https://www.firehire.ai/) · [Careers](https://www.firehire.ai/freelance-jobs) |
 | [Flank](companies/flank.md) | AI agents for legal work, with implementation and evaluation workflows for enterprise legal teams. | Hybrid or country-restricted evidence | [Website](https://flank.ai/) · [Careers](https://flank.ai/careers) |
+| [Fleet Device Management](companies/fleet-device-management.md) | Open-core device management software for inventory, configuration, software updates and security visibility across Apple, Windows, Linux and Android devices. | Global / distributed signal | [Website](https://fleetdm.com/) · [Careers](https://fleetdm.com/handbook/company#open-positions) |
 | [Flexcompute](companies/flexcompute.md) | Flexcompute develops GPU-based physics simulation software and AI tools for engineers designing aircraft, vehicles, chips, and photonic systems. | Spain remote signal | [Website](https://flexcompute.com/) · [Careers](https://www.flexcompute.com/about/career/) |
 | [Flywire](companies/flywire.md) | Flywire provides payment processing infrastructure and industry-specific software that help organizations manage complex payment transactions through a global network. | Needs verification | [Website](https://www.flywire.com/) · [Careers](https://careers.smartrecruiters.com/Flywire1) |
 | [Fold](companies/fold.md) | Fold develops a personal-finance and mobile banking application for India. | Spain remote signal | [Website](https://fold.money/) · [Careers](https://docs.fold.money/join-us/backend-engineer) |

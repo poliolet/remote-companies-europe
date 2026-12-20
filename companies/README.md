@@ -156,6 +156,7 @@
 - [Finom](finom.md) — Business financial services
 - [FireHire](firehire.md) — Technical talent platform
 - [Flank](flank.md) — Legal AI
+- [Fleet Device Management](fleet-device-management.md) — Device management / IT and security software
 - [Flexcompute](flexcompute.md) — Engineering software
 - [Flywire](flywire.md) — Payments technology
 - [Fold](fold.md) — Personal finance technology

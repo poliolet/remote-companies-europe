@@ -26,6 +26,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Colonist](../companies/colonist.md) — remote_with_travel
 - [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
+- [Fleet Device Management](../companies/fleet-device-management.md) — remote_with_travel
 - [GoMining](../companies/gomining.md) — mixed
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed

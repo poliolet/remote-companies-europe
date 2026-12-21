@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **470 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **472 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,9 +18,9 @@ A public, source-linked directory of **470 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 220
-- **Europe / EMEA remote signal:** 33
+- **Europe / EMEA remote signal:** 34
 - **Global / distributed signal:** 18
-- **Hybrid or country-restricted evidence:** 175
+- **Hybrid or country-restricted evidence:** 176
 - **Needs verification:** 24
 
 ## Company directory
@@ -61,6 +61,7 @@ A public, source-linked directory of **470 companies** for people researching re
 | [Auctane](companies/auctane.md) | Auctane operates shipping and logistics software brands that help merchants manage orders, automate fulfillment, and connect with delivery carriers. | Spain remote signal | [Website](https://auctane.com/) · [Careers](https://job-boards.greenhouse.io/auctane) |
 | [Auros](companies/auros.md) | Auros combines human-insight and AI evaluation services; UserTesting and User Interviews continue as product brands. | Hybrid or country-restricted evidence | [Website](https://auros.ai/) · [Careers](https://usertesting.wd12.myworkdayjobs.com/UserTesting) |
 | [Automattic](companies/automattic.md) | Automattic develops publishing, commerce, and communication products, including WordPress.com, Tumblr, and other tools for building an online presence. | Spain remote signal | [Website](https://automattic.com/) · [Careers](https://automattic.com/jobs/) |
+| [Axelera AI](companies/axelera-ai.md) | Designs AI inference processors, accelerator hardware and software for edge devices and data-center infrastructure. | Hybrid or country-restricted evidence | [Website](https://axelera.ai/) · [Careers](https://axelera.ai/careers) |
 | [Axelerant](companies/axelerant.md) | Axelerant provides digital strategy, design, engineering and revenue-operations services. | Hybrid or country-restricted evidence | [Website](https://www.axelerant.com/) · [Careers](https://www.axelerant.com/careers) |
 | [Axmed](companies/axmed.md) | Axmed operates a business-to-business marketplace for medicines and health products, combining pooled procurement with financing, logistics software and global health advisory services. | Spain remote signal | [Website](https://www.axmed.com/) · [Careers](https://axmed.teamtailor.com/jobs) |
 | [Axo Longevity](companies/axo-longevity.md) | Axo Longevity offers preventive health memberships combining laboratory biomarker testing, personalized health insights, and ongoing progress tracking. | Europe / EMEA remote signal | [Website](https://www.axolongevity.com/) · [Careers](https://wellfound.com/company/axo-longevity/jobs) |
@@ -465,6 +466,7 @@ A public, source-linked directory of **470 companies** for people researching re
 | [Valdyr (formerly Telness Tech)](companies/valdyr.md) | Valdyr develops Seamless OS, a software platform for telecom operators covering subscriber management, billing, provisioning and operational workflows. | Spain remote signal | [Website](https://valdyr.tech/) · [Careers](https://valdyr.tech/careers) |
 | [Valsea Technologies](companies/valsea-technologies.md) | Valsea Technologies provides technology consulting and software development services, building digital products and supporting engineering teams for international clients. | Hybrid or country-restricted evidence | [Website](https://valsea.com/) · [Careers](https://valsea.teamtailor.com/jobs) |
 | [Vanta](companies/vanta.md) | Vanta builds software for security compliance, risk management and demonstrating organizational trust. | Hybrid or country-restricted evidence | [Website](https://vanta.com) · [Careers](https://www.vanta.com/company/careers) |
+| [vCluster Labs](companies/vcluster-labs.md) | Builds open-source Kubernetes tenant isolation and infrastructure software for operating GPU clouds, managed clusters and AI workloads. | Europe / EMEA remote signal | [Website](https://www.vcluster.com/) · [Careers](https://www.vcluster.com/careers) |
 | [Veeva Systems](companies/veeva-systems.md) | Veeva Systems provides cloud applications, data, AI agents, and consulting services for pharmaceutical, biotechnology, and other life sciences companies. | Spain remote signal | [Website](https://www.veeva.com/) · [Careers](https://careers.veeva.com/job-search-results/) |
 | [Vercel](companies/vercel.md) | Vercel provides cloud infrastructure and development tools for deploying, hosting, and operating web applications, AI applications, and autonomous agents. | Hybrid or country-restricted evidence | [Website](https://vercel.com/) · [Careers](https://vercel.com/careers) |
 | [Veriff](companies/veriff.md) | Veriff develops identity verification, biometric authentication and fraud-prevention technology for online businesses. | Hybrid or country-restricted evidence | [Website](https://www.veriff.com/) · [Careers](https://www.veriff.com/careers/open-positions) |

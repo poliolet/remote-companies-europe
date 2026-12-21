@@ -36,6 +36,7 @@
 - [Auctane](auctane.md) — Shipping technology
 - [Auros](auros.md) — User research software
 - [Automattic](automattic.md) — Publishing software
+- [Axelera AI](axelera-ai.md) — AI semiconductors / inference infrastructure
 - [Axelerant](axelerant.md) — Digital engineering services
 - [Axmed](axmed.md) — Healthcare procurement and logistics
 - [Axo Longevity](axo-longevity.md) — Digital health
@@ -440,6 +441,7 @@
 - [Valdyr (formerly Telness Tech)](valdyr.md) — Telecom operations software
 - [Valsea Technologies](valsea-technologies.md) — Software development services
 - [Vanta](vanta.md) — Security compliance software
+- [vCluster Labs](vcluster-labs.md) — Cloud-native infrastructure / Kubernetes / AI infrastructure
 - [Veeva Systems](veeva-systems.md) — Life sciences software
 - [Vercel](vercel.md) — Cloud development platform
 - [Veriff](veriff.md) — Identity verification and security

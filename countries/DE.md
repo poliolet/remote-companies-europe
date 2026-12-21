@@ -21,6 +21,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Resilience Care](../companies/resilience-care.md) — mixed
 - [Rydoo](../companies/rydoo.md) — mixed
+- [vCluster Labs](../companies/vcluster-labs.md) — fully_remote
 - [voize](../companies/voize.md) — mixed
 
 ## Regional hints — not confirmed country eligibility

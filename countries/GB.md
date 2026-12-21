@@ -7,6 +7,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Actian](../companies/actian.md) — remote_with_travel
+- [Axelera AI](../companies/axelera-ai.md) — mixed
 - [Beyond](../companies/beyond.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
@@ -56,6 +57,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Timeleft](../companies/timeleft.md) — mixed
 - [TuneIn](../companies/tunein.md) — fully_remote
 - [Union](../companies/union-studio.md) — fully_remote
+- [vCluster Labs](../companies/vcluster-labs.md) — fully_remote
 - [Wayflyer](../companies/wayflyer.md) — remote_with_travel
 - [WorkFlex](../companies/workflex.md) — fully_remote
 - [WunderGraph](../companies/wundergraph.md) — remote_with_travel

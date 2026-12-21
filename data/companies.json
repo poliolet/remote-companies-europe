@@ -9885,5 +9885,84 @@
         "https://fleetdm.com/handbook/company/communications"
       ]
     }
+  },
+  {
+    "id": "axelera-ai",
+    "name": "Axelera AI",
+    "description": "Designs AI inference processors, accelerator hardware and software for edge devices and data-center infrastructure.",
+    "category": "AI semiconductors / inference infrastructure",
+    "website": "https://axelera.ai/",
+    "careers_url": "https://axelera.ai/careers",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The live Vice President of Marketing (Global) posting explicitly permits working fully remotely from the United Kingdom or the Netherlands, alternatively from local offices. Its primary ATS location is UK (remote); Dutch secondary locations are labelled hybrid even though the full body explicitly offers a Netherlands fully remote option. The corporate board also includes onsite and Hybrid/Remote - Europe (incl. UK) positions; this is not an all-role or unrestricted Europe policy. The separately inspected Italy finance role has a remote header but promises hybrid working in its body, so it is not used to confirm Italy remote eligibility.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://axelera.ai/",
+      "https://axelera.ai/careers",
+      "https://jobs.ashbyhq.com/axelera/160b96ec-84ee-44df-a30b-c52099559217",
+      "https://jobs.ashbyhq.com/axelera/277e7aed-8dc8-4135-af68-c0e309346d92",
+      "https://api.ashbyhq.com/posting-api/job-board/axelera"
+    ],
+    "verification_note": "Corporate careers links establish ownership of the exact Ashby board and requisitions. Full live marketing and finance descriptions and current API location/workplace fields were checked. Confirm role-specific residence, work authorization, sponsorship, contract/entity and timezone terms. The marketing role owns global events and communications; travel, office attendance, team-building frequency and cost coverage are not specified. Current listing is not a guarantee of vacancy availability.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB",
+        "NL"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "GB/NL fully remote permission is explicit in the marketing role body, not a company-wide country list. Other roles are onsite or hybrid.",
+        "Dutch ATS secondary locations say hybrid; the same full body explicitly offers fully remote Netherlands work. Confirm the contractual arrangement.",
+        "Italy finance remote metadata conflicts with hybrid benefits wording and is not included as confirmed remote eligibility.",
+        "Residence, work rights, sponsorship, employment entity, timezone, travel and mandatory attendance/cost terms require role-level confirmation. No Spain eligibility asserted."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://jobs.ashbyhq.com/axelera/160b96ec-84ee-44df-a30b-c52099559217",
+        "https://api.ashbyhq.com/posting-api/job-board/axelera"
+      ]
+    }
+  },
+  {
+    "id": "vcluster-labs",
+    "name": "vCluster Labs",
+    "description": "Builds open-source Kubernetes tenant isolation and infrastructure software for operating GPU clouds, managed clusters and AI workloads.",
+    "category": "Cloud-native infrastructure / Kubernetes / AI infrastructure",
+    "website": "https://www.vcluster.com/",
+    "careers_url": "https://www.vcluster.com/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The corporate careers page describes a fully remote, globally distributed team without relocation or commuting. Its embedded official Ashby board lists a full-time Staff Software Engineer (CTO Org) role in Germany with EMEA as a secondary location and Remote workplace type; Germany is independently confirmed by the API country field. The separately checked Senior Software Engineer (Backend) role is explicitly EMEA / Remote, without an exact country list. These establish Germany-specific and regional European hiring signals, not permission to work permanently from every European or worldwide country. Other board roles are region- or country-specific.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.vcluster.com/",
+      "https://www.vcluster.com/careers",
+      "https://jobs.ashbyhq.com/vClusterLabs/64142e45-1ffc-4113-a515-05246328a2d5",
+      "https://jobs.ashbyhq.com/vClusterLabs/3dc36a55-ed19-4f73-acbb-9de6474f479a",
+      "https://api.ashbyhq.com/posting-api/job-board/vClusterLabs"
+    ],
+    "verification_note": "Identity and exact ATS ownership verified from the corporate embed and posting backlinks. Full live staff/backend descriptions and API metadata checked. EMEA is a regional hint, not an exhaustive country list or confirmation of Spain eligibility. Flexible scheduling does not establish a universal timezone window. Work authorization, sponsorship, employee-versus-contractor arrangements, team gatherings, customer visits and approved travel costs remain unconfirmed; benefits vary by country. Current listings may change or close.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [
+        "DE"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Germany is explicitly listed for the staff role with Remote workplace type; EMEA backend hiring is regional evidence only, not country-wide employment permission everywhere in Europe.",
+        "Globally distributed policy is not an unrestricted worldwide hiring list. Other roles have specific regional or country locations.",
+        "Confirm residence/work rights, sponsorship, employment entity and contract classification. No Spain country confirmation inferred.",
+        "Flexible schedule has no verified universal timezone window. Mandatory gatherings, customer-site attendance, travel frequency and cost coverage are unspecified. Benefits vary by country."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.vcluster.com/careers",
+        "https://jobs.ashbyhq.com/vClusterLabs/64142e45-1ffc-4113-a515-05246328a2d5",
+        "https://jobs.ashbyhq.com/vClusterLabs/3dc36a55-ed19-4f73-acbb-9de6474f479a",
+        "https://api.ashbyhq.com/posting-api/job-board/vClusterLabs"
+      ]
+    }
   }
 ]

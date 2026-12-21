@@ -9964,5 +9964,677 @@
         "https://api.ashbyhq.com/posting-api/job-board/vClusterLabs"
       ]
     }
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale",
+    "description": "Managed database platform providing Postgres and Vitess-based MySQL services.",
+    "category": "Database infrastructure",
+    "website": "https://planetscale.com/",
+    "careers_url": "https://planetscale.com/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Current Solutions Engineer role accepts Remote - EMEA or Remote - NA, with occasional travel.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://planetscale.com/careers",
+      "https://job-boards.greenhouse.io/planetscale/jobs/4052805009"
+    ],
+    "verification_note": "Official careers page directly links the live Greenhouse role, whose complete description and application were checked. No European country list or universal EMEA hiring entitlement is inferred.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Evidence is role-specific: Solutions Engineer; EMEA is a regional hint, not confirmation of individual hiring countries.",
+        "Occasional travel less than 20%; trip cadence, destinations and travel-cost responsibility are unstated and must be confirmed.",
+        "Direct employment or PEO arrangements may apply; role-specific location restrictions and sanctions screening apply."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://planetscale.com/careers",
+        "https://job-boards.greenhouse.io/planetscale/jobs/4052805009"
+      ]
+    }
+  },
+  {
+    "id": "fly-io",
+    "name": "Fly.io",
+    "description": "Cloud platform for deploying applications and running isolated virtual machines close to users.",
+    "category": "Cloud infrastructure",
+    "website": "https://fly.io/",
+    "careers_url": "https://fly.io/jobs/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Current official hiring policy supports remote work in named European countries; the currently listed vacancy is US-only.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://fly.io/jobs/",
+      "https://docs.fly.io/hiring/working"
+    ],
+    "verification_note": "Live official docs policy verified directly on the fly.io subdomain. Indexed Networking Engineer advert returned live HTTP 404 and is not treated as an open vacancy.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "FR",
+        "DE",
+        "GR",
+        "PL",
+        "PT",
+        "GB"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Policy-only European evidence; eligible locations vary by role. Current jobs index lists Platform Security Engineer as Remote (US only).",
+        "Hiring focus includes France, Germany, Greece, Poland, Portugal and the United Kingdom; outside-country exceptions are case-by-case and not guaranteed.",
+        "Visa sponsorship should not be assumed; policy says it is not standard practice.",
+        "Shared on-call rotation applies; policy describes one week roughly every nine months."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://fly.io/jobs/",
+        "https://docs.fly.io/hiring/working"
+      ]
+    }
+  },
+  {
+    "id": "temporal",
+    "name": "Temporal",
+    "description": "Durable execution software and managed cloud services for reliable application workflows.",
+    "category": "Developer infrastructure",
+    "website": "https://temporal.io/",
+    "careers_url": "https://temporal.io/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Live official remote roles include UK Commercial Account Executive and Spain Enterprise Developer Advocate; travel is role-dependent.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://temporal.io/careers",
+      "https://temporal.io/careers/5a07f642-b790-4511-b637-2e81e16399aa",
+      "https://temporal.io/careers/84e898c9-621a-445f-80a2-43819d4d3a0e"
+    ],
+    "verification_note": "Exact live official role bodies, Remote workplace labels, full-time classification and Apply now state verified; both roles appear on the current official careers index. Other countries/roles not exhaustively assessed.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB",
+        "ES"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Explicitly verified roles: Account Executive, Commercial — United Kingdom (Remote); Staff Developer Advocate, Enterprise, EMEA — Spain (Remote). Country eligibility is role-specific.",
+        "Most roles remote in-country; some territory roles regional; some teams have office hubs.",
+        "Spain Developer Advocate requires approximately 50% travel across EMEA and occasional international travel; travel-cost responsibility unstated, confirm before applying.",
+        "Occasional onboarding and team-event travel may be required across the company; frequency and costs for the UK role are unknown and must be confirmed."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://temporal.io/careers",
+        "https://temporal.io/careers/5a07f642-b790-4511-b637-2e81e16399aa",
+        "https://temporal.io/careers/84e898c9-621a-445f-80a2-43819d4d3a0e"
+      ]
+    }
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "description": "Customer platform offering CRM, marketing, sales and customer service software.",
+    "category": "CRM and marketing software",
+    "website": "https://www.hubspot.com/",
+    "careers_url": "https://careers.hubspot.com/en/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Current official EMEA policy permits work from home, office, or a mix; individual jobs still set their own location and work pattern.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://careers.hubspot.com/en/how-we-work/"
+    ],
+    "verification_note": "Official hubspot.com careers URL redirects to careers.hubspot.com; current How we work page explicitly offers the EMEA home-working route. This is not a guarantee of an open remote vacancy in every European country.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [],
+      "work_model": "mixed",
+      "restrictions": [
+        "Policy-only EMEA evidence; no European country list is inferred from regional wording or office addresses.",
+        "Remote, hybrid and office routes coexist; confirm the individual role’s work pattern, country and authorization requirements.",
+        "In-person connection days and home-worker meetups are described; mandatory status, cadence and travel-cost responsibility are not specified and require confirmation."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://careers.hubspot.com/en/how-we-work/"
+      ]
+    }
+  },
+  {
+    "id": "help-scout",
+    "name": "Help Scout",
+    "description": "Customer support software providing shared inboxes, AI assistance and self-service tools.",
+    "category": "Customer support software",
+    "website": "https://www.helpscout.com/",
+    "careers_url": "https://www.helpscout.com/company/careers/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Current official future-openings form publishes explicit European remote hiring countries; all currently advertised specific vacancies are US-only.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.helpscout.com/company/careers/",
+      "https://jobs.ashbyhq.com/helpscout/form/future-openings"
+    ],
+    "verification_note": "Official careers page directly links the live Ashby future-openings form. Its complete rendered form and hiring guidelines explicitly list the verified countries, classify all roles as remote and exclude sponsorship. This is current policy and evergreen talent-community evidence, not an open European vacancy; the current corporate jobs index labels its specific openings US-only.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DK",
+        "FI",
+        "IT",
+        "IE",
+        "NL",
+        "NO",
+        "PL",
+        "GB",
+        "ES"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Policy and evergreen talent-community evidence, not an open European vacancy; current careers index lists US-only roles.",
+        "Non-sales roles can hire in Denmark, Finland, Italy, Ireland, Netherlands, Norway, Poland, United Kingdom and Spain; individual role restrictions still apply. Sales roles US-only.",
+        "No visa sponsorship; teammates must be authorized to work from their home location.",
+        "Annual company retreats described; destinations vary. Attendance requirement and travel-cost responsibility are unspecified and must be confirmed."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.helpscout.com/company/careers/",
+        "https://jobs.ashbyhq.com/helpscout/form/future-openings"
+      ]
+    }
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "description": "Open-source password, secrets and privileged-access management software.",
+    "category": "Security software",
+    "website": "https://bitwarden.com",
+    "careers_url": "https://bitwarden.com/careers/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The current Account Manager vacancy is explicitly Remote UK; other roles have their own locations.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://bitwarden.com/careers/",
+      "https://bitwarden.com/careers/8219345003/"
+    ],
+    "verification_note": "Official corporate vacancy is currently listed on the careers board and confirmed by the Greenhouse public API. Full description and application question labels reviewed; not a worldwide hiring promise.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Evidence is role-specific: Account Manager, Remote UK.",
+        "Role requires at least three years carrying a B2B software sales quota. The application explicitly says visa sponsorship cannot be provided at this time; confirm existing UK work authorization before applying."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://bitwarden.com/careers/",
+        "https://bitwarden.com/careers/8219345003/",
+        "https://boards-api.greenhouse.io/v1/boards/bitwarden/jobs/8219345003"
+      ]
+    }
+  },
+  {
+    "id": "cloudinary",
+    "name": "Cloudinary",
+    "description": "Cloud-based image and video management, transformation and digital asset delivery services.",
+    "category": "Media infrastructure",
+    "website": "https://cloudinary.com",
+    "careers_url": "https://cloudinary.com/careers",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The current Poland Product Growth engineering role explicitly allows fully remote work as an alternative to two office days per week.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://cloudinary.com/careers/jobs",
+      "https://jobs.lever.co/cloudinary/3451d3cf-3c17-4ab5-9845-40d8c2e5af9d"
+    ],
+    "verification_note": "Official jobs-page production inline JavaScript fetches the Cloudinary Lever account. Live API includes the exact full-time role with country PL; complete role body and application verified. ATS header says Hybrid, but the complete description expressly offers a fully remote alternative. The board contains differing arrangements, including hybrid roles and US remote roles; only the cited Poland role establishes the published European route.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "PL"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Role-specific evidence: Senior Full-Stack Engineer (Backend Focus) - Product Growth, Poland.",
+        "The cited role offers either two days per week in Kraków or fully remote; the weekly office option is not mandatory for the remote route.",
+        "Other roles have their own remote or hybrid arrangements and locations; worldwide employment permission, sponsorship and country mobility are not established."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://cloudinary.com/careers/jobs",
+        "https://jobs.lever.co/cloudinary/3451d3cf-3c17-4ab5-9845-40d8c2e5af9d"
+      ]
+    }
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "description": "Visual website development, content management and hosting platform.",
+    "category": "Website development platform",
+    "website": "https://webflow.com",
+    "careers_url": "https://webflow.com/company/careers",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Policy-only UK remote route: official FAQ says Webflow primarily hires in the UK and is remote-first; individual roles may require office days.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://webflow.com/company/careers",
+      "https://webflow.com/company/careers/faq"
+    ],
+    "verification_note": "Reviewed all 19 currently published Ashby roles; none currently advertises Europe. Qualification rests on the current official hiring and remote-work policy, not a current UK vacancy.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Policy-only evidence; no current UK remote vacancy verified.",
+        "Specific roles can have geography, timezone or in-office requirements, especially Sales and Support; inspect each description.",
+        "Company invests in offsites and gatherings; attendance requirements, frequency and travel cost payer are unknown and need confirmation."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://webflow.com/company/careers",
+        "https://webflow.com/company/careers/faq"
+      ]
+    }
+  },
+  {
+    "id": "bairesdev",
+    "name": "BairesDev",
+    "description": "Software development outsourcing, dedicated engineering teams and staff augmentation services.",
+    "category": "Software services",
+    "website": "https://www.bairesdev.com",
+    "careers_url": "https://www.bairesdev.com/join-us/",
+    "remote_signal": "global_remote_signal",
+    "remote_note": "Current official careers policy explicitly offers work from anywhere and global opportunities.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.bairesdev.com/join-us/"
+    ],
+    "verification_note": "Policy-only worldwide scope, with no country list inferred from its 40-plus-country workforce. Live browser confirmed the exact visible policy after direct HTTP was blocked. Individual client-project, legal hiring, timezone and contract conditions remain unverified.",
+    "eligibility": {
+      "scope": "worldwide",
+      "countries": [],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Policy-only evidence; no specific European vacancy or employment-country list verified.",
+        "Outsourcing and staff-augmentation provider: assignment, client-project schedule, timezone, employment/contract route and authorization need role-level confirmation.",
+        "Work-from-anywhere wording is not confirmation of legal employment permission in every country."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.bairesdev.com/join-us/"
+      ]
+    }
+  },
+  {
+    "id": "quora",
+    "name": "Quora",
+    "description": "Operates the Quora knowledge-sharing platform and the Poe AI workspace.",
+    "category": "Internet platforms",
+    "website": "https://www.quora.com/",
+    "careers_url": "https://careers.quora.com/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Current Senior Machine Learning Engineer, Ads vacancy is remote and explicitly includes Ireland in its live official ATS locations.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://jobs.ashbyhq.com/quora/0cf73c29-e74b-4eaf-8dd4-e864d88bcc35",
+      "https://api.ashbyhq.com/posting-api/job-board/quora"
+    ],
+    "verification_note": "Corporate careers extraction links the official Quora Ashby board; direct corporate GET was blocked by Cloudflare. The exact role remains listed in the live official Ashby API as FullTime and Remote with Ireland explicitly included. Complete description and rendered application were checked, including the employment-country picker (Ireland), coordination-hours agreement, work-authorization and sponsorship questions. No expanded country list is published.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "IE"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Role-specific confirmation: Senior Machine Learning Engineer, Ads; other roles have narrower geography.",
+        "Availability required Monday–Friday, 9am–3pm Pacific Time, for coordination hours.",
+        "Employment is limited to eligible countries. Only Ireland was directly confirmed from this live vacancy; do not infer the other 13 countries from a summarized ATS label.",
+        "Final candidates undergo identity verification and a comprehensive background check; benefits vary by country.",
+        "Application asks whether candidates are legally authorized in their selected employment country and whether sponsorship is needed; sponsorship availability is not established by the question."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://jobs.ashbyhq.com/quora/0cf73c29-e74b-4eaf-8dd4-e864d88bcc35",
+        "https://api.ashbyhq.com/posting-api/job-board/quora"
+      ]
+    }
+  },
+  {
+    "id": "coinbase",
+    "name": "Coinbase",
+    "description": "Operates a platform for cryptocurrency trading, custody and financial services.",
+    "category": "Financial technology",
+    "website": "https://www.coinbase.com/",
+    "careers_url": "https://www.coinbase.com/careers",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "A current Compliance, International Investigations Associate vacancy explicitly accepts remote UK applicants and requires quarterly in-person working sessions.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.coinbase.com/careers/positions/8224726",
+      "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs/8224726"
+    ],
+    "verification_note": "Corporate source and ATS match exact requisition; direct corporate requests were blocked, so vacancy currency rests on the live official ATS. The confirmed UK route is not EU/EEA coverage.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "GB"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Evidence is role-specific: UK-based Compliance, International Investigations Associate, requisition P78210.",
+        "Quarterly in-person working sessions are expected; destinations and travel-cost responsibility are unknown and must be confirmed.",
+        "Application asks about legal work authorization in the hiring country and present or future visa sponsorship; sponsorship availability is not promised.",
+        "Other roles may be hybrid or in-office; Ireland and Luxembourg variants were not used to confirm additional countries because their ATS office labels conflict with their location headers."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.coinbase.com/careers/positions/8224726",
+        "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs/8224726"
+      ]
+    }
+  },
+  {
+    "id": "red-hat",
+    "name": "Red Hat",
+    "description": "Provides enterprise open-source Linux, cloud, container and automation software and services.",
+    "category": "Enterprise software",
+    "website": "https://www.redhat.com/",
+    "careers_url": "https://www.redhat.com/en/jobs",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The current official emerging-talent policy explicitly offers remote or office-flex internships to Czech Republic-based university students.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.redhat.com/en/jobs/career-paths/emerging-talent",
+      "https://www.redhat.com/en/jobs"
+    ],
+    "verification_note": "Program-policy evidence, not a confirmed open internship. Official careers page links Red Hat Workday; its API was rate-limited (429), and one searched Spain advert returned 404, so those adverts are not relied upon.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "CZ"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Verified route is the Czech Republic internship program: active university student based in Czech Republic.",
+        "Brno program lasts 12 months; cohort dates February–January or July–June. Remote and office-flex work profiles are offered; confirm the individual placement.",
+        "Other roles may have office or travel requirements; no company-wide remote-country guarantee."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.redhat.com/en/jobs/career-paths/emerging-talent",
+        "https://www.redhat.com/en/jobs"
+      ]
+    }
+  },
+  {
+    "id": "fueled",
+    "name": "Fueled",
+    "description": "Designs and develops digital products and websites; its WordPress practice operates under the 10up brand.",
+    "category": "Digital agency",
+    "website": "https://fueled.com/",
+    "careers_url": "https://fueled.com/careers/",
+    "remote_signal": "global_remote_signal",
+    "remote_note": "Fueled's 10up WordPress practice retains a live recruiting policy opening remote positions globally unless a role specifies otherwise. The unified Fueled careers board advertises remote roles, but no current European vacancy is confirmed. This is policy-only evidence, not a successor-wide guarantee of employment in every country.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://10up.com/blog/2025/new-fueled-brand-10up-becomes-wordpress-practice/",
+      "https://10up.com/careers/",
+      "https://fueled.com/careers/"
+    ],
+    "verification_note": "Canonical identity is Fueled, with 10up retained as its WordPress practice; neither alias/domain duplicates the 472-record baseline. The live 10up careers page explicitly permits global remote applications unless specified and links unified Fueled recruiting. All seven linked Fueled adverts were fetched: they target US, Central/South America, LATAM/Americas-aligned time zones, or Japan/US time zones; none explicitly confirms a European country. Five Contract adverts lead into a contractor network with future project invitations, not confirmed allocated paid engagements. The two Full Time adverts are Senior Systems Engineer and Senior Digital Project Manager - LATAM. European inclusion rests only on the practice's explicit global recruiting policy.",
+    "eligibility": {
+      "scope": "worldwide",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Policy-only global recruiting signal from Fueled's 10up WordPress practice; individual vacancies override it and legal employment-country coverage must be confirmed.",
+        "Current seven-role board targets US, Central/South America, LATAM/Americas-aligned time zones, or Japan/US time zones; no current European vacancy is claimed.",
+        "10up policy lists an annual all-team Summit; successor-wide cadence, mandatory attendance, destination and travel-cost responsibility are unknown and must be confirmed.",
+        "Current Full Time adverts coexist with Contract adverts that admit candidates to a contractor network for future project invitations; those pool adverts are not verified allocated paid contracts."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://10up.com/blog/2025/new-fueled-brand-10up-becomes-wordpress-practice/",
+        "https://10up.com/careers/",
+        "https://fueled.com/careers/"
+      ]
+    }
+  },
+  {
+    "id": "modsquad",
+    "name": "ModSquad",
+    "description": "Provides managed customer support, content moderation, trust and safety, and community services.",
+    "category": "Customer experience services",
+    "website": "https://modsquad.com/",
+    "careers_url": "https://join.modsquad.com/careers/",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "Current JR102063 is a defined, fully remote customer-support project for Spain residents, with professional Catalan/Valencian and English requirements; the Mod route is paid independent contracting, not employee eligibility.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://join.modsquad.com/careers/",
+      "https://join.modsquad.com/join-the-mods/",
+      "https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor/job/ESP-Remote/Spanish---English---Remote-Phone-Support-Advisor---Music-Streaming_JR102063"
+    ],
+    "verification_note": "Specific paid contractor project, not merely an evergreen pool. Independent QA direct role GET returned 429, but the live browser rendered its complete body and Apply action, and the current 12-job contractor board includes exact requisition JR102063. The public application-start page names the same role. Later application questions were not inspected behind the subsequent application steps; no form was completed or submitted. The hourly independent-contractor classification is established by ModSquad's official Mod FAQ, not inferred from generic employee boilerplate in the advert.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Role-specific contractor route: Catalan/Valencian and English phone/email support for a music-streaming client; must currently reside in Spain.",
+        "Nine-week orientation requires 40 hours per week; listed part-time thereafter with eight-hour shifts, seven-day support coverage and Spanish business hours.",
+        "Mods are independent contractors paid hourly on managed projects, not client-hired employees; project allocation and rates depend on the engagement.",
+        "Suitable private, secure, quiet remote workspace and supported computer, minimum 8GB RAM, minimum 40Mbps broadband, security software and mobile 2FA are required; Chromebooks are insufficient."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://join.modsquad.com/careers/",
+        "https://join.modsquad.com/join-the-mods/",
+        "https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor/job/ESP-Remote/Spanish---English---Remote-Phone-Support-Advisor---Music-Streaming_JR102063"
+      ]
+    }
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma",
+    "description": "Builds database tools including Prisma ORM and managed PostgreSQL services.",
+    "category": "Developer tools",
+    "website": "https://www.prisma.io/",
+    "careers_url": "https://www.prisma.io/company/careers",
+    "remote_signal": "global_remote_signal",
+    "remote_note": "Official careers policy permits remote work from any location within UTC-5 to UTC+3; two company offsites each year.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.prisma.io/company/careers"
+    ],
+    "verification_note": "Policy-only; worldwide is a timezone-restricted regional hint, not an enumerated country guarantee. Open roles remained in a loading state.",
+    "eligibility": {
+      "scope": "worldwide",
+      "countries": [],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Location must be within UTC-5 to UTC+3 and schedules must suit the team.",
+        "Two company offsites each year; destinations, mandatory attendance and travel-cost responsibility are unstated and must be confirmed.",
+        "Policy-only evidence; eligible employment countries and current vacancies were not verified."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.prisma.io/company/careers"
+      ]
+    }
+  },
+  {
+    "id": "irium",
+    "name": "IRIUM",
+    "description": "IRIUM provides managed IT services and develops technology solutions for business digital transformation.",
+    "category": "IT services and consulting",
+    "website": "https://www.irium.es/",
+    "careers_url": "https://iriumspain.applytojob.com/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The AI Engineer role supports an energy-sector project under an indefinite IRIUM contract, with 100% telework limited to residents working from Spain. This is a role-specific route, not a company-wide policy.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.irium.es/",
+      "https://iriumspain.applytojob.com/",
+      "https://iriumspain.applytojob.com/apply/2WFnOMvuTC/AI-Engineer"
+    ],
+    "verification_note": "Live board membership, complete advert, required application question and JobPosting metadata checked. Metadata specifies ES applicant location; no recurring office attendance stated. Other roles have differing locations. Sponsorship and any ad hoc travel terms are not established.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "AI Engineer route only: Spanish residence and work performed from Spain under Spanish employment law.",
+        "Indefinite full-time employment with IRIUM; client project in the energy sector.",
+        "Posted schedule 09:00-18:00 with intensive summer schedule; no unrestricted cross-border work permission.",
+        "No recurring office attendance stated; any ad hoc travel and travel-cost responsibility are unknown."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.irium.es/",
+        "https://iriumspain.applytojob.com/",
+        "https://iriumspain.applytojob.com/apply/2WFnOMvuTC/AI-Engineer"
+      ]
+    }
+  },
+  {
+    "id": "axpe-consulting",
+    "name": "Axpe Consulting",
+    "description": "Axpe Consulting provides technology consulting, software development, cloud, integration and data services to business clients.",
+    "category": "Technology consulting",
+    "website": "https://www.axpe.com/",
+    "careers_url": "https://www.axpe.com/talent/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "A full-time Junior Backend Developer Java + COBOL vacancy offers 100% remote work on a banking-client project and lists Madrid, Spain. This supports a Spain-based client-project route, not an all-role or cross-border remote policy.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://www.axpe.com/",
+      "https://www.axpe.com/talent/",
+      "https://www.linkedin.com/jobs/view/4500684342/"
+    ],
+    "verification_note": "Official talent page establishes the LinkedIn hiring channel. Independent QA fetched the exact public advert live with HTTP 200, Apply visible, complete description and no closed notice. JobPosting metadata specifies FULL_TIME, TELECOMMUTE, Spain/Madrid applicant geography and validity through 2027-01-09. The public company board exposes only a recent subset; exact-role currency is supported by the live advert and metadata rather than a complete board inventory. Post-sign-in application questions were not inspected. Residence, legal employing entity, sponsorship, contract duration and exceptional travel are not specified; confirm before applying.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Role-specific client project: Junior Backend Developer Java + COBOL in the banking sector.",
+        "Madrid, Spain is the advertised geography; other countries and cross-border employment are not confirmed.",
+        "Full-time vacancy; indefinite contract and exact employing entity not specified.",
+        "No recurring office attendance stated; exceptional travel cadence and cost responsibility unknown."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://www.axpe.com/",
+        "https://www.axpe.com/talent/",
+        "https://www.linkedin.com/jobs/view/4500684342/"
+      ]
+    }
+  },
+  {
+    "id": "fujitsu",
+    "name": "Fujitsu",
+    "description": "Fujitsu provides technology services, computing and digital transformation solutions for organizations.",
+    "category": "IT services and technology",
+    "website": "https://global.fujitsu/en-global",
+    "careers_url": "https://global.fujitsu/en-global/careers",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Fujitsu group requisition 15066, Incident Manager / Vulnerability Analyst (PSIRT), offers up to 100% remote work without fixed office days in Germany. The employing entity is FSAS Technologies GmbH. Global careers also describes remote, hybrid and office choices; role conditions vary.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://global.fujitsu/en-global/careers",
+      "https://www.jobs.global.fujitsu.com/job/Incident-Manager-Vulnerability-Analyst-(PSIRT)-(mwd)/15066-de_DE"
+    ],
+    "verification_note": "Fresh complete German advert and current rendered ATS search result independently identify requisition 15066, with Jetzt bewerben visible. Employer is FSAS Technologies GmbH, a Fujitsu group subsidiary, not the Fujitsu parent or a Madrid employer. The advert permits up to 100% remote without fixed office days in Germany and rules out relocation support and approved visa sponsorship. The application gateway showed generic recruiting navigation rather than a requisition-specific public form, so later application questions were not verified. No unavailable or spontaneous-application adverts are used as positive evidence.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DE"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Qualifying group route: requisition 15066, employed by FSAS Technologies GmbH in Germany.",
+        "Up to 100% remote is an available option; no fixed office days. Confirm the agreed remote arrangement before accepting.",
+        "Relocation not supported and visa sponsorship not approved.",
+        "German B2 desirable and English C1 described; other group roles and countries have their own requirements.",
+        "No recurring travel specified; exceptional attendance, travel cadence and cost payer unknown."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://global.fujitsu/en-global/careers",
+        "https://www.jobs.global.fujitsu.com/job/Incident-Manager-Vulnerability-Analyst-(PSIRT)-(mwd)/15066-de_DE"
+      ]
+    }
+  },
+  {
+    "id": "fritz-and-muller",
+    "name": "Fritz&Muller",
+    "description": "Fritz&Muller is a recruitment agency providing executive, specialist technology and freelance talent search for client companies.",
+    "category": "Recruitment agency",
+    "website": "https://fritzandmuller.com/",
+    "careers_url": "https://jobs.fritzandmuller.com/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The agency advertises a full-time Web Java/.NET client placement with an indefinite contract and remote working in Spain. The client is unnamed. This is a defined client vacancy, not evidence that the agency itself employs its internal staff remotely.",
+    "record_reviewed_at": "2026-12-21",
+    "public_sources_checked_at": "2026-12-21",
+    "sources": [
+      "https://fritzandmuller.com/",
+      "https://jobs.fritzandmuller.com/",
+      "https://jobs.fritzandmuller.com/jobs/69437968/Desarrollador-a-Web-Java-NET/",
+      "https://www.linkedin.com/jobs/view/4503079282/"
+    ],
+    "verification_note": "Official ATS live machine-readable board feed includes job 69437968. The complete advert and TELECOMMUTE metadata explicitly restrict applicant geography to Spain; FULL_TIME and an indefinite contract are stated. The same agency's live public LinkedIn cross-post says Full Remote. The public ATS application start is available, but later personal-data questions were not inspected beyond the required CV step. This is an unnamed-client agency placement: exact legal employer, client identity, sponsorship and exceptional travel remain unconfirmed.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Recruitment-agency client placement, not an internal Fritz&Muller remote-work policy.",
+        "Web Java/.NET vacancy for an unnamed client; full-time and indefinite contract stated.",
+        "ApplicantLocationRequirements explicitly Spain; Valencia is the ATS location header. No other recruiting countries confirmed.",
+        "No recurring office attendance stated; exceptional travel cadence and cost payer unknown.",
+        "Confirm client identity, actual employing entity and work-authorization requirements before accepting."
+      ],
+      "checked_at": "2026-12-21",
+      "sources": [
+        "https://fritzandmuller.com/",
+        "https://jobs.fritzandmuller.com/",
+        "https://jobs.fritzandmuller.com/jobs/69437968/Desarrollador-a-Web-Java-NET/",
+        "https://www.linkedin.com/jobs/view/4503079282/"
+      ]
+    }
   }
 ]

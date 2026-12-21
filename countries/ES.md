@@ -7,16 +7,21 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Actian](../companies/actian.md) — remote_with_travel
+- [Axpe Consulting](../companies/axpe-consulting.md) — fully_remote
 - [Bark.com](../companies/bark.md) — fully_remote
 - [Checkr](../companies/checkr.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed
 - [Cross River](../companies/cross-river.md) — mixed
+- [Fritz&Muller](../companies/fritz-and-muller.md) — fully_remote
 - [HappyRobot](../companies/happyrobot.md) — mixed
+- [Help Scout](../companies/help-scout.md) — remote_with_travel
 - [Hostinger](../companies/hostinger.md) — mixed
+- [IRIUM](../companies/irium.md) — fully_remote
 - [Lingokids](../companies/lingokids.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
 - [Mercanis](../companies/mercanis.md) — mixed
 - [Mews](../companies/mews.md) — remote_with_travel
+- [ModSquad](../companies/modsquad.md) — fully_remote
 - [Moniepoint](../companies/moniepoint.md) — fully_remote
 - [NielsenIQ (NIQ)](../companies/nielseniq.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
@@ -29,6 +34,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Space Dinosaurs](../companies/space-dinosaurs.md) — fully_remote
 - [Sysdig](../companies/sysdig.md) — mixed
 - [TECDATA Engineering](../companies/tecdata-engineering.md) — fully_remote
+- [Temporal](../companies/temporal.md) — mixed
 - [TigerData](../companies/tigerdata.md) — remote_with_travel
 - [Tremendous](../companies/tremendous.md) — remote_with_travel
 - [Veriff](../companies/veriff.md) — fully_remote
@@ -39,14 +45,17 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 Only structured Europe, EU/EEA or worldwide scope; historical signals are not used.
 
 - [B12](../companies/b12.md) — fully_remote
+- [BairesDev](../companies/bairesdev.md) — fully_remote
 - [Better Stack](../companies/better-stack.md) — mixed
 - [Colonist](../companies/colonist.md) — remote_with_travel
 - [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
 - [Fleet Device Management](../companies/fleet-device-management.md) — remote_with_travel
+- [Fueled](../companies/fueled.md) — remote_with_travel
 - [GoMining](../companies/gomining.md) — mixed
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
+- [HubSpot](../companies/hubspot.md) — mixed
 - [Ledgy](../companies/ledgy.md) — mixed
 - [Mixmax](../companies/mixmax.md) — fully_remote
 - [mlean](../companies/mlean.md) — mixed
@@ -54,7 +63,9 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
 - [Parasail](../companies/parasail.md) — mixed
+- [PlanetScale](../companies/planetscale.md) — remote_with_travel
 - [Pliant](../companies/pliant.md) — mixed
+- [Prisma](../companies/prisma.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel
 - [refurbed](../companies/refurbed.md) — remote_with_travel
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel

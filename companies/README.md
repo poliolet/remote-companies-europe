@@ -40,8 +40,10 @@
 - [Axelerant](axelerant.md) — Digital engineering services
 - [Axmed](axmed.md) — Healthcare procurement and logistics
 - [Axo Longevity](axo-longevity.md) — Digital health
+- [Axpe Consulting](axpe-consulting.md) — Technology consulting
 - [B12](b12.md) — Website software
 - [baesh](baesh.md) — Social networking
+- [BairesDev](bairesdev.md) — Software services
 - [Bark.com](bark.md) — Services marketplace
 - [Barracuda Networks](barracuda-networks.md) — Cybersecurity
 - [BCW Group](bcw-group.md) — Technology consulting
@@ -55,6 +57,7 @@
 - [Beyond](beyond.md) — Travel technology
 - [Bitrefill](bitrefill.md) — Fintech / Crypto commerce
 - [Bitso](bitso.md) — Cryptocurrency and payments
+- [Bitwarden](bitwarden.md) — Security software
 - [Bizneo HR](bizneo-hr.md) — HR software
 - [BJAK](bjak.md) — Insurance technology
 - [BLP Digital](blp-digital.md) — Business automation
@@ -93,10 +96,12 @@
 - [ClickHouse](clickhouse.md) — Databases and analytics infrastructure
 - [Clipboard](clipboard.md) — Healthcare staffing technology
 - [Cloudflare](cloudflare.md) — Cloud infrastructure
+- [Cloudinary](cloudinary.md) — Media infrastructure
 - [CloudTalk](cloudtalk.md) — Business communications
 - [Codekeeper](codekeeper.md) — Software continuity
 - [Cognizant](cognizant.md) — IT consulting
 - [Cohere](cohere.md) — Enterprise AI
+- [Coinbase](coinbase.md) — Financial technology
 - [Collabora](collabora.md) — Open-source software consulting
 - [Colonist](colonist.md) — Gaming
 - [commercetools](commercetools.md) — Commerce software
@@ -159,12 +164,16 @@
 - [Flank](flank.md) — Legal AI
 - [Fleet Device Management](fleet-device-management.md) — Device management / IT and security software
 - [Flexcompute](flexcompute.md) — Engineering software
+- [Fly.io](fly-io.md) — Cloud infrastructure
 - [Flywire](flywire.md) — Payments technology
 - [Fold](fold.md) — Personal finance technology
 - [Form3](form3.md) — Financial technology
 - [Fourthwall](fourthwall.md) — Creator commerce
 - [FreeAgent](freeagent.md) — Accounting software
 - [Freshflow](freshflow.md) — Retail / Supply chain AI
+- [Fritz&Muller](fritz-and-muller.md) — Recruitment agency
+- [Fueled](fueled.md) — Digital agency
+- [Fujitsu](fujitsu.md) — IT services and technology
 - [Fundamental](fundamental.md) — Enterprise AI
 - [Fundraise Up](fundraise-up.md) — Nonprofit fundraising software
 - [FYUL](fyul.md) — On-demand commerce
@@ -183,6 +192,7 @@
 - [haddock](haddock.md) — Restaurant software
 - [HappyRobot](happyrobot.md) — AI / Enterprise automation
 - [HeavenHR](heavenhr.md) — HR software
+- [Help Scout](help-scout.md) — Customer support software
 - [Herdr](herdr.md) — Developer tools
 - [HexGrid Cloud](hexgrid-cloud.md) — AI infrastructure
 - [Higharc](higharc.md) — Construction software
@@ -192,6 +202,7 @@
 - [Horizon3.ai](horizon3-ai.md) — Cybersecurity / autonomous penetration testing
 - [Hostaway](hostaway.md) — Hospitality software
 - [Hostinger](hostinger.md) — Web hosting / Website tools
+- [HubSpot](hubspot.md) — CRM and marketing software
 - [Hubstaff](hubstaff.md) — Workforce management software
 - [Hunter](hunter.md) — Sales software
 - [Ideamotive](ideamotive.md) — Technology staffing
@@ -205,6 +216,7 @@
 - [IONOS](ionos.md) — Cloud infrastructure
 - [iPronics](ipronics.md) — Photonics hardware
 - [Iristrace](iristrace.md) — Operations software
+- [IRIUM](irium.md) — IT services and consulting
 - [itdesign](itdesign.md) — Enterprise software
 - [Jitter](jitter.md) — Design software
 - [Jobtome](jobtome.md) — Recruitment technology
@@ -260,6 +272,7 @@
 - [Mixmax](mixmax.md) — Sales software
 - [mlean](mlean.md) — Manufacturing software
 - [Modash.io](modash-io.md) — Marketing software
+- [ModSquad](modsquad.md) — Customer experience services
 - [Modus Create](modus-create.md) — Software development and consulting
 - [Moka Care](moka-care.md) — Employee mental health
 - [Molecule](molecule.md) — Research technology
@@ -318,12 +331,14 @@
 - [Phrase](phrase.md) — Localization software
 - [Pitchup](pitchup.md) — Travel marketplace
 - [Plain Concepts](plain-concepts.md) — Data and ai consulting
+- [PlanetScale](planetscale.md) — Database infrastructure
 - [Pleo](pleo.md) — Financial software
 - [Pliant](pliant.md) — Fintech / business payments
 - [Poolside AI](poolside-ai.md) — AI models and developer tools
 - [PostHog](posthog.md) — Product analytics
 - [Postman](postman.md) — Developer tools
 - [Prima](prima.md) — Insurance technology
+- [Prisma](prisma.md) — Developer tools
 - [Privera](privera.md) — Financial software
 - [Procore](procore.md) — Construction and geospatial software
 - [Profile Software Services](profile-software-services.md) — Software consulting
@@ -332,9 +347,11 @@
 - [Qdrant](qdrant.md) — AI infrastructure
 - [Qonto](qonto.md) — Financial technology
 - [Qualifyze](qualifyze.md) — Pharmaceutical compliance software
+- [Quora](quora.md) — Internet platforms
 - [Radiant](radiant.md) — AI cloud infrastructure
 - [Railway](railway.md) — Cloud infrastructure
 - [Rapptr Labs](rapptr-labs.md) — Digital product agency
+- [Red Hat](red-hat.md) — Enterprise software
 - [Reddit](reddit.md) — Social platform / online communities
 - [refurbed](refurbed.md) — Recommerce marketplace
 - [Remote](remote.md) — Employment software
@@ -410,6 +427,7 @@
 - [Techsoulogy](techsoulogy.md) — Advertising technology
 - [Tembo](tembo.md) — Developer tools / AI engineering
 - [Tempo](tempo.md) — Project management software
+- [Temporal](temporal.md) — Developer infrastructure
 - [Tether](tether.md) — Digital assets
 - [The Access Group](the-access-group.md) — Business software
 - [Thoughtworks](thoughtworks.md) — Software consultancy
@@ -453,6 +471,7 @@
 - [WalletConnect](walletconnect.md) — Cryptocurrency infrastructure
 - [Wave Mobile Money](wave-mobile-money.md) — Mobile financial services
 - [Wayflyer](wayflyer.md) — Business financing and fintech
+- [Webflow](webflow.md) — Website development platform
 - [wemake.services](wemake-services.md) — Software consulting
 - [WeTravel](wetravel.md) — Travel software and payments
 - [Whereto](whereto.md) — Travel technology

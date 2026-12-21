@@ -9,8 +9,12 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Actian](../companies/actian.md) — remote_with_travel
 - [Axelera AI](../companies/axelera-ai.md) — mixed
 - [Beyond](../companies/beyond.md) — fully_remote
+- [Bitwarden](../companies/bitwarden.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed
+- [Coinbase](../companies/coinbase.md) — remote_with_travel
+- [Fly.io](../companies/fly-io.md) — fully_remote
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
+- [Help Scout](../companies/help-scout.md) — remote_with_travel
 - [Hologram](../companies/hologram.md) — fully_remote
 - [Lodgify](../companies/lodgify.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
@@ -23,22 +27,27 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Prima](../companies/prima.md) — mixed
 - [Scopely](../companies/scopely.md) — mixed
 - [Sinch](../companies/sinch.md) — mixed
+- [Temporal](../companies/temporal.md) — mixed
 - [Tremendous](../companies/tremendous.md) — remote_with_travel
 - [Veriff](../companies/veriff.md) — fully_remote
 - [voize](../companies/voize.md) — mixed
+- [Webflow](../companies/webflow.md) — mixed
 
 ## Regional hints — not confirmed country eligibility
 
 Only structured Europe, EU/EEA or worldwide scope; historical signals are not used.
 
 - [B12](../companies/b12.md) — fully_remote
+- [BairesDev](../companies/bairesdev.md) — fully_remote
 - [Better Stack](../companies/better-stack.md) — mixed
 - [Colonist](../companies/colonist.md) — remote_with_travel
 - [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
 - [Fleet Device Management](../companies/fleet-device-management.md) — remote_with_travel
+- [Fueled](../companies/fueled.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
+- [HubSpot](../companies/hubspot.md) — mixed
 - [Ledgy](../companies/ledgy.md) — mixed
 - [Mixmax](../companies/mixmax.md) — fully_remote
 - [mlean](../companies/mlean.md) — mixed
@@ -46,7 +55,9 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
 - [Parasail](../companies/parasail.md) — mixed
+- [PlanetScale](../companies/planetscale.md) — remote_with_travel
 - [Pliant](../companies/pliant.md) — mixed
+- [Prisma](../companies/prisma.md) — remote_with_travel
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel
 - [refurbed](../companies/refurbed.md) — remote_with_travel

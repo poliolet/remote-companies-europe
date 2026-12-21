@@ -7,21 +7,25 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Mews](../companies/mews.md) — remote_with_travel
+- [Red Hat](../companies/red-hat.md) — mixed
 
 ## Regional hints — not confirmed country eligibility
 
 Only structured Europe, EU/EEA or worldwide scope; historical signals are not used.
 
 - [B12](../companies/b12.md) — fully_remote
+- [BairesDev](../companies/bairesdev.md) — fully_remote
 - [Better Stack](../companies/better-stack.md) — mixed
 - [Colonist](../companies/colonist.md) — remote_with_travel
 - [Crisp](../companies/crisp.md) — remote_with_travel
 - [Finary](../companies/finary.md) — remote_with_travel
 - [Fleet Device Management](../companies/fleet-device-management.md) — remote_with_travel
+- [Fueled](../companies/fueled.md) — remote_with_travel
 - [GoMining](../companies/gomining.md) — mixed
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
+- [HubSpot](../companies/hubspot.md) — mixed
 - [Ledgy](../companies/ledgy.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
 - [Mixmax](../companies/mixmax.md) — fully_remote
@@ -30,7 +34,9 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Novoda](../companies/novoda.md) — fully_remote
 - [Nuitée](../companies/nuitee.md) — mixed
 - [Parasail](../companies/parasail.md) — mixed
+- [PlanetScale](../companies/planetscale.md) — remote_with_travel
 - [Pliant](../companies/pliant.md) — mixed
+- [Prisma](../companies/prisma.md) — remote_with_travel
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel
 - [refurbed](../companies/refurbed.md) — remote_with_travel

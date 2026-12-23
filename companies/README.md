@@ -331,6 +331,7 @@
 - [Phrase](phrase.md) — Localization software
 - [Pitchup](pitchup.md) — Travel marketplace
 - [Plain Concepts](plain-concepts.md) — Data and ai consulting
+- [plancraft](plancraft.md) — Construction and trades software
 - [PlanetScale](planetscale.md) — Database infrastructure
 - [Pleo](pleo.md) — Financial software
 - [Pliant](pliant.md) — Fintech / business payments
@@ -425,6 +426,7 @@
 - [Teamwork.com](teamwork-com.md) — Professional services automation software
 - [TECDATA Engineering](tecdata-engineering.md) — IT consulting
 - [Techsoulogy](techsoulogy.md) — Advertising technology
+- [tem energy](tem-energy.md) — Energy technology
 - [Tembo](tembo.md) — Developer tools / AI engineering
 - [Tempo](tempo.md) — Project management software
 - [Temporal](temporal.md) — Developer infrastructure

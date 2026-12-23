@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **491 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **493 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,9 +18,9 @@ A public, source-linked directory of **491 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 221
-- **Europe / EMEA remote signal:** 39
+- **Europe / EMEA remote signal:** 40
 - **Global / distributed signal:** 21
-- **Hybrid or country-restricted evidence:** 186
+- **Hybrid or country-restricted evidence:** 187
 - **Needs verification:** 24
 
 ## Company directory
@@ -356,6 +356,7 @@ A public, source-linked directory of **491 companies** for people researching re
 | [Phrase](companies/phrase.md) | Phrase develops translation and localization software that helps organizations automate multilingual content workflows and connect language technology tools. | Spain remote signal | [Website](https://phrase.com/) · [Careers](https://phrase.com/careers/) |
 | [Pitchup](companies/pitchup.md) | Pitchup operates an online booking marketplace for campsites, glamping accommodation, and recreational vehicle parks across destinations in multiple countries. | Needs verification | [Website](https://www.pitchup.com/) · [Careers](https://pitchup.applytojob.com/apply) |
 | [Plain Concepts](companies/plain-concepts.md) | Plain Concepts is a Spanish software engineering consultancy that builds custom software, data platforms and AI solutions for client companies. | Spain remote signal | [Website](https://www.plainconcepts.com/) · [Careers](https://apply.workable.com/plainconcepts/) |
+| [plancraft](companies/plancraft.md) | plancraft develops cloud software for trades businesses, combining quotes, invoicing, project planning, time tracking and AI-assisted administration. | Hybrid or country-restricted evidence | [Website](https://plancraft.com/de-de) · [Careers](https://plancraft.com/en-gb/jobs) |
 | [PlanetScale](companies/planetscale.md) | Managed database platform providing Postgres and Vitess-based MySQL services. | Europe / EMEA remote signal | [Website](https://planetscale.com/) · [Careers](https://planetscale.com/careers) |
 | [Pleo](companies/pleo.md) | Pleo provides company payment cards and expense management software that help businesses oversee employee purchases and monitor spending. | Spain remote signal | [Website](https://www.pleo.io/es) · [Careers](https://jobs.ashbyhq.com/pleo) |
 | [Pliant](companies/pliant.md) | B2B payments infrastructure combining commercial card issuing, payment accounts, foreign exchange and spend management through a modular platform and APIs. | Europe / EMEA remote signal | [Website](https://www.getpliant.com/) · [Careers](https://jobs.ashbyhq.com/pliant) |
@@ -450,6 +451,7 @@ A public, source-linked directory of **491 companies** for people researching re
 | [Teamwork.com](companies/teamwork-com.md) | Teamwork.com provides professional services automation software that combines project delivery, resource planning and financial visibility for client-service businesses. | Hybrid or country-restricted evidence | [Website](https://www.teamwork.com/) · [Careers](https://www.teamwork.com/careers/) |
 | [TECDATA Engineering](companies/tecdata-engineering.md) | TECDATA Engineering provides technology consulting and engineering services for banking, telecommunications and insurance clients. | Spain remote signal | [Website](https://tecdata.es/) · [Careers](https://job.tecdata.es/) |
 | [Techsoulogy](companies/techsoulogy.md) | Techsoulogy operates advertising technology brands offering publisher monetization, contextual targeting, video advertising, and audience acquisition services. | Hybrid or country-restricted evidence | [Website](https://www.techsoulogy.com/) · [Careers](https://www.techsoulogy.com/jobs) |
+| [tem energy](companies/tem-energy.md) | tem builds energy transaction software and services connecting businesses with renewable electricity generators, including pricing and trading infrastructure. | Europe / EMEA remote signal | [Website](https://www.tem.energy/) · [Careers](https://www.tem.energy/join-our-mission) |
 | [Tembo](companies/tembo.md) | Tembo provides tools to delegate software engineering work to cloud coding agents and coordinate code review and automation. | Europe / EMEA remote signal | [Website](https://www.tembo.io/) · [Careers](https://www.tembo.io/careers) |
 | [Tempo](companies/tempo.md) | Tempo develops portfolio management software that connects business strategy and work across tools including Jira, Azure DevOps, and Linear. | Spain remote signal | [Website](https://www.tempo.io/) · [Careers](https://jobs.ashbyhq.com/tempo-io) |
 | [Temporal](companies/temporal.md) | Durable execution software and managed cloud services for reliable application workflows. | Europe / EMEA remote signal | [Website](https://temporal.io/) · [Careers](https://temporal.io/careers) |

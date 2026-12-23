@@ -52,6 +52,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Sembi](../companies/sembi.md) — mixed
 - [Spacelift](../companies/spacelift.md) — mixed
 - [Tarlogic](../companies/tarlogic.md) — remote_with_travel
+- [tem energy](../companies/tem-energy.md) — fully_remote
 - [Tembo](../companies/tembo.md) — fully_remote
 - [Timeleft](../companies/timeleft.md) — mixed
 - [TuneIn](../companies/tunein.md) — fully_remote

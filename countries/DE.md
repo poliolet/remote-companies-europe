@@ -19,6 +19,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Paul's Job](../companies/pauls-job.md) — mixed
 - [Pennylane](../companies/pennylane.md) — mixed
+- [plancraft](../companies/plancraft.md) — mixed
 - [Pliant](../companies/pliant.md) — mixed
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Resilience Care](../companies/resilience-care.md) — mixed
@@ -59,6 +60,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Sembi](../companies/sembi.md) — mixed
 - [Spacelift](../companies/spacelift.md) — mixed
 - [Tarlogic](../companies/tarlogic.md) — remote_with_travel
+- [tem energy](../companies/tem-energy.md) — fully_remote
 - [Tembo](../companies/tembo.md) — fully_remote
 - [Timeleft](../companies/timeleft.md) — mixed
 - [TuneIn](../companies/tunein.md) — fully_remote

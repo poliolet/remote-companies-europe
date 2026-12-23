@@ -27,6 +27,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Prima](../companies/prima.md) — mixed
 - [Scopely](../companies/scopely.md) — mixed
 - [Sinch](../companies/sinch.md) — mixed
+- [tem energy](../companies/tem-energy.md) — fully_remote
 - [Temporal](../companies/temporal.md) — mixed
 - [Tremendous](../companies/tremendous.md) — remote_with_travel
 - [Veriff](../companies/veriff.md) — fully_remote

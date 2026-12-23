@@ -41,6 +41,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Salve.Inno Consulting](../companies/salve-inno-consulting.md) — remote_with_travel
 - [Sembi](../companies/sembi.md) — mixed
 - [Tarlogic](../companies/tarlogic.md) — remote_with_travel
+- [tem energy](../companies/tem-energy.md) — fully_remote
 - [Tembo](../companies/tembo.md) — fully_remote
 - [Timeleft](../companies/timeleft.md) — mixed
 - [TuneIn](../companies/tunein.md) — fully_remote

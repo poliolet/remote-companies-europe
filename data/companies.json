@@ -10636,5 +10636,85 @@
         "https://www.linkedin.com/jobs/view/4503079282/"
       ]
     }
+  },
+  {
+    "id": "plancraft",
+    "name": "plancraft",
+    "description": "plancraft develops cloud software for trades businesses, combining quotes, invoicing, project planning, time tracking and AI-assisted administration.",
+    "category": "Construction and trades software",
+    "website": "https://plancraft.com/de-de",
+    "careers_url": "https://plancraft.com/en-gb/jobs",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "The Staff Engineer AI role explicitly offers Remote (within Germany), with Hamburg hybrid as an alternative. The full description makes weekly office visits optional and describes four major team event weeks per year plus casual monthly onsite and remote formats. Other roles are hybrid; this is not unrestricted Europe hiring.",
+    "record_reviewed_at": "2026-12-23",
+    "public_sources_checked_at": "2026-12-23",
+    "sources": [
+      "https://plancraft.com/de-de",
+      "https://plancraft.com/en-gb/jobs",
+      "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
+      "https://api.ashbyhq.com/posting-api/job-board/plancraft"
+    ],
+    "verification_note": "Corporate production Ashby embed establishes board ownership. Current corporate listings and the public posting API identify the same listed FullTime Remote engineering requisition. Full role text supports optional weekly office visits, not weekly mandatory hybrid. Staff abroad and the two-month worldwide work-abroad benefit do not confirm additional permanent recruiting countries. Onsite final interview at Hamburg HQ is described in the corporate hiring process. Local ATS requests were blocked; live extracted corporate, role and complete posting-API responses were cross-checked. Later application questions were not inspected.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DE"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Staff Engineer AI: full-time remote within Germany; Hamburg hybrid is an alternative, not a requirement for weekly office visits.",
+        "Four major team event weeks per year and casual monthly onsite/remote formats are advertised. Mandatory participation, event destinations and travel-cost responsibility are unconfirmed.",
+        "Corporate hiring process includes an onsite final interview at Hamburg HQ; interview travel costs unknown.",
+        "Two months of worldwide work abroad is temporary flexibility, not unrestricted permanent worldwide hiring. Existing employees abroad do not establish new-country eligibility.",
+        "C1 English required for the checked engineering role; German a plus. Contract entity, sponsorship, work-right conditions and precise core hours remain unconfirmed."
+      ],
+      "checked_at": "2026-12-23",
+      "sources": [
+        "https://plancraft.com/en-gb/jobs",
+        "https://jobs.ashbyhq.com/plancraft/29c227fb-b91c-41e2-8fd8-5765fd6829cb",
+        "https://api.ashbyhq.com/posting-api/job-board/plancraft"
+      ]
+    }
+  },
+  {
+    "id": "tem-energy",
+    "name": "tem energy",
+    "description": "tem builds energy transaction software and services connecting businesses with renewable electricity generators, including pricing and trading infrastructure.",
+    "category": "Energy technology",
+    "website": "https://www.tem.energy/",
+    "careers_url": "https://www.tem.energy/join-our-mission",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Corporate careers and the official Ashby board list full-time remote Senior Backend Engineer - Pricing in Europe with United Kingdom as a secondary location. A separate Product Engineer advert explicitly lists United Kingdom and Remote. Both complete descriptions state remote-first flexible work with core hours. Europe is a regional hiring hint, not a verified list of every eligible country.",
+    "record_reviewed_at": "2026-12-23",
+    "public_sources_checked_at": "2026-12-23",
+    "sources": [
+      "https://www.tem.energy/",
+      "https://www.tem.energy/join-our-mission",
+      "https://jobs.ashbyhq.com/tem/1dbe845c-a1ec-4005-92c6-44dec63b2e44",
+      "https://jobs.ashbyhq.com/tem/193d4c92-f586-4b56-8a13-6c1704e1e88b",
+      "https://api.ashbyhq.com/posting-api/job-board/tem"
+    ],
+    "verification_note": "Corporate rendered careers links, exact requisition IDs and the complete current public posting API were cross-checked. The checked pricing and product roles are listed, FullTime and Remote. UK is independently supported by the Product Engineer country metadata rather than inferred from a company address. Local ATS requests were blocked; live extracted corporate, full-role and posting-API responses supplied the verified evidence. No complete-body review of all 17 roles is claimed; later application questions were not inspected.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [
+        "GB"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Senior Backend Engineer - Pricing lists Europe and United Kingdom; Product Engineer explicitly lists United Kingdom. Role geography varies: do not transfer one role's permissions to all others.",
+        "Europe is regional evidence, not confirmation of employment in every European country. No additional exact country is verified.",
+        "Remote-first flexible work has core hours, but precise hours and timezone overlap were not specified in the checked descriptions.",
+        "Full-time roles; actual employing entity, contract route by country, work rights and sponsorship remain unconfirmed for these checked requisitions.",
+        "No recurring office attendance specified in the checked descriptions; exceptional gatherings, travel cadence, mandatory attendance and cost coverage remain unconfirmed."
+      ],
+      "checked_at": "2026-12-23",
+      "sources": [
+        "https://www.tem.energy/join-our-mission",
+        "https://jobs.ashbyhq.com/tem/1dbe845c-a1ec-4005-92c6-44dec63b2e44",
+        "https://jobs.ashbyhq.com/tem/193d4c92-f586-4b56-8a13-6c1704e1e88b",
+        "https://api.ashbyhq.com/posting-api/job-board/tem"
+      ]
+    }
   }
 ]

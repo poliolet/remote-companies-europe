@@ -12,6 +12,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Bitwarden](../companies/bitwarden.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed
 - [Coinbase](../companies/coinbase.md) — remote_with_travel
+- [Davies](../companies/davies.md) — mixed
 - [Fly.io](../companies/fly-io.md) — fully_remote
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Help Scout](../companies/help-scout.md) — remote_with_travel

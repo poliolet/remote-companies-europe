@@ -12,6 +12,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Checkr](../companies/checkr.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed
 - [Cross River](../companies/cross-river.md) — mixed
+- [Davies](../companies/davies.md) — mixed
 - [Fritz&Muller](../companies/fritz-and-muller.md) — fully_remote
 - [HappyRobot](../companies/happyrobot.md) — mixed
 - [Help Scout](../companies/help-scout.md) — remote_with_travel

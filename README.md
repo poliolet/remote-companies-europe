@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **493 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **494 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -20,7 +20,7 @@ A public, source-linked directory of **493 companies** for people researching re
 - **Spain remote signal:** 221
 - **Europe / EMEA remote signal:** 40
 - **Global / distributed signal:** 21
-- **Hybrid or country-restricted evidence:** 187
+- **Hybrid or country-restricted evidence:** 188
 - **Needs verification:** 24
 
 ## Company directory
@@ -143,6 +143,7 @@ A public, source-linked directory of **493 companies** for people researching re
 | [Cyncly](companies/cyncly.md) | Cyncly develops software for designing, selling and manufacturing interiors; Broadlume belongs to its flooring technology business. | Hybrid or country-restricted evidence | [Website](https://www.cyncly.com/) · [Careers](https://www.cyncly.com/careers) |
 | [Dash0](companies/dash0.md) | Dash0 provides observability software built around OpenTelemetry and open standards to help teams investigate application telemetry and control monitoring costs. | Spain remote signal | [Website](https://www.dash0.com/) · [Careers](https://jobs.ashbyhq.com/dash0) |
 | [Datadog](companies/datadog.md) | Datadog provides cloud monitoring software that brings application and infrastructure metrics together to help organizations understand their technology systems. | Spain remote signal | [Website](https://www.datadoghq.com/) · [Careers](https://careers.datadoghq.com/) |
+| [Davies](companies/davies.md) | Davies provides professional services and technology for insurance and other regulated businesses, covering claims, underwriting, risk, operations and digital transformation. | Hybrid or country-restricted evidence | [Website](https://davies-group.com/) · [Careers](https://davies.pinpointhq.com/) |
 | [Deel](companies/deel.md) | Deel provides global payroll, compliance, and human resources software that helps organizations hire, pay, and manage international teams. | Spain remote signal | [Website](https://www.deel.com/) · [Careers](https://www.deel.com/careers/job/) |
 | [Deepgram](companies/deepgram.md) | Deepgram develops speech recognition, speech synthesis and voice-agent infrastructure delivered through APIs and deployable models. | Spain remote signal | [Website](https://deepgram.com) · [Careers](https://deepgram.com/careers) |
 | [DeSmart](companies/desmart.md) | DeSmart is a software development company with a team base in Gdynia, Poland. | Hybrid or country-restricted evidence | [Website](https://www.desmart.com) · [Careers](https://desmart.com/jobs) |

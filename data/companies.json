@@ -10716,5 +10716,49 @@
         "https://api.ashbyhq.com/posting-api/job-board/tem"
       ]
     }
+  },
+  {
+    "id": "davies",
+    "name": "Davies",
+    "description": "Davies provides professional services and technology for insurance and other regulated businesses, covering claims, underwriting, risk, operations and digital transformation.",
+    "category": "Insurance services and technology",
+    "website": "https://davies-group.com/",
+    "careers_url": "https://davies.pinpointhq.com/",
+    "remote_signal": "mixed_or_restricted",
+    "remote_note": "Official permanent full-time postings explicitly offer Fully remote Integration Engineer in Home Spain and Building Technician Subsidence in Home United Kingdom. Both complete descriptions and applicant-country metadata support their respective country routes. Other group vacancies are hybrid or office-based; this is not unrestricted Europe hiring.",
+    "record_reviewed_at": "2026-12-24",
+    "public_sources_checked_at": "2026-12-24",
+    "sources": [
+      "https://davies-group.com/",
+      "https://davies-group.com/careers/",
+      "https://davies.pinpointhq.com/",
+      "https://davies.pinpointhq.com/jobs.json",
+      "https://davies.pinpointhq.com/en/jobs/593827",
+      "https://davies.pinpointhq.com/en/jobs/639045"
+    ],
+    "verification_note": "Corporate careers redirects to the official Pinpoint board. Current public jobs API, exact requisitions and live full role pages were cross-checked. Both checked roles are permanent full-time and remote; JobPosting workplace and applicant-country fields independently confirm Spain and United Kingdom without geographic conflict. Full descriptions reviewed for these two roles only, not all group vacancies or subsidiary policies. Later application questions were not inspected.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES",
+        "GB"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Integration Engineer DAV-8754: Home Spain, permanent full-time and fully remote. Applicant-country metadata explicitly names Spain; this does not establish permission to work from other countries.",
+        "Integration Engineer requires second-shift work from 14:00 to 22:00 and first response to production alerts. The description does not explicitly identify the shift timezone; confirm it before applying.",
+        "Building Technician Subsidence DAV-10027: Home United Kingdom, permanent full-time, fully remote with duties performed from a desk. Applicant-country metadata explicitly names United Kingdom; insurance/building-claims experience or the stated alternatives are required.",
+        "These country routes belong to separate roles. Other roles and group brands may require office attendance or field travel; do not transfer these permissions across the group.",
+        "No recurring office attendance specified in the two checked descriptions. Exceptional gatherings, travel cadence, mandatory attendance and expense coverage remain unconfirmed.",
+        "Employing legal entity, residence checks, right-to-work conditions and visa sponsorship remain unconfirmed for the checked roles. Country metadata is not a sponsorship guarantee."
+      ],
+      "checked_at": "2026-12-24",
+      "sources": [
+        "https://davies-group.com/careers/",
+        "https://davies.pinpointhq.com/jobs.json",
+        "https://davies.pinpointhq.com/en/jobs/593827",
+        "https://davies.pinpointhq.com/en/jobs/639045"
+      ]
+    }
   }
 ]

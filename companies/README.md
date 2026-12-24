@@ -118,6 +118,7 @@
 - [Cyncly](cyncly.md) — Industry software
 - [Dash0](dash0.md) — Observability
 - [Datadog](datadog.md) — Observability
+- [Davies](davies.md) — Insurance services and technology
 - [Deel](deel.md) — HR and payroll software
 - [Deepgram](deepgram.md) — Voice AI infrastructure
 - [DeSmart](desmart.md) — Software development services

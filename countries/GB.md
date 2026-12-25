@@ -10,6 +10,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Axelera AI](../companies/axelera-ai.md) — mixed
 - [Beyond](../companies/beyond.md) — fully_remote
 - [Bitwarden](../companies/bitwarden.md) — fully_remote
+- [Centellic](../companies/centellic.md) — mixed
 - [ClickHouse](../companies/clickhouse.md) — mixed
 - [Coinbase](../companies/coinbase.md) — remote_with_travel
 - [Davies](../companies/davies.md) — mixed

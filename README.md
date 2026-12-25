@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **494 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **495 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -20,7 +20,7 @@ A public, source-linked directory of **494 companies** for people researching re
 - **Spain remote signal:** 221
 - **Europe / EMEA remote signal:** 40
 - **Global / distributed signal:** 21
-- **Hybrid or country-restricted evidence:** 188
+- **Hybrid or country-restricted evidence:** 189
 - **Needs verification:** 24
 
 ## Company directory
@@ -108,6 +108,7 @@ A public, source-linked directory of **494 companies** for people researching re
 | [cargo.one](companies/cargo-one.md) | cargo.one develops software for carriers and freight forwarders to centralize sales, procurement, and booking across air and ocean freight. | Spain remote signal | [Website](https://www.cargo.one/) · [Careers](https://jobs.ashbyhq.com/cargo-one) |
 | [CARTO](companies/carto.md) | CARTO develops a cloud-based geospatial platform that enables organizations to analyze location data within their existing cloud environments. | Spain remote signal | [Website](https://carto.com/) · [Careers](https://carto.pinpointhq.com/) |
 | [Cashlink Technologies](companies/cashlink-technologies.md) | Cashlink provides infrastructure for tokenized securities and decentralized securities registries. | Hybrid or country-restricted evidence | [Website](https://cashlink.de/) · [Careers](https://cashlink.de/de/karriere/) |
+| [Centellic](companies/centellic.md) | Centellic provides legal and professional-market intelligence, data platforms, training and events through brands including Lexology, Law.com and MBL Seminars. | Hybrid or country-restricted evidence | [Website](https://www.centellic.com/) · [Careers](https://jobs.centellic.com/jobs) |
 | [Chainguard](companies/chainguard.md) | Chainguard supplies hardened open-source software and container images to help secure software supply chains. | Hybrid or country-restricted evidence | [Website](https://chainguard.dev) · [Careers](https://www.chainguard.dev/careers) |
 | [Checkly](companies/checkly.md) | Checkly develops application monitoring software that helps developers and AI agents assess service reliability and detect application failures. | Spain remote signal | [Website](https://www.checklyhq.com/) · [Careers](https://jobs.ashbyhq.com/checkly) |
 | [Checkr](companies/checkr.md) | Checkr provides background checks and identity, employment and income verification technology; its Truv subsidiary provides financial-data connectivity. | Hybrid or country-restricted evidence | [Website](https://checkr.com/) · [Careers](https://jobs.lever.co/truv) |

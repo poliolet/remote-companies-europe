@@ -83,6 +83,7 @@
 - [cargo.one](cargo-one.md) — Logistics software
 - [CARTO](carto.md) — Geospatial analytics
 - [Cashlink Technologies](cashlink-technologies.md) — Financial infrastructure
+- [Centellic](centellic.md) — Legal intelligence and professional information services
 - [Chainguard](chainguard.md) — Software supply-chain security
 - [Checkly](checkly.md) — Developer tools
 - [Checkr](checkr.md) — Employment verification technology

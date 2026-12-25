@@ -25,7 +25,7 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Spain (ES)](ES.md) — 34 exact; 38 regional hints
 - [Finland (FI)](FI.md) — 1 exact; 41 regional hints
 - [France (FR)](FR.md) — 14 exact; 40 regional hints
-- [United Kingdom (GB)](GB.md) — 28 exact; 36 regional hints
+- [United Kingdom (GB)](GB.md) — 29 exact; 36 regional hints
 - [Georgia (GE)](GE.md) — 1 exact; 39 regional hints
 - [Greece (GR)](GR.md) — 2 exact; 41 regional hints
 - [Croatia (HR)](HR.md) — 1 exact; 41 regional hints

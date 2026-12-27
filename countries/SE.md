@@ -38,6 +38,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [PlanetScale](../companies/planetscale.md) — remote_with_travel
 - [Pliant](../companies/pliant.md) — mixed
 - [Prisma](../companies/prisma.md) — remote_with_travel
+- [Progress Partners](../companies/progress-partners.md) — fully_remote
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Railway](../companies/railway.md) — remote_with_travel
 - [refurbed](../companies/refurbed.md) — remote_with_travel

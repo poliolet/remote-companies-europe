@@ -27,6 +27,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
 - [Prima](../companies/prima.md) — mixed
+- [Progress Partners](../companies/progress-partners.md) — fully_remote
 - [Scopely](../companies/scopely.md) — mixed
 - [Sinch](../companies/sinch.md) — mixed
 - [tem energy](../companies/tem-energy.md) — fully_remote

@@ -6,7 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
-None recorded.
+- [Progress Partners](../companies/progress-partners.md) — fully_remote
 
 ## Regional hints — not confirmed country eligibility
 

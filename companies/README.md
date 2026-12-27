@@ -346,6 +346,7 @@
 - [Procore](procore.md) — Construction and geospatial software
 - [Profile Software Services](profile-software-services.md) — Software consulting
 - [Progress](progress.md) — Enterprise software and DevOps
+- [Progress Partners](progress-partners.md) — SaaS and mobile software
 - [Prosper AI](prosper-ai.md) — Healthcare ai
 - [Qdrant](qdrant.md) — AI infrastructure
 - [Qonto](qonto.md) — Financial technology

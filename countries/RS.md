@@ -7,6 +7,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Checkr](../companies/checkr.md) — fully_remote
+- [Progress Partners](../companies/progress-partners.md) — fully_remote
 
 ## Regional hints — not confirmed country eligibility
 

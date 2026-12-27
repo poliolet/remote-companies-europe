@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **495 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **496 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,7 +18,7 @@ A public, source-linked directory of **495 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 221
-- **Europe / EMEA remote signal:** 40
+- **Europe / EMEA remote signal:** 41
 - **Global / distributed signal:** 21
 - **Hybrid or country-restricted evidence:** 189
 - **Needs verification:** 24
@@ -371,6 +371,7 @@ A public, source-linked directory of **495 companies** for people researching re
 | [Procore](companies/procore.md) | DroneDeploy provides visual site intelligence and reality-capture software and is now part of construction software company Procore. | Hybrid or country-restricted evidence | [Website](https://www.dronedeploy.com/about/careers/) · [Careers](https://careers.procore.com/jobs/search) |
 | [Profile Software Services](companies/profile-software-services.md) | Profile Software Services provides custom software development, technology architecture, cloud computing, mobile applications, and design services for business clients. | Spain remote signal | [Website](https://profile.es/) · [Careers](https://profile.es/oportunidades-empleo-it/) |
 | [Progress](companies/progress.md) | Progress develops enterprise software; Chef is its infrastructure automation and configuration-management product business. | Spain remote signal | [Website](https://www.progress.com/) · [Careers](https://www.progress.com/company/careers/open-positions) |
+| [Progress Partners](companies/progress-partners.md) | Progress Partners develops and scales SaaS and mobile products across AI, productivity, marketing, collaboration, design and other consumer software markets. | Europe / EMEA remote signal | [Website](https://progresspartners.net/) · [Careers](https://jobs.ashbyhq.com/progress-partners) |
 | [Prosper AI](companies/prosper-ai.md) | Prosper AI develops AI agents that automate healthcare administration, including patient scheduling, insurance verification, referral intake, and billing communications. | Needs verification | [Website](https://www.getprosper.ai/) · [Careers](https://jobs.ashbyhq.com/prosper-ai) |
 | [Qdrant](companies/qdrant.md) | Qdrant develops an open-source vector search engine and managed cloud services for semantic search, retrieval-augmented generation and other AI applications. | Spain remote signal | [Website](https://qdrant.tech/) · [Careers](https://jobs.ashbyhq.com/qdrant.tech) |
 | [Qonto](companies/qonto.md) | Qonto provides business accounts, payments and financial management tools for small and medium-sized businesses. | Spain remote signal | [Website](https://qonto.com/) · [Careers](https://jobs.ashbyhq.com/qonto) |

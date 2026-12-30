@@ -24,8 +24,10 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Resilience Care](../companies/resilience-care.md) — mixed
 - [Rydoo](../companies/rydoo.md) — mixed
+- [seQura](../companies/sequra.md) — mixed
 - [vCluster Labs](../companies/vcluster-labs.md) — fully_remote
 - [voize](../companies/voize.md) — mixed
+- [Wallbox](../companies/wallbox.md) — remote_with_travel
 
 ## Regional hints — not confirmed country eligibility
 
@@ -44,7 +46,9 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [Hostinger](../companies/hostinger.md) — mixed
 - [HubSpot](../companies/hubspot.md) — mixed
+- [Internxt](../companies/internxt.md) — fully_remote
 - [Ledgy](../companies/ledgy.md) — mixed
+- [Magnific](../companies/magnific.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
 - [Mixmax](../companies/mixmax.md) — fully_remote
 - [mlean](../companies/mlean.md) — mixed

@@ -15,10 +15,16 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Davies](../companies/davies.md) — mixed
 - [Fritz&Muller](../companies/fritz-and-muller.md) — fully_remote
 - [HappyRobot](../companies/happyrobot.md) — mixed
+- [HBX Group](../companies/hbx-group.md) — fully_remote
 - [Help Scout](../companies/help-scout.md) — remote_with_travel
+- [hiberus](../companies/hiberus.md) — mixed
+- [Holded](../companies/holded.md) — remote_with_travel
 - [Hostinger](../companies/hostinger.md) — mixed
+- [idealista](../companies/idealista.md) — fully_remote
 - [IRIUM](../companies/irium.md) — fully_remote
+- [Job&Talent](../companies/job-and-talent.md) — fully_remote
 - [Lingokids](../companies/lingokids.md) — mixed
+- [Magnific](../companies/magnific.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
 - [Mercanis](../companies/mercanis.md) — mixed
 - [Mews](../companies/mews.md) — remote_with_travel
@@ -27,12 +33,16 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [NielsenIQ (NIQ)](../companies/nielseniq.md) — mixed
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 - [Pennylane](../companies/pennylane.md) — mixed
+- [Playtomic](../companies/playtomic.md) — remote_with_travel
 - [Prima](../companies/prima.md) — mixed
 - [Qdrant](../companies/qdrant.md) — remote_with_travel
 - [Rover](../companies/rover.md) — mixed
 - [SDG Group](../companies/sdg-group.md) — mixed
 - [Seqera](../companies/seqera.md) — fully_remote
+- [seQura](../companies/sequra.md) — mixed
+- [Sesame HR](../companies/sesame-hr.md) — fully_remote
 - [Space Dinosaurs](../companies/space-dinosaurs.md) — fully_remote
+- [Stark Future](../companies/stark-future.md) — remote_with_travel
 - [Sysdig](../companies/sysdig.md) — mixed
 - [TECDATA Engineering](../companies/tecdata-engineering.md) — fully_remote
 - [Temporal](../companies/temporal.md) — mixed
@@ -57,6 +67,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [HubSpot](../companies/hubspot.md) — mixed
+- [Internxt](../companies/internxt.md) — fully_remote
 - [Ledgy](../companies/ledgy.md) — mixed
 - [Mixmax](../companies/mixmax.md) — fully_remote
 - [mlean](../companies/mlean.md) — mixed

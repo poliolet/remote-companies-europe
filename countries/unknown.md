@@ -148,6 +148,7 @@ Unknown is not ineligible. No country eligibility has been confirmed; legacy sig
 - [Fundraise Up](../companies/fundraise-up.md) — unknown
 - [FYUL](../companies/fyul.md) — unknown
 - [Gcore](../companies/gcore.md) — unknown
+- [Genially](../companies/genially.md) — fully_remote
 - [Ghost](../companies/ghost.md) — unknown
 - [GitBook](../companies/gitbook.md) — unknown
 - [GitHub](../companies/github.md) — unknown
@@ -358,6 +359,7 @@ Unknown is not ineligible. No country eligibility has been confirmed; legacy sig
 - [UpScrolled](../companies/upscrolled.md) — unknown
 - [Upstatement](../companies/upstatement.md) — unknown
 - [Upsun](../companies/upsun.md) — unknown
+- [Uptodown](../companies/uptodown.md) — fully_remote
 - [Valdyr (formerly Telness Tech)](../companies/valdyr.md) — unknown
 - [Valsea Technologies](../companies/valsea-technologies.md) — unknown
 - [Vanta](../companies/vanta.md) — unknown

@@ -26,7 +26,9 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [Graswald AI](../companies/graswald-ai.md) — remote_with_travel
 - [Hilo by Aktiia](../companies/hilo.md) — mixed
 - [HubSpot](../companies/hubspot.md) — mixed
+- [Internxt](../companies/internxt.md) — fully_remote
 - [Ledgy](../companies/ledgy.md) — mixed
+- [Magnific](../companies/magnific.md) — mixed
 - [MaxIT Consulting](../companies/maxit-consulting.md) — fully_remote
 - [Mixmax](../companies/mixmax.md) — fully_remote
 - [mlean](../companies/mlean.md) — mixed

@@ -180,6 +180,7 @@
 - [Fundraise Up](fundraise-up.md) — Nonprofit fundraising software
 - [FYUL](fyul.md) — On-demand commerce
 - [Gcore](gcore.md) — Cloud infrastructure
+- [Genially](genially.md) — Education and design software
 - [Getaround](getaround.md) — Mobility technology
 - [Ghost](ghost.md) — Publishing software
 - [GitBook](gitbook.md) — Documentation software
@@ -193,12 +194,15 @@
 - [Gruntwork](gruntwork.md) — Developer tools / cloud infrastructure
 - [haddock](haddock.md) — Restaurant software
 - [HappyRobot](happyrobot.md) — AI / Enterprise automation
+- [HBX Group](hbx-group.md) — Travel technology
 - [HeavenHR](heavenhr.md) — HR software
 - [Help Scout](help-scout.md) — Customer support software
 - [Herdr](herdr.md) — Developer tools
 - [HexGrid Cloud](hexgrid-cloud.md) — AI infrastructure
+- [hiberus](hiberus.md) — Technology consulting
 - [Higharc](higharc.md) — Construction software
 - [Hilo by Aktiia](hilo.md) — Digital health
+- [Holded](holded.md) — Business software
 - [HolidayPirates](holidaypirates.md) — Travel media
 - [Hologram](hologram.md) — IoT connectivity
 - [Horizon3.ai](horizon3-ai.md) — Cybersecurity / autonomous penetration testing
@@ -207,6 +211,7 @@
 - [HubSpot](hubspot.md) — CRM and marketing software
 - [Hubstaff](hubstaff.md) — Workforce management software
 - [Hunter](hunter.md) — Sales software
+- [idealista](idealista.md) — Property technology
 - [Ideamotive](ideamotive.md) — Technology staffing
 - [Igalia](igalia.md) — Open Source Consultancy
 - [IgniteTech](ignitetech.md) — Enterprise software
@@ -215,12 +220,14 @@
 - [INFINNI](infinni.md) — Creator economy software
 - [InfluxData](influxdata.md) — Database Software
 - [IntegrityNext](integritynext.md) — Supply chain software
+- [Internxt](internxt.md) — Cloud storage
 - [IONOS](ionos.md) — Cloud infrastructure
 - [iPronics](ipronics.md) — Photonics hardware
 - [Iristrace](iristrace.md) — Operations software
 - [IRIUM](irium.md) — IT services and consulting
 - [itdesign](itdesign.md) — Enterprise software
 - [Jitter](jitter.md) — Design software
+- [Job&Talent](job-and-talent.md) — Workforce technology
 - [Jobtome](jobtome.md) — Recruitment technology
 - [JOIN](join.md) — Recruitment software
 - [Joko](joko.md) — Shopping technology
@@ -250,6 +257,7 @@
 - [Lodgify](lodgify.md) — Vacation-rental software
 - [LORIOT](loriot.md) — Internet of things
 - [Ludus](ludus.md) — Virtual reality training
+- [Magnific](magnific.md) — Creative software
 - [MailerLite](mailerlite.md) — Marketing software
 - [Maisa](maisa.md) — Enterprise AI
 - [Mango](mango.md) — Fashion retail
@@ -335,6 +343,7 @@
 - [Plain Concepts](plain-concepts.md) — Data and ai consulting
 - [plancraft](plancraft.md) — Construction and trades software
 - [PlanetScale](planetscale.md) — Database infrastructure
+- [Playtomic](playtomic.md) — Sports technology
 - [Pleo](pleo.md) — Financial software
 - [Pliant](pliant.md) — Fintech / business payments
 - [Poolside AI](poolside-ai.md) — AI models and developer tools
@@ -387,7 +396,9 @@
 - [Sembi](sembi.md) — Developer tools
 - [Sensor Tower](sensor-tower.md) — Digital market intelligence
 - [Seqera](seqera.md) — Scientific software
+- [seQura](sequra.md) — Payments technology
 - [SerpApi](serpapi.md) — Developer tools
+- [Sesame HR](sesame-hr.md) — HR software
 - [Shakers](shakers.md) — Talent marketplace
 - [Siemens Energy](siemens-energy.md) — Energy technology
 - [Siena AI](siena-ai.md) — Customer service ai
@@ -408,6 +419,7 @@
 - [SplitMetrics](splitmetrics.md) — Mobile marketing technology
 - [Spotify](spotify.md) — Audio streaming
 - [Square](square.md) — Commerce technology
+- [Stark Future](stark-future.md) — Electric mobility
 - [Sticker Mule](sticker-mule.md) — Custom printing
 - [Storelink / Comply](storelink-comply.md) — Tax compliance software
 - [Storyblok](storyblok.md) — Content management software
@@ -461,6 +473,7 @@
 - [UpScrolled](upscrolled.md) — Social media
 - [Upstatement](upstatement.md) — Digital design and engineering
 - [Upsun](upsun.md) — Cloud application platform
+- [Uptodown](uptodown.md) — Software distribution
 - [Valdyr (formerly Telness Tech)](valdyr.md) — Telecom operations software
 - [Valsea Technologies](valsea-technologies.md) — Software development services
 - [Vanta](vanta.md) — Security compliance software
@@ -473,6 +486,7 @@
 - [Voicemod](voicemod.md) — Audio software
 - [voize](voize.md) — Healthcare software
 - [Vonage](vonage.md) — Communications software
+- [Wallbox](wallbox.md) — Electric vehicle charging
 - [WalletConnect](walletconnect.md) — Cryptocurrency infrastructure
 - [Wave Mobile Money](wave-mobile-money.md) — Mobile financial services
 - [Wayflyer](wayflyer.md) — Business financing and fintech

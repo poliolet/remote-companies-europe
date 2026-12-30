@@ -10846,5 +10846,476 @@
         "https://jobs.ashbyhq.com/progress-partners/1e692f8d-4db9-4c66-8817-f147a0e17d54"
       ]
     }
+  },
+  {
+    "id": "genially",
+    "name": "Genially",
+    "description": "Genially develops tools for creating interactive presentations and learning content.",
+    "category": "Education and design software",
+    "website": "https://genially.com/",
+    "careers_url": "https://genially.com/es/unete-al-equipo/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "Policy only: Genially offers remote work with flexible hours and reports no open positions. An older Fullstack Developer brief specified fully remote work from Spain.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://genially.com/es/unete-al-equipo/",
+      "https://view.genially.com/699d828c5151795e5e3a2d41",
+      "https://genially.com/we-are-hiring"
+    ],
+    "verification_note": "The Spanish and English recruiting pages and earlier role brief were checked. No current opening or worldwide employment permission is asserted.",
+    "eligibility": {
+      "scope": "unknown",
+      "countries": [],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "The Spain requirement belongs to an archived role brief, not an open hiring route. The current policy does not enumerate eligible payroll countries."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://genially.com/es/unete-al-equipo/",
+        "https://view.genially.com/699d828c5151795e5e3a2d41",
+        "https://genially.com/we-are-hiring"
+      ]
+    }
+  },
+  {
+    "id": "hbx-group",
+    "name": "HBX Group",
+    "description": "HBX Group operates business-to-business travel technology and distribution services, including Hotelbeds.",
+    "category": "Travel technology",
+    "website": "https://www.hbxgroup.com/",
+    "careers_url": "https://hotelbedsgroup.wd3.myworkdayjobs.com/HBG_Careers",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "Hotelbeds Spain lists its full-time Head of AI Strategy & Adoption role as Home Based - Spain. The requisition location is specifically Home Based - Barcelona.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://hotelbedsgroup.wd3.myworkdayjobs.com/HBG_Careers",
+      "https://hotelbedsgroup.wd3.myworkdayjobs.com/HBG_Careers/job/Home-Based---Spain/Head-of-AI-Adoption---Enablement_R-00023431",
+      "https://hotelbedsgroup.wd3.myworkdayjobs.com/wday/cxs/hotelbedsgroup/HBG_Careers/job/Home-Based---Spain/Head-of-AI-Adoption---Enablement_R-00023431"
+    ],
+    "verification_note": "The Workday requisition R-00023431 was posted and accepting applications. Its current title differs from its URL slug; the requisition ID, employing organization and country were checked.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "This evidence is for a Hotelbeds Spain role, not every HBX Group brand. Confirm whether residence near Barcelona is required; hiring from other countries is not established."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://hotelbedsgroup.wd3.myworkdayjobs.com/HBG_Careers",
+        "https://hotelbedsgroup.wd3.myworkdayjobs.com/HBG_Careers/job/Home-Based---Spain/Head-of-AI-Adoption---Enablement_R-00023431",
+        "https://hotelbedsgroup.wd3.myworkdayjobs.com/wday/cxs/hotelbedsgroup/HBG_Careers/job/Home-Based---Spain/Head-of-AI-Adoption---Enablement_R-00023431"
+      ]
+    }
+  },
+  {
+    "id": "hiberus",
+    "name": "hiberus",
+    "description": "hiberus is a technology consultancy delivering software engineering and digital services.",
+    "category": "Technology consulting",
+    "website": "https://www.hiberus.com/",
+    "careers_url": "https://www.hiberus.com/unete/ofertas-de-empleo",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The employer lists a React development position for a project; its matching Talent Clue posting names Pamplona, Spain and classifies the work as remote. Separately, group agency Semmántica offers its Google Ads Specialist role remotely in the rest of Spain but hybrid in Zaragoza, Barcelona and Madrid.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://www.hiberus.com/unete/ofertas-de-empleo",
+      "https://www.hiberus.com/unete/ofertas-de-empleo/desarrolladoresas-react",
+      "https://hiberus.talentclue.com/es/job/95048263",
+      "https://www.semmantica.com/unete/google-ads-specialist",
+      "https://www.semmantica.com/unete",
+      "https://www.semmantica.com/conocenos/nuestro-grupo"
+    ],
+    "verification_note": "The current corporate vacancies page links the React role and its application points to the exact Talent Clue requisition. No weekly office requirement was stated in the reviewed posting.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "This is a consultancy project position, not evidence that every client engagement is remote. No cross-border permission or travel policy is specified. The three-city hybrid exception applies to the Semmántica role, not the React vacancy."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://www.hiberus.com/unete/ofertas-de-empleo",
+        "https://www.hiberus.com/unete/ofertas-de-empleo/desarrolladoresas-react",
+        "https://hiberus.talentclue.com/es/job/95048263",
+        "https://www.semmantica.com/unete/google-ads-specialist",
+        "https://www.semmantica.com/unete",
+        "https://www.semmantica.com/conocenos/nuestro-grupo"
+      ]
+    }
+  },
+  {
+    "id": "holded",
+    "name": "Holded",
+    "description": "Holded develops business management software for small and medium-sized companies.",
+    "category": "Business software",
+    "website": "https://www.holded.com/",
+    "careers_url": "https://jobs.holded.com/",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The permanent Partner Account Manager role is remote in the Madrid region and requires visiting accounting firms and attending events.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://jobs.holded.com/",
+      "https://jobs.holded.com/o/partner-am-madrid",
+      "https://jobs.holded.com/api/offers"
+    ],
+    "verification_note": "The live employer offer and its board entry were checked. The application asks about EU work permission and native Spanish.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Regional field travel is mandatory; frequency and reimbursement are not stated. This is not a nationwide home office arrangement."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://jobs.holded.com/",
+        "https://jobs.holded.com/o/partner-am-madrid",
+        "https://jobs.holded.com/api/offers"
+      ]
+    }
+  },
+  {
+    "id": "idealista",
+    "name": "idealista",
+    "description": "idealista operates a real-estate marketplace and related software services.",
+    "category": "Property technology",
+    "website": "https://www.idealista.com/",
+    "careers_url": "https://careers.idealista.com/jobs",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The Spain business lists a fully remote Backend Engineer position under its Madrid technology team. The description mentions occasional meetings at its Madrid office.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://careers.idealista.com/jobs",
+      "https://careers.idealista.com/jobs/5241187-backend-engineer"
+    ],
+    "verification_note": "The vacancy appeared on the employer board and offered an application. It belongs to idealista España; other teams have different attendance arrangements.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Whether meetings are mandatory, their cadence and who covers travel are unspecified. This is not evidence of cross-border employment."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://careers.idealista.com/jobs",
+        "https://careers.idealista.com/jobs/5241187-backend-engineer"
+      ]
+    }
+  },
+  {
+    "id": "internxt",
+    "name": "Internxt",
+    "description": "Internxt develops privacy-focused cloud storage and related software.",
+    "category": "Cloud storage",
+    "website": "https://internxt.com/",
+    "careers_url": "https://internxt.com/careers",
+    "remote_signal": "global_remote_signal",
+    "remote_note": "Policy only: the employer’s recruiting FAQ says its Europe-based team accepts applications to work from anywhere.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://internxt.com/careers",
+      "https://help.internxt.com/en/articles/5358539-i-want-to-work-at-internxt-where-can-i-apply"
+    ],
+    "verification_note": "The recruiting FAQ is dated April 2024 and remains accessible. No specific current vacancy was verified.",
+    "eligibility": {
+      "scope": "worldwide",
+      "countries": [],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "No country-specific payroll, work-rights or sponsorship list is provided. The Valencia headquarters is not proof of hiring permission in Spain."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://internxt.com/careers",
+        "https://help.internxt.com/en/articles/5358539-i-want-to-work-at-internxt-where-can-i-apply"
+      ]
+    }
+  },
+  {
+    "id": "job-and-talent",
+    "name": "Job&Talent",
+    "description": "Job&Talent provides a workforce management and staffing platform for frontline industries.",
+    "category": "Workforce technology",
+    "website": "https://www.jobandtalent.com/",
+    "careers_url": "https://www.jobandtalent.com/careers",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The permanent HQ Lead Information Security Engineer role is fully remote, listed under Madrid HQ in Spain and requires working within one hour of CET.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://www.jobandtalent.com/careers",
+      "https://jobs.lever.co/jobandtalent/4f0b8fae-b8f0-4174-aee6-4a0267ebacac",
+      "https://jobs.lever.co/jobandtalent"
+    ],
+    "verification_note": "The corporate careers page loads the Job&Talent Lever board. The live posting and board metadata agree on remote work; the corporate policy depends on the area of responsibility.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "This is a corporate technology role, not a staffing placement. Time-zone compatibility alone does not establish eligibility in other countries."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://www.jobandtalent.com/careers",
+        "https://jobs.lever.co/jobandtalent/4f0b8fae-b8f0-4174-aee6-4a0267ebacac",
+        "https://jobs.lever.co/jobandtalent"
+      ]
+    }
+  },
+  {
+    "id": "magnific",
+    "name": "Magnific",
+    "description": "Magnific, formerly Freepik, develops creative software and tools for producing visual content with AI.",
+    "category": "Creative software",
+    "website": "https://www.magnific.com/",
+    "careers_url": "https://jobs.magnific.com/jobs",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The Senior Marketing Operations Specialist posting explicitly permits remote work in Spain. The full-time Global BDR Manager posting permits remote work from Europe and requires occasional travel.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://jobs.magnific.com/jobs",
+      "https://jobs.magnific.com/jobs/8891192-global-bdr-manager-remote-europe",
+      "https://jobs.magnific.com/jobs/8576414-senior-marketing-operations-specialist"
+    ],
+    "verification_note": "The former Freepik careers domain redirects to Magnific. Both roles appeared on the current board. The general choice between remote and hybrid does not override role-specific conditions.",
+    "eligibility": {
+      "scope": "europe",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "The BDR role requires European work rights, C2 English and early or late calls across time zones; travel frequency and cost coverage are unspecified. Its regional scope is not a country list. The Spain-based marketing operations role requires authorization to work in Spain."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://jobs.magnific.com/jobs",
+        "https://jobs.magnific.com/jobs/8891192-global-bdr-manager-remote-europe",
+        "https://jobs.magnific.com/jobs/8576414-senior-marketing-operations-specialist"
+      ]
+    }
+  },
+  {
+    "id": "playtomic",
+    "name": "Playtomic",
+    "description": "Playtomic develops racquet-sport booking and club management software.",
+    "category": "Sports technology",
+    "website": "https://playtomic.com/",
+    "careers_url": "https://playtomic.factorial.es/",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The permanent Head of Security role is fully remote but requires being in Madrid or able to visit its office periodically. Senior Backend Engineer explicitly describes Spain remote and prefers Madrid proximity or several commutes per month.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://playtomic.factorial.es/",
+      "https://playtomic.factorial.es/job_posting/head-of-security-332173",
+      "https://playtomic.factorial.es/job_posting/senior-backend-engineer-325318"
+    ],
+    "verification_note": "Both vacancies were listed on the employer’s Factorial board and had application links. Neither establishes unrestricted international hiring.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Madrid access matters for both positions; the security role gives no fixed cadence. Travel-cost coverage is unspecified. Confirm the attendance expectation for the exact role."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://playtomic.factorial.es/",
+        "https://playtomic.factorial.es/job_posting/head-of-security-332173",
+        "https://playtomic.factorial.es/job_posting/senior-backend-engineer-325318"
+      ]
+    }
+  },
+  {
+    "id": "sequra",
+    "name": "seQura",
+    "description": "seQura provides payment and instalment financing technology for merchants and education providers.",
+    "category": "Payments technology",
+    "website": "https://www.sequra.com/",
+    "careers_url": "https://sequra.recruitee.com/",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The Barcelona, Spain Senior Platform Engineer posting offers a choice between hybrid and fully remote work. Separately, EduQa’s education sales role explicitly permits remote work in Germany.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://sequra.recruitee.com/",
+      "https://sequra.recruitee.com/o/senior-platform-engineer",
+      "https://sequra.recruitee.com/o/sales-manager-education-germany-eduqa-by-sequra",
+      "https://sequra.recruitee.com/api/offers"
+    ],
+    "verification_note": "Both postings appeared on the employer-linked Recruitee board. The German sales position requires native or near-native German and fluent English; neither listing establishes pan-European hiring.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DE",
+        "ES"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Germany applies to the sales role; its Barcelona alternative is not evidence for remote Spain. The platform role mentions office workshops and meetups without specifying attendance or cadence."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://sequra.recruitee.com/",
+        "https://sequra.recruitee.com/o/senior-platform-engineer",
+        "https://sequra.recruitee.com/o/sales-manager-education-germany-eduqa-by-sequra",
+        "https://sequra.recruitee.com/api/offers"
+      ]
+    }
+  },
+  {
+    "id": "sesame-hr",
+    "name": "Sesame HR",
+    "description": "Sesame HR develops software that helps employers manage human resources processes.",
+    "category": "HR software",
+    "website": "https://www.sesamehr.com/",
+    "careers_url": "https://app.sesametime.com/jobs/Sesame/all",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The Frontend Developer (Vue3) vacancy lists remote work in Spain alongside Valencia and Barcelona.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://app.sesametime.com/jobs/Sesame/all",
+      "https://app.sesametime.com/jobs/Sesame/95c1f6dc-96c7-4304-9e9c-9ba0eb798057/overview"
+    ],
+    "verification_note": "The rendered employer posting identifies Sesame HR, shows the remote location and offers an application link.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "The Spain option is specific to this role. No cross-border permission or regular office requirement was stated."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://app.sesametime.com/jobs/Sesame/all",
+        "https://app.sesametime.com/jobs/Sesame/95c1f6dc-96c7-4304-9e9c-9ba0eb798057/overview"
+      ]
+    }
+  },
+  {
+    "id": "stark-future",
+    "name": "Stark Future",
+    "description": "Stark Future designs and manufactures electric motorcycles.",
+    "category": "Electric mobility",
+    "website": "https://starkfuture.com/",
+    "careers_url": "https://careers.starkfuture.com/jobs",
+    "remote_signal": "spain_remote_signal",
+    "remote_note": "The Territory Sales Manager for Iberia is tagged fully remote, but requires residence in the assigned territory and attendance at demonstrations, races and expos.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://careers.starkfuture.com/jobs",
+      "https://careers.starkfuture.com/jobs/8377434-territory-sales-manager-iberia"
+    ],
+    "verification_note": "The Iberia role was present on the board. A separate Germany posting has conflicting applicant geography and is not used to establish hiring countries.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "ES"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "The territory covers Spain and Portugal; applicant-country metadata names Spain only. Portuguese hiring is not confirmed. English, Spanish and Portuguese are required; travel frequency and reimbursement are unstated."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://careers.starkfuture.com/jobs",
+        "https://careers.starkfuture.com/jobs/8377434-territory-sales-manager-iberia"
+      ]
+    }
+  },
+  {
+    "id": "uptodown",
+    "name": "Uptodown",
+    "description": "Uptodown operates an app marketplace and develops software distribution tools.",
+    "category": "Software distribution",
+    "website": "https://www.uptodown.com/",
+    "careers_url": "https://uptodown.factorial.es/",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The employer’s recruiting policy makes attendance at its Málaga office optional. Its published systems administrator advert also describes fully remote work.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://uptodown.factorial.es/",
+      "https://uptodown.factorial.es/job_posting/administrador-de-sistemas-330059"
+    ],
+    "verification_note": "The company links its Factorial careers site. The advert was accessible but not independently verified as listed on the current board; it is not presented as an open vacancy.",
+    "eligibility": {
+      "scope": "unknown",
+      "countries": [],
+      "work_model": "fully_remote",
+      "restrictions": [
+        "Policy evidence for a Spanish employer; neither the policy nor the advert enumerates approved countries of residence. Confirm payroll geography directly."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://uptodown.factorial.es/",
+        "https://uptodown.factorial.es/job_posting/administrador-de-sistemas-330059"
+      ]
+    }
+  },
+  {
+    "id": "wallbox",
+    "name": "Wallbox",
+    "description": "Wallbox develops electric vehicle chargers and energy management systems.",
+    "category": "Electric vehicle charging",
+    "website": "https://wallbox.com/",
+    "careers_url": "https://wallbox.bamboohr.com/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The permanent full-time Area Sales Manager for southern Germany is listed as remote in Germany and involves external training and trade shows.",
+    "record_reviewed_at": "2026-12-30",
+    "public_sources_checked_at": "2026-12-30",
+    "sources": [
+      "https://wallbox.bamboohr.com/careers",
+      "https://wallbox.bamboohr.com/careers/286",
+      "https://wallbox.bamboohr.com/careers/286/detail",
+      "https://wallbox.bamboohr.com/careers/list"
+    ],
+    "verification_note": "The rendered vacancy, open BambooHR detail record and current board entry agreed on the role identity and country.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "DE"
+      ],
+      "work_model": "remote_with_travel",
+      "restrictions": [
+        "Fluent German and field activity are required; a company car or allowance is offered. Visit frequency and full travel-cost coverage are unspecified. This is not a Spain-remote role."
+      ],
+      "checked_at": "2026-12-30",
+      "sources": [
+        "https://wallbox.bamboohr.com/careers",
+        "https://wallbox.bamboohr.com/careers/286",
+        "https://wallbox.bamboohr.com/careers/286/detail",
+        "https://wallbox.bamboohr.com/careers/list"
+      ]
+    }
   }
 ]

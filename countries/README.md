@@ -45,7 +45,7 @@ Unknown is not ineligible. Work models and restrictions still require role-level
 - [Malta (MT)](MT.md) — 0 exact; 44 regional hints
 - [Netherlands (NL)](NL.md) — 6 exact; 43 regional hints
 - [Norway (NO)](NO.md) — 1 exact; 44 regional hints
-- [Poland (PL)](PL.md) — 9 exact; 42 regional hints
+- [Poland (PL)](PL.md) — 10 exact; 42 regional hints
 - [Portugal (PT)](PT.md) — 11 exact; 43 regional hints
 - [Romania (RO)](RO.md) — 3 exact; 43 regional hints
 - [Serbia (RS)](RS.md) — 2 exact; 41 regional hints

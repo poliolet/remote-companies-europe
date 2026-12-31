@@ -9,6 +9,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 - [Aikido Security](../companies/aikido-security.md) — mixed
 - [Checkr](../companies/checkr.md) — fully_remote
 - [Cloudinary](../companies/cloudinary.md) — mixed
+- [Everfield](../companies/everfield.md) — mixed
 - [Fly.io](../companies/fly-io.md) — fully_remote
 - [Help Scout](../companies/help-scout.md) — remote_with_travel
 - [Hostinger](../companies/hostinger.md) — mixed

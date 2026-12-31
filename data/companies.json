@@ -11317,5 +11317,45 @@
         "https://wallbox.bamboohr.com/careers/list"
       ]
     }
+  },
+  {
+    "id": "everfield",
+    "name": "Everfield",
+    "description": "Everfield acquires and supports European vertical-market and specialist software businesses through a decentralised operating model.",
+    "category": "Software investment and operations",
+    "website": "https://everfield.com/",
+    "careers_url": "https://everfield.com/careers",
+    "remote_signal": "europe_remote_signal",
+    "remote_note": "The full-time Everfield HQ Compliance & GDPR Officer posting is labelled Poland - Remote and explicitly offers 100% remote work, with a choice of employment contract or B2B cooperation. The corporate remote-friendly policy welcomes European talent from countries where the group has a presence; this is not unrestricted Europe-wide hiring.",
+    "record_reviewed_at": "2026-12-31",
+    "public_sources_checked_at": "2026-12-31",
+    "sources": [
+      "https://everfield.com/",
+      "https://everfield.com/careers",
+      "https://jobs.ashbyhq.com/everfield",
+      "https://jobs.ashbyhq.com/everfield/97d1ce97-3325-40d3-8d39-789827482cc5",
+      "https://jobs.ashbyhq.com/everfield/7dbbaaf8-c1da-4d25-a4f9-933914d61e3a",
+      "https://api.ashbyhq.com/posting-api/job-board/everfield"
+    ],
+    "verification_note": "The live corporate careers page endorses the Everfield Ashby board and independently states its European remote-friendly policy. The current extracted board and API agree on the Compliance requisition and Poland location; its complete description explicitly permits 100% remote work, although API workplaceType and isRemote are unset. Direct ATS/API requests returned 403; current source extraction recovered the board, API and complete role bodies. The board also includes independently operated portfolio businesses and hybrid roles. The Senior Data Engineer advert lists several remote secondary locations but its body specifies Amsterdam-area hybrid work and up to four home-working days per week; those locations are not additional confirmed remote countries. Managing Director talent pools are not immediate vacancies.",
+    "eligibility": {
+      "scope": "countries",
+      "countries": [
+        "PL"
+      ],
+      "work_model": "mixed",
+      "restrictions": [
+        "Poland is the confirmed country for the checked HQ Compliance role, not a group-wide employment-country list. Offices in Warsaw and Krakow are offered alongside the explicit 100% remote option.",
+        "The Compliance role offers either an employment contract or B2B cooperation. Employing entity, residence checks, work-right requirements, sponsorship and contract duration are not specified.",
+        "Other HQ and portfolio roles can be hybrid or onsite. Do not transfer a subsidiary's remote arrangement to every group company or treat talent pools as current vacancies.",
+        "Mandatory gatherings, travel frequency, expense coverage and required working-hour overlap are unconfirmed. Corporate country-presence wording does not establish permanent hiring from every European country."
+      ],
+      "checked_at": "2026-12-31",
+      "sources": [
+        "https://everfield.com/careers",
+        "https://jobs.ashbyhq.com/everfield/97d1ce97-3325-40d3-8d39-789827482cc5",
+        "https://api.ashbyhq.com/posting-api/job-board/everfield"
+      ]
+    }
   }
 ]

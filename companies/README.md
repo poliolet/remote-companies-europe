@@ -151,6 +151,7 @@
 - [Eventbrite](eventbrite.md) — Events technology
 - [EverAI](everai.md) — Consumer ai
 - [EverCommerce](evercommerce.md) — Business software
+- [Everfield](everfield.md) — Software investment and operations
 - [EWOR](ewor.md) — Startup investment
 - [Exoscale](exoscale.md) — Cloud infrastructure
 - [Factorial](factorial.md) — Business software

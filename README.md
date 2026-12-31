@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **510 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **511 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,7 +18,7 @@ A public, source-linked directory of **510 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 231
-- **Europe / EMEA remote signal:** 44
+- **Europe / EMEA remote signal:** 45
 - **Global / distributed signal:** 22
 - **Hybrid or country-restricted evidence:** 189
 - **Needs verification:** 24
@@ -176,6 +176,7 @@ A public, source-linked directory of **510 companies** for people researching re
 | [Eventbrite](companies/eventbrite.md) | Eventbrite operates an event discovery and ticketing platform where people find experiences and purchase tickets to live events. | Spain remote signal | [Website](https://www.eventbrite.com) · [Careers](https://www.eventbritecareers.com/jobs/search) |
 | [EverAI](companies/everai.md) | EverAI develops AI companionship applications and proprietary content moderation technology for interactive consumer experiences with artificial intelligence. | Spain remote signal | [Website](https://www.everai.ai/) · [Careers](https://jobs.ashbyhq.com/everai) |
 | [EverCommerce](companies/evercommerce.md) | EverCommerce supplies software for service businesses; its DrChrono brand develops electronic health records and practice management tools. | Hybrid or country-restricted evidence | [Website](https://www.drchrono.com/) · [Careers](https://evercommerce.wd1.myworkdayjobs.com/EverCommerce_Careers) |
+| [Everfield](companies/everfield.md) | Everfield acquires and supports European vertical-market and specialist software businesses through a decentralised operating model. | Europe / EMEA remote signal | [Website](https://everfield.com/) · [Careers](https://everfield.com/careers) |
 | [EWOR](companies/ewor.md) | EWOR runs a founder fellowship that combines startup investment with individualized support from entrepreneurs who have built technology companies. | Europe / EMEA remote signal | [Website](https://www.ewor.com/) · [Careers](https://ewor.com/) |
 | [Exoscale](companies/exoscale.md) | Exoscale provides European cloud infrastructure, including virtual machines, storage and managed platform services. | Spain remote signal | [Website](https://www.exoscale.com/) · [Careers](https://www.exoscale.com/jobs/) |
 | [Factorial](companies/factorial.md) | Factorial develops business software that connects human resources, finance, and information technology workflows in a shared, AI-enabled system. | Hybrid or country-restricted evidence | [Website](https://factorial.com/) · [Careers](https://careers.factorial.com/) |

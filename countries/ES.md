@@ -7,6 +7,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Actian](../companies/actian.md) — remote_with_travel
+- [All Your BI](../companies/all-your-bi.md) — mixed
 - [Axpe Consulting](../companies/axpe-consulting.md) — fully_remote
 - [Bark.com](../companies/bark.md) — fully_remote
 - [Checkr](../companies/checkr.md) — fully_remote

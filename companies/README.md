@@ -19,6 +19,7 @@
 - [Algolia](algolia.md) — Search and discovery software
 - [Alignerr](alignerr.md) — Freelance AI training platform
 - [Alinia AI](alinia-ai.md) — AI governance
+- [All Your BI](all-your-bi.md) — Data platforms and services
 - [Almetra](almetra.md) — Industrial AI
 - [Alpaca](alpaca.md) — Financial technology
 - [Alpega](alpega.md) — Logistics technology

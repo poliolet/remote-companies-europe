@@ -6,7 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
-None recorded.
+- [All Your BI](../companies/all-your-bi.md) — mixed
 
 ## Regional hints — not confirmed country eligibility
 

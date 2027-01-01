@@ -6,6 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
+- [All Your BI](../companies/all-your-bi.md) — mixed
 - [Fly.io](../companies/fly-io.md) — fully_remote
 - [Paessler GmbH](../companies/paessler-gmbh.md) — fully_remote
 

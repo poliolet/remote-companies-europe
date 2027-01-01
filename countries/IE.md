@@ -7,6 +7,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 ## Exact country matches
 
 - [Alignerr](../companies/alignerr.md) — fully_remote
+- [All Your BI](../companies/all-your-bi.md) — mixed
 - [Help Scout](../companies/help-scout.md) — remote_with_travel
 - [Mews](../companies/mews.md) — remote_with_travel
 - [Nerdio](../companies/nerdio.md) — remote_with_travel

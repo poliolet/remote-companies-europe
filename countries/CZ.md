@@ -6,6 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
+- [All Your BI](../companies/all-your-bi.md) — mixed
 - [Mews](../companies/mews.md) — remote_with_travel
 - [Red Hat](../companies/red-hat.md) — mixed
 

@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **511 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **512 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,7 +18,7 @@ A public, source-linked directory of **511 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 231
-- **Europe / EMEA remote signal:** 45
+- **Europe / EMEA remote signal:** 46
 - **Global / distributed signal:** 22
 - **Hybrid or country-restricted evidence:** 189
 - **Needs verification:** 24
@@ -44,6 +44,7 @@ A public, source-linked directory of **511 companies** for people researching re
 | [Algolia](companies/algolia.md) | Algolia provides search and retrieval infrastructure that businesses integrate into websites, applications, and AI experiences. | Hybrid or country-restricted evidence | [Website](https://www.algolia.com/) · [Careers](https://job-boards.greenhouse.io/algolia) |
 | [Alignerr](companies/alignerr.md) | Alignerr, powered by Labelbox, connects subject-matter experts with paid freelance AI training and evaluation projects. | Hybrid or country-restricted evidence | [Website](https://www.alignerr.com/) · [Careers](https://alignerr.com/jobs/3673a42d-d3db-4561-a33f-8fa733e1fc0d) |
 | [Alinia AI](companies/alinia-ai.md) | Alinia AI builds software that translates policy and regulatory requirements into automated supervision and controls for AI systems. | Hybrid or country-restricted evidence | [Website](https://www.alinia.ai/) · [Careers](https://jobs.gem.com/alinia-ai) |
+| [All Your BI](companies/all-your-bi.md) | All Your BI builds and operates data intelligence platforms and managed data services for container terminals, manufacturing and maritime logistics, including its Terminal.exe product. | Europe / EMEA remote signal | [Website](https://www.allyourbi.com/) · [Careers](https://allyourbi.recruitee.com/jobs) |
 | [Almetra](companies/almetra.md) | Manufacturing intelligence software using AI to analyze factory operations; formerly known as Deltia. | Hybrid or country-restricted evidence | [Website](https://www.almetra.ai/) · [Careers](https://www.almetra.ai/careers) |
 | [Alpaca](companies/alpaca.md) | Alpaca provides brokerage infrastructure and trading APIs that help developers embed investment services into applications and financial products. | Spain remote signal | [Website](https://alpaca.markets/) · [Careers](https://job-boards.greenhouse.io/alpaca) |
 | [Alpega](companies/alpega.md) | Alpega provides road freight transportation management software and freight exchange platforms. | Hybrid or country-restricted evidence | [Website](https://www.alpegagroup.com/) · [Careers](https://job-boards.eu.greenhouse.io/alpega) |

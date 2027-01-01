@@ -6,6 +6,7 @@ Unknown is not ineligible. These are research leads, not current vacancy guarant
 
 ## Exact country matches
 
+- [All Your BI](../companies/all-your-bi.md) — mixed
 - [Beyond](../companies/beyond.md) — fully_remote
 - [Checkr](../companies/checkr.md) — fully_remote
 - [ClickHouse](../companies/clickhouse.md) — mixed

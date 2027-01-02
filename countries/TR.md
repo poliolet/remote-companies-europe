@@ -46,6 +46,7 @@ Only structured Europe, EU/EEA or worldwide scope; historical signals are not us
 - [tem energy](../companies/tem-energy.md) — fully_remote
 - [Tembo](../companies/tembo.md) — fully_remote
 - [Timeleft](../companies/timeleft.md) — mixed
+- [Tripledot Studios](../companies/tripledot-studios.md) — mixed
 - [TuneIn](../companies/tunein.md) — fully_remote
 - [Union](../companies/union-studio.md) — fully_remote
 - [vCluster Labs](../companies/vcluster-labs.md) — fully_remote

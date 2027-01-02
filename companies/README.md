@@ -464,6 +464,7 @@
 - [Tremendous](tremendous.md) — Payments and rewards software
 - [Trigger.dev](trigger-dev.md) — Developer infrastructure
 - [Triple](triple.md) — Financial software
+- [Tripledot Studios](tripledot-studios.md) — Mobile gaming / player engagement
 - [Tucuvi](tucuvi.md) — Healthcare ai
 - [TuneIn](tunein.md) — Audio streaming
 - [Twilio](twilio.md) — Communications infrastructure

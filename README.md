@@ -1,6 +1,6 @@
 # Remote companies — Europe
 
-A public, source-linked directory of **512 companies** for people researching remote-friendly work across Europe.
+A public, source-linked directory of **513 companies** for people researching remote-friendly work across Europe.
 
 **This is a research directory, not a guarantee of current vacancies or eligibility.** Some entries have only historical signals, mixed hybrid policies or country restrictions. Always read the actual vacancy and confirm employment country, office attendance, timezone and contract terms. “Remote” does not mean “work from any country”.
 
@@ -18,7 +18,7 @@ A public, source-linked directory of **512 companies** for people researching re
 *These labels summarize historical research signals, not freshly verified company-wide policies.*
 
 - **Spain remote signal:** 231
-- **Europe / EMEA remote signal:** 46
+- **Europe / EMEA remote signal:** 47
 - **Global / distributed signal:** 22
 - **Hybrid or country-restricted evidence:** 189
 - **Needs verification:** 24
@@ -489,6 +489,7 @@ A public, source-linked directory of **512 companies** for people researching re
 | [Tremendous](companies/tremendous.md) | Tremendous provides a business platform for sending bulk payouts, gift cards and rewards through a dashboard, integrations and APIs. | Hybrid or country-restricted evidence | [Website](https://www.tremendous.com/) · [Careers](https://www.tremendous.com/careers/) |
 | [Trigger.dev](companies/trigger-dev.md) | Trigger.dev develops an open source platform for durable TypeScript tasks, AI agents, and workflows with queues, retries, and execution observability. | Hybrid or country-restricted evidence | [Website](https://trigger.dev/) · [Careers](https://jobs.ashbyhq.com/triggerdev) |
 | [Triple](companies/triple.md) | Triple develops transaction enrichment APIs and AI agents that help banks and fintech companies improve payment data and automate dispute management. | Spain remote signal | [Website](https://www.jointriple.com/) · [Careers](https://www.linkedin.com/jobs/view/4469433508/) |
+| [Tripledot Studios](companies/tripledot-studios.md) | Mobile games group developing and publishing casual games and player-engagement products across multiple studios, including the Puzzleplay rewards platform. | Europe / EMEA remote signal | [Website](https://www.tripledot.com/) · [Careers](https://job-boards.eu.greenhouse.io/tripledotstudios) |
 | [Tucuvi](companies/tucuvi.md) | Tucuvi provides an AI care management platform that automates patient follow-up and care workflows according to healthcare organizations' clinical protocols. | Spain remote signal | [Website](https://www.tucuvi.com/) · [Careers](https://tucuvipeople.factorialhr.com/job_posting/director-of-product-319561) |
 | [TuneIn](companies/tunein.md) | TuneIn operates an audio-streaming platform aggregating radio, sports, news, music and other audio content. | Hybrid or country-restricted evidence | [Website](https://tunein.com/) · [Careers](https://cms.tunein.com/careers/) |
 | [Twilio](companies/twilio.md) | Twilio provides communications APIs for messaging, voice, and email, alongside conversational AI and identity verification tools for businesses. | Spain remote signal | [Website](https://www.twilio.com/en-us) · [Careers](https://www.twilio.com/en-us/company/jobs) |
